@@ -1,0 +1,353 @@
+﻿{
+  "2001": {
+    "SID": 0,
+    "Name": "魔化 独角金龟",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_MINI",
+    "Describe": "成群结队的鞘翅金龟",
+    "IconID": 6001,
+    "DieInfo": {
+      "DieType": 0,
+      "DelayDie": 0,
+      "DelayDestory": 0
+    }
+  },
+  "2002": {
+    "SID": 0,
+    "Name": "大漠幼豚",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_MINI",
+    "Describe": "成群结队的大漠幼豚",
+    "IconID": 6012,
+    "DieInfo": {
+      "DieType": 0,
+      "DelayDie": 0,
+      "DelayDestory": 0
+    }
+  },
+  "2065": {
+    "SID": 0,
+    "Name": "渔夫",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_ELEMENT",
+    "Describe": "掌握火焰之力的捕鱼专家",
+    "IconID": 6059,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2083": {
+    "SID": 0,
+    "Name": "魔化 右矛兵",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WARRIOR",
+    "Describe": "骁勇善战的长矛兵俑",
+    "IconID": 6004,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2086": {
+    "SID": 0,
+    "Name": "流寇火炬手",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WARRIOR",
+    "Describe": "手握火把的流寇杂兵",
+    "IconID": 6077,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2089": {
+    "SID": 0,
+    "Name": "六耳",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WARRIOR",
+    "Describe": "灵活机敏的六耳猕猴",
+    "IconID": 6060,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2122": {
+    "SID": 0,
+    "Name": "黑面流寇",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SHIELD",
+    "Describe": "身强力壮的蜥蜴战士",
+    "IconID": 9012,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2123": {
+    "SID": 0,
+    "Name": "魔化 马头锐士",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_DEFENSE",
+    "Describe": "手持巨盾的马头战士",
+    "IconID": 6007,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2125": {
+    "SID": 0,
+    "Name": "流寇帮凶",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_DEFENSE",
+    "Describe": "手持巨盾的蜥蜴战士",
+    "IconID": 6023,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2131": {
+    "SID": 0,
+    "Name": "蚂蚁盾兵",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WARRIOR",
+    "Describe": "手持巨盾的蚂蚁战士",
+    "IconID": 6072,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2142": {
+    "SID": 0,
+    "Name": "马贼隐士",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "善匿踪迹的沙狐枪手",
+    "IconID": 6017,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2143": {
+    "SID": 0,
+    "Name": "奔波儿灞",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "百步穿杨的鱼人箭手",
+    "IconID": 6029,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2161": {
+    "SID": 0,
+    "Name": "魔化 长弩锐士",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "得心应手的巨弩射手",
+    "IconID": 6009,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2162": {
+    "SID": 0,
+    "Name": "马贼军师",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "运筹帷幄的马贼军师",
+    "IconID": 6018,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2164": {
+    "SID": 0,
+    "Name": "幽冥猎手",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "穿行九幽的幽冥猎手",
+    "IconID": 6063,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2181": {
+    "SID": 0,
+    "Name": "白鲛",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SHIELD",
+    "Describe": "威震四海的鲨鱼屠夫",
+    "IconID": 6030,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2182": {
+    "SID": 0,
+    "Name": "荒漠泰坦",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_DEFENSE",
+    "Describe": "不动如山的虫族战士",
+    "IconID": 6073,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2201": {
+    "SID": 0,
+    "Name": "流寇纵火者",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SHIELD",
+    "Describe": "喷射烈焰的纵火战士",
+    "IconID": 6019,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2202": {
+    "SID": 0,
+    "Name": "八腕目",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SNIPER",
+    "Describe": "操控机枪的水族射手",
+    "IconID": 6031,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2203": {
+    "SID": 0,
+    "Name": "敖龙",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_DEFENSE",
+    "Describe": "坚硬甲壳的敖族战士",
+    "IconID": 6032,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2221": {
+    "SID": 0,
+    "Name": "魔化 硝石勇士",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WARRIOR",
+    "Describe": "一往无前的硝石勇士",
+    "IconID": 6010,
+    "DieInfo": {
+      "DieType": 0,
+      "DelayDie": 0,
+      "DelayDestory": 0
+    }
+  },
+  "2244": {
+    "SID": 0,
+    "Name": "剧毒沙蜥",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_ELEMENT",
+    "Describe": "精通腐蚀能力的沙蜥术士",
+    "IconID": 6020,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2281": {
+    "SID": 0,
+    "Name": "河童",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WIZARD",
+    "Describe": "精通元素的河童法师",
+    "IconID": 6033,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2283": {
+    "SID": 0,
+    "Name": "虚无僧",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_WIZARD",
+    "Describe": "诡谲怪异的虚无法僧",
+    "IconID": 6035,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2321": {
+    "SID": 0,
+    "Name": "招潮蟹",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_ELEMENT",
+    "Describe": "擅长雷电投射的招潮蟹",
+    "IconID": 6037,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
+  "2421": {
+    "SID": 0,
+    "Name": "剧毒幼蛛",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_MINI",
+    "Describe": "成群结队的剧毒幼蛛",
+    "IconID": 6074,
+    "DieInfo": {
+      "DieType": 0,
+      "DelayDie": 0,
+      "DelayDestory": 0
+    }
+  },
+  "2422": {
+    "SID": 0,
+    "Name": "蜘蛛猎手",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_SHIELD",
+    "Describe": "能力全面的蜘蛛战士",
+    "IconID": 6075,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  }
+}

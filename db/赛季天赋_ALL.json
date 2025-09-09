@@ -1,0 +1,253 @@
+﻿{
+  "1003": [
+    {
+      "Grade": 5,
+      "BelongSeason": 1003,
+      "Describe": "降伏妖化怪后，获得200铜币",
+      "IconID": 20231,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 10,
+      "BelongSeason": 1003,
+      "Describe": "击败首领后，掉落1个妖灵蛋",
+      "IconID": 20232,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 15,
+      "BelongSeason": 1003,
+      "Describe": "开启聚灵功能",
+      "IconID": 20233,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 20,
+      "BelongSeason": 1003,
+      "Describe": "开启妖灵仓库与妖力唤醒功能",
+      "IconID": 20234,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 25,
+      "BelongSeason": 1003,
+      "Describe": "妖灵商人的商品可刷新1次",
+      "IconID": 20245,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 30,
+      "BelongSeason": 1003,
+      "Describe": "可刷新1次所有的聚灵结果",
+      "IconID": 20237,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 35,
+      "BelongSeason": 1003,
+      "Describe": "妖灵商人的商品刷新次数+2",
+      "IconID": 20238,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 12,
+      "BelongSeason": 1003,
+      "Describe": "冒险启程时，获得1个普通妖灵蛋和1个稀有妖灵蛋",
+      "IconID": 20239,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 18,
+      "BelongSeason": 1003,
+      "Describe": "解锁第三赛季专属灵佑",
+      "IconID": 20240,
+      "SeasonReward": {}
+    }
+  ],
+  "1004": [
+    {
+      "Grade": 2,
+      "BelongSeason": 1004,
+      "Describe": "【龙陵墓穴-入口】获得的空白秘卷数量+2",
+      "IconID": 20246,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 5,
+      "BelongSeason": 1004,
+      "Describe": "解锁2个赛季专属灵佑",
+      "IconID": 20247,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 10,
+      "BelongSeason": 1004,
+      "Describe": "星光使将在【龙陵墓穴-第3关】提供星光激活",
+      "IconID": 20248,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 20,
+      "BelongSeason": 1004,
+      "Describe": "击败首领后掉落1个空白秘卷",
+      "IconID": 20250,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 25,
+      "BelongSeason": 1004,
+      "Describe": "星光接引时再来一次的概率提升",
+      "IconID": 20251,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 30,
+      "BelongSeason": 1004,
+      "Describe": "解锁更多套装，并提供自定义组合包功能",
+      "IconID": 20252,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 40,
+      "BelongSeason": 1004,
+      "Describe": "提供星光接引的星光使出现得更加频繁",
+      "IconID": 20253,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 15,
+      "BelongSeason": 1004,
+      "Describe": "解锁更多可用【预设组合包】和1个赛季专属灵佑",
+      "IconID": 20249,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 35,
+      "BelongSeason": 1004,
+      "Describe": "解锁单核组合包（1+6）",
+      "IconID": 20254,
+      "SeasonReward": {}
+    }
+  ],
+  "1005": [
+    {
+      "Grade": 2,
+      "BelongSeason": 1005,
+      "Describe": "令牌商人的商品可刷新1次",
+      "IconID": 20255,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 5,
+      "BelongSeason": 1005,
+      "Describe": "解锁灵佑【威能令珏】，解锁【星轨令牌】【电弧令牌】【流星令牌】，初始可用条件、增幅玉增加",
+      "IconID": 20256,
+      "SeasonReward": {
+        "Wand": [
+          1006,
+          1005,
+          1011
+        ],
+        "Module": [
+          1018,
+          1005,
+          1016,
+          2034
+        ]
+      }
+    },
+    {
+      "Grade": 10,
+      "BelongSeason": 1005,
+      "Describe": "令牌商人出售更多种类的【增幅玉】，所有令牌商人都会出售【自选令牌包】",
+      "IconID": 20257,
+      "SeasonReward": {
+        "Module": [
+          2018,
+          2039,
+          2033,
+          2035,
+          2017,
+          1017
+        ]
+      }
+    },
+    {
+      "Grade": 20,
+      "BelongSeason": 1005,
+      "Describe": "解锁灵佑【灵玉拓位】【天赐玄玉】",
+      "IconID": 20259,
+      "SeasonReward": {
+        "Wand": [],
+        "Module": [
+          1021,
+          2109
+        ]
+      }
+    },
+    {
+      "Grade": 25,
+      "BelongSeason": 1005,
+      "Describe": "解锁【响尾令牌】【生机令牌】，令牌商人额外出售1个随机令牌和2个随机增幅玉",
+      "IconID": 20260,
+      "SeasonReward": {
+        "Wand": [
+          1020,
+          1003
+        ],
+        "Module": []
+      }
+    },
+    {
+      "Grade": 30,
+      "BelongSeason": 1005,
+      "Describe": "解锁【共鸣令牌】【拼装令牌】，令牌商人出售更多种类的增幅玉，开启【令牌带入】功能",
+      "IconID": 20261,
+      "SeasonReward": {
+        "Module": [
+          2047,
+          2121
+        ],
+        "Wand": [
+          1021,
+          1022
+        ]
+      }
+    },
+    {
+      "Grade": 40,
+      "BelongSeason": 1005,
+      "Describe": "令牌商人的商品刷新次数+1",
+      "IconID": 20262,
+      "SeasonReward": {}
+    },
+    {
+      "Grade": 15,
+      "BelongSeason": 1005,
+      "Describe": "解锁【万古令牌】【印记令牌】【钱尤令牌】，初始可用【条件】【增幅玉】增加",
+      "IconID": 20258,
+      "SeasonReward": {
+        "Wand": [
+          1015,
+          1009,
+          1008,
+          1010,
+          1002
+        ],
+        "Module": [
+          1014,
+          1006,
+          1015,
+          2031
+        ]
+      }
+    },
+    {
+      "Grade": 35,
+      "BelongSeason": 1005,
+      "Describe": "解锁令牌随机词条玩法，开启词条带入与带出功能",
+      "IconID": 20263,
+      "SeasonReward": {}
+    }
+  ]
+}

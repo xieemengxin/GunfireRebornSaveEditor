@@ -1,0 +1,953 @@
+﻿{
+  "50521": {
+    "Name": "Q1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵生命值降至1及以下时，8秒内生命值维持在1点，最终伤害+200%，移动速度+50%，攻击间隔-50%，计时结束后倒地。期间每参与击败1个敌人，持续时间重置",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50531": {
+    "Name": "F1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "玩家使用主要技能后，妖灵立即释放一个自身拥有的法术，且该次法术的最终伤害提高50%（冷却时间1秒）",
+    "BuildTypeLst": [
+      4,
+      5,
+      2
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50532": {
+    "Name": "F2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵每释放1次法术，玩家下一次主要技能造成的最终伤害提高50%，最多10层，使用主要技能后层数清零",
+    "BuildTypeLst": [
+      2,
+      4,
+      6
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50533": {
+    "Name": "F3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵生命上限-50%。妖灵每使用15次法术，玩家获得一次临时的主要技能使用次数（不可叠加）",
+    "BuildTypeLst": [
+      2,
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50534": {
+    "Name": "F4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术：立即返还20%主要技能冷却时间",
+    "BuildTypeLst": [
+      2,
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50127
+  },
+  "50535": {
+    "Name": "F5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术：妖灵与玩家同时回复50%生命值。玩家技能伤害+75%，持续5秒",
+    "BuildTypeLst": [
+      4,
+      6,
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50128
+  },
+  "50536": {
+    "Name": "F6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：随机释放1个自身拥有的法术（不会释放自身）",
+    "BuildTypeLst": [
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50129
+  },
+  "50537": {
+    "Name": "F7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：释放1道穿透的剑刃，对路径上的敌人造成150%攻击力的伤害",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 7346,
+    "IconID": 50130
+  },
+  "50538": {
+    "Name": "F8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：释放1颗随机元素球，造成200%攻击力元素伤害",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 7326,
+    "IconID": 50131
+  },
+  "50541": {
+    "Name": "Y1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "玩家的次要技能每造成一次伤害，玩家伤害增加15%，妖灵最终伤害提高15%，持续6秒，最多至180%",
+    "BuildTypeLst": [
+      5,
+      6,
+      3
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50542": {
+    "Name": "Y2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵每次攻击时，对命中的第1个敌人造成1次次要技能效果（冷却时间1秒）",
+    "BuildTypeLst": [
+      3
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50543": {
+    "Name": "Y3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵每攻击1次，玩家技能伤害+10%，持续10秒",
+    "BuildTypeLst": [
+      6
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50544": {
+    "Name": "Y4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家每有1次次要技能储存上限，妖灵的攻击间隔-3%，最多-45%",
+    "BuildTypeLst": [
+      5,
+      3
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50545": {
+    "Name": "Y5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵每次参与击败敌人获得1层状态。每层状态使妖灵伤害+15%，攻击间隔-4%，持续10秒，最多10层",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50546": {
+    "Name": "Y6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：回复5次次要技能使用次数。每溢出1次使用次数，玩家技能伤害+20%，最多+100%，持续5秒",
+    "BuildTypeLst": [
+      6,
+      3,
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50132
+  },
+  "50547": {
+    "Name": "Y7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵每拥有1条词条，玩家的次要技能储存上限+2",
+    "BuildTypeLst": [
+      3
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50548": {
+    "Name": "Y8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵的攻击可直接击败生命总值低于10%的敌人",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50551": {
+    "Name": "T4-1",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "主武器的伤害类型转化为火焰伤害，且玩家的元素伤害+50%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50552": {
+    "Name": "T4-2",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "主武器的伤害类型转化为腐蚀伤害，且玩家的元素伤害+50%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50553": {
+    "Name": "T4-3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "主武器的伤害类型转化为雷电伤害，且玩家的元素伤害+50%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50555": {
+    "Name": "T1",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵生命上限+150%",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50559": {
+    "Name": "T3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "每拥有一个法术，妖灵最终伤害+25%，法术间隔-20%",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50561": {
+    "Name": "T2",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵攻击间隔-30%",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50564": {
+    "Name": "T10",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵每拥有20点生命上限，妖灵的最终伤害提高1%",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50565": {
+    "Name": "T6",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "每拥有100铜币，妖灵的最终伤害提高1%",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50566": {
+    "Name": "T8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵参与击败敌人后，立即释放一个自身拥有的法术（冷却时间1秒）",
+    "BuildTypeLst": [
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50568": {
+    "Name": "T7",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "主武器每有1级，妖灵的基础攻击力增加5%，最多100%",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50571": {
+    "Name": "P1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "法术（黑面流寇）：冲撞，对路径上的敌人造成300%攻击力的伤害",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2122
+    ],
+    "ExceptLst": [],
+    "PetPF": 7302,
+    "IconID": 50133
+  },
+  "50572": {
+    "Name": "P2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "法术（流寇纵火者）：持续朝前方大范围喷射火焰，3秒内造成750%攻击力的伤害",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2201
+    ],
+    "ExceptLst": [],
+    "PetPF": 7322,
+    "IconID": 50134
+  },
+  "50573": {
+    "Name": "P3",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "法术（蜘蛛猎手）：冲撞，对路径上的敌人造成300%攻击力的伤害",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2422
+    ],
+    "ExceptLst": [],
+    "PetPF": 7330,
+    "IconID": 50135
+  },
+  "50574": {
+    "Name": "P4",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "法术（白鲛）：甩出钩子，将敌人钩至身边并造成300%攻击力的伤害",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2181
+    ],
+    "ExceptLst": [],
+    "PetPF": 7344,
+    "IconID": 50136
+  },
+  "50575": {
+    "Name": "P5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术（河童）：悬浮至半空，快速释放4颗随机元素球，每颗元素球造成200%攻击力的元素伤害",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2281
+    ],
+    "ExceptLst": [],
+    "PetPF": 7305,
+    "IconID": 50137
+  },
+  "50576": {
+    "Name": "P6",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术（虚无僧）：瞬移至敌人附近，对周围敌人每秒造成200%攻击力的伤害并回复自身生命值，持续5秒",
+    "BuildTypeLst": [
+      5,
+      4
+    ],
+    "ExclusiveLst": [
+      2283
+    ],
+    "ExceptLst": [],
+    "PetPF": 7307,
+    "IconID": 50138
+  },
+  "50608": {
+    "Name": "Q2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "玩家每次射击会扣除妖灵2%的生命值，武器伤害+5%，持续5秒",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50609": {
+    "Name": "Q3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵生命值每降低1%，玩家的幸运一击几率+1%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50610": {
+    "Name": "Q4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵每受到一次伤害，玩家的武器伤害+2.5%，最多+150%，妖灵倒地时清零",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50611": {
+    "Name": "Q5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术：消耗50%当前生命值，瞬移至目标附近，下次攻击的伤害+100%",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 7339,
+    "IconID": 50139
+  },
+  "50612": {
+    "Name": "Q6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：自身伤害+50%，移动速度+30%，但每0.5秒消耗5%生命值，持续10秒",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50140
+  },
+  "50613": {
+    "Name": "Q7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵每损失125点生命值，玩家的武器等级+1，持续4秒",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50614": {
+    "Name": "Q8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵被召唤或复活时，妖灵和玩家伤害+100%，移动速度+30%，持续5秒",
+    "BuildTypeLst": [
+      5,
+      6
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50615": {
+    "Name": "T9",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "每消耗5发弹药，妖灵下一次复活时间-10%，最多-90%",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [
+      2001,
+      2002,
+      2421
+    ],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50616": {
+    "Name": "T5",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵不会受到敌人攻击，也不会被敌人的攻击命中",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50617": {
+    "Name": "Z2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "玩家和妖灵攻击自身8米范围内的敌人时，伤害增加150%",
+    "BuildTypeLst": [
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50618": {
+    "Name": "Z3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "被玩家或妖灵伤害的敌人会获得持续3秒的标记，标记期间受到的伤害+50%",
+    "BuildTypeLst": [
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50620": {
+    "Name": "Z4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家使用冲刺技能后，玩家下一次射击或英雄技能造成的最终伤害+20%（最多叠加5层）",
+    "BuildTypeLst": [
+      6
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50621": {
+    "Name": "Z5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术：瞬移至目标敌人附近，对周围造成100%攻击力的伤害",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 7338,
+    "IconID": 50141
+  },
+  "50622": {
+    "Name": "Z6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：对随机1个敌人降下落雷，被落雷命中的敌人会受到75%攻击力的伤害，以及3秒的禁锢效果",
+    "BuildTypeLst": [
+      4,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 7340,
+    "IconID": 50142
+  },
+  "50623": {
+    "Name": "Z7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵和玩家对禁锢中的敌人造成的最终伤害+100%",
+    "BuildTypeLst": [
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50624": {
+    "Name": "Z8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵每有1条词条，玩家的冲刺技能储存上限+1",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50625": {
+    "Name": "D1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "受到伤害时，在伤害来源位置造成10米范围的爆炸，并对范围内的所有敌人造成妖灵100%生命值的伤害（冷却时间0.5秒）",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50626": {
+    "Name": "D2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵生命值不低于95%时，玩家的武器伤害有35%的几率触发暴击，且暴击伤害+100%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50627": {
+    "Name": "D3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "法术：嘲讽周围10米范围内的敌人，每嘲讽1个敌人，获得25%临时生命上限，持续10秒",
+    "BuildTypeLst": [
+      4,
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [
+      2001,
+      2002,
+      2421
+    ],
+    "PetPF": 0,
+    "IconID": 50143
+  },
+  "50628": {
+    "Name": "D4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家射击命中敌人后，妖灵回复1%的生命值。若生命值已满，溢出的生命值将转化为妖灵的临时生命上限，持续8秒，最多不超过原生命上限的150%",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [
+      2001,
+      2002,
+      2421
+    ],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50629": {
+    "Name": "D5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家倒地时，妖灵会救助玩家",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50630": {
+    "Name": "D6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵每拥有30点生命上限，玩家获得1点生命上限和护甲/护盾上限",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50631": {
+    "Name": "D7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵每拥有2000点生命上限，玩家主手武器的暴击倍率+0.5x",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50632": {
+    "Name": "D8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵生命上限+75%。玩家每消耗10%弹夹内子弹，妖灵回复5%生命值",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50633": {
+    "Name": "E1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "使无属性的主要技能获得和主武器相同的元素属性。玩家和妖灵造成的元素伤害均视为元素克制",
+    "BuildTypeLst": [
+      2,
+      1,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50634": {
+    "Name": "E2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵攻击命中敌人后，获取目标周围10米范围内所有敌人的元素异常数量。每有1个元素异常，玩家元素伤害+10%，妖灵最终伤害+10%，持续8秒（最多20层）",
+    "BuildTypeLst": [
+      5,
+      6
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50635": {
+    "Name": "E3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家每造成5次元素异常，妖灵会对自身25米范围内的1名敌人造成100%攻击力的随机元素伤害（冷却时间0.3秒）",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50636": {
+    "Name": "E4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "玩家的元素异常几率+40%，爆炸异常的伤害+40%，傀儡异常会使目标受到的伤害+40%，瘴气异常触发频率+40%（不可叠加）",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50637": {
+    "Name": "E5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵的元素异常几率翻倍。妖灵造成元素异常时，会额外造成1次1.5倍的伤害",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50638": {
+    "Name": "E6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵攻击命中敌人后，会对目标触发1个半径8米的随机元素之环，造成30%攻击力的伤害，必定触发元素异常",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50639": {
+    "Name": "E7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "最近的10秒内，玩家和妖灵每造成1种元素异常，妖灵最终伤害+50%",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50640": {
+    "Name": "E8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "玩家射击处于元素异常的敌人时，幸运一击几率+60%",
+    "BuildTypeLst": [
+      1
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50641": {
+    "Name": "M1",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "妖灵每回复20%生命值（召唤和复活视为回复100%），玩家和妖灵的伤害+5%，持续20秒（最多50层）",
+    "BuildTypeLst": [
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50642": {
+    "Name": "M2",
+    "Quality": "PET_ABILITY_HIGH",
+    "Describe": "战场内玩家每有1个妖灵，移动速度+20%。玩家每有1%的移速加成，玩家和妖灵的伤害+1%",
+    "BuildTypeLst": [
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50643": {
+    "Name": "M3",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "（迷你怪）战场内妖灵数量上限+1",
+    "BuildTypeLst": [
+      7,
+      5
+    ],
+    "ExclusiveLst": [
+      2001,
+      2002,
+      2421
+    ],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50644": {
+    "Name": "M4",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "（迷你怪）玩家使用主要技能时，若妖灵不少于3只，则牺牲所有妖灵，每牺牲1只妖灵，当次主要技能最终伤害+50%",
+    "BuildTypeLst": [
+      2
+    ],
+    "ExclusiveLst": [
+      2001,
+      2421,
+      2002
+    ],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50143
+  },
+  "50645": {
+    "Name": "M5",
+    "Quality": "PET_ABILITY_NORMAL",
+    "Describe": "妖灵攻击时有33%的几率使本次攻击伤害+200%，但自身会受到本次攻击0.5%的伤害；否则回复33%生命值",
+    "BuildTypeLst": [
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50646": {
+    "Name": "M6",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "妖灵复活时间减半，且在召唤或复活时，立即释放2个自身拥有的法术",
+    "BuildTypeLst": [
+      4
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  },
+  "50647": {
+    "Name": "M7",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "法术：妖灵自身及周围10米范围内的友方伤害+25%，移动速度+15%，持续5秒",
+    "BuildTypeLst": [
+      4,
+      6,
+      5
+    ],
+    "ExclusiveLst": [],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 50143
+  },
+  "50648": {
+    "Name": "M8",
+    "Quality": "PET_ABILITY_LOW",
+    "Describe": "（迷你怪）玩家受到致命伤害时，牺牲3只妖灵以免疫本次伤害",
+    "BuildTypeLst": [
+      7
+    ],
+    "ExclusiveLst": [
+      2001,
+      2002,
+      2421
+    ],
+    "ExceptLst": [],
+    "PetPF": 0,
+    "IconID": 0
+  }
+}

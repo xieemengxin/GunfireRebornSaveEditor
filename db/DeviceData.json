@@ -1,0 +1,115 @@
+﻿{
+  "1001": {
+    "ID": 1001,
+    "Name": "岚烟",
+    "HandPath": "Res/Characters/Device/1001/1001",
+    "ArrangeSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50300
+      }
+    },
+    "RecycleSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50302
+      }
+    },
+    "EnergySkill": {},
+    "CommandSkill": {},
+    "Attribute": {
+      "0": {
+        "Damage": 30000,
+        "AttackSpeed": 0
+      }
+    },
+    "EnergyAttribute": {
+      "0": {
+        "EnergyLimit": 10000,
+        "EnergyConsumption": 1000,
+        "EnergyRecovery": 800
+      }
+    },
+    "Desc": "部署后每2秒消耗10点能量释放1道半径为4米的烟雾。烟雾持续时间5秒，每秒可对烟雾中的敌人施加1层“岚”状态（持续3秒，最多5层），该状态每秒对敌人造成岚烟基础伤害*状态层数的伤害",
+    "IconID": 50101,
+    "DeployIconID": 50117,
+    "RecycleIconID": 50101
+  },
+  "1002": {
+    "ID": 1002,
+    "Name": "碧霄",
+    "HandPath": "Res/Characters/Device/1002/1002",
+    "ArrangeSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50330
+      }
+    },
+    "RecycleSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50331
+      }
+    },
+    "EnergySkill": {},
+    "CommandSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50332
+      }
+    },
+    "Attribute": {
+      "0": {
+        "Damage": 50000,
+        "AttackSpeed": 200
+      }
+    },
+    "EnergyAttribute": {
+      "0": {
+        "EnergyLimit": 10000,
+        "EnergyConsumption": 400,
+        "EnergyRecovery": 300
+      }
+    },
+    "Desc": "可对敌人进行自动攻击，有自动跟随和定点部署2种模式。跟随模式：可跟随玩家移动，每次攻击消耗6点能量。部署模式：在目标点位进行部署，射程增加，每次攻击消耗4点能量",
+    "IconID": 50104,
+    "DeployIconID": 50104,
+    "RecycleIconID": 50118
+  },
+  "1003": {
+    "ID": 1003,
+    "Name": "守矩",
+    "HandPath": "Res/Characters/Device/1003/1003",
+    "ArrangeSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50361
+      }
+    },
+    "RecycleSkill": {
+      "0": {
+        "Trigger": "TRIGGER_SINGLE",
+        "Skill": 50362
+      }
+    },
+    "EnergySkill": {},
+    "CommandSkill": {},
+    "Attribute": {
+      "0": {
+        "Damage": 70000,
+        "AttackSpeed": 0
+      }
+    },
+    "EnergyAttribute": {
+      "0": {
+        "EnergyLimit": 10000,
+        "EnergyConsumption": 1000,
+        "EnergyRecovery": 500
+      }
+    },
+    "Desc": "在自身前方生成一道每秒消耗2点能量的屏障。屏障会额外消耗投射物伤害20%（轮回难度下8%）的能量阻挡敌方投射物，并对接触屏障的敌人造成伤害和减速。友方投射物穿过屏障时最终伤害提高20%。",
+    "IconID": 50107,
+    "DeployIconID": 50119,
+    "RecycleIconID": 50107
+  }
+}

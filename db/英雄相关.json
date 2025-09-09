@@ -1,0 +1,122 @@
+﻿{
+  "206": {
+    "ID": 206,
+    "Skill": {
+      "ShopRelID": 1009,
+      "AntGrenOverTipsID": 2296,
+      "AntGrenDefiTipsID": 2225,
+      "PickUpRTipsId": 4509
+    },
+    "AIAvatarID": 2003
+  },
+  "207": {
+    "ID": 207,
+    "Skill": {
+      "ShopRelID": 1011,
+      "AntGrenOverTipsID": 2326,
+      "AntGrenDefiTipsID": 2327,
+      "PickUpRTipsId": 4510
+    },
+    "AIAvatarID": 2004
+  },
+  "212": {
+    "ID": 212,
+    "Skill": {
+      "ShopRelID": 1012,
+      "AntGrenOverTipsID": 2334,
+      "AntGrenDefiTipsID": 2335,
+      "PickUpRTipsId": 4511
+    },
+    "AIAvatarID": 2005
+  },
+  "213": {
+    "ID": 213,
+    "Skill": {
+      "ShopRelID": 1013,
+      "AntGrenOverTipsID": 2349,
+      "AntGrenDefiTipsID": 2348,
+      "PickUpRTipsId": 4512
+    },
+    "AIAvatarID": 2006
+  },
+  "215": {
+    "ID": 215,
+    "Skill": {
+      "ShopRelID": 1014,
+      "AntGrenOverTipsID": 9316,
+      "AntGrenDefiTipsID": 9317,
+      "PickUpRTipsId": 4513
+    },
+    "AIAvatarID": 2016
+  },
+  "214": {
+    "ID": 214,
+    "Skill": {
+      "ShopRelID": 1015,
+      "AntGrenOverTipsID": 9318,
+      "AntGrenDefiTipsID": 9319,
+      "PickUpRTipsId": 4514
+    },
+    "AIAvatarID": 2015
+  },
+  "218": {
+    "ID": 218,
+    "Skill": {
+      "ShopRelID": 1020,
+      "AntGrenOverTipsID": 2392,
+      "AntGrenDefiTipsID": 2391,
+      "PickUpRTipsId": 4517
+    },
+    "AIAvatarID": 2024
+  },
+  "216": {
+    "ID": 216,
+    "Skill": {
+      "ShopRelID": 1016,
+      "AntGrenOverTipsID": 9408,
+      "AntGrenDefiTipsID": 9409,
+      "PickUpRTipsId": 4515
+    },
+    "AIAvatarID": 2019
+  },
+  "217": {
+    "ID": 217,
+    "Skill": {
+      "ShopRelID": 1017,
+      "AntGrenOverTipsID": 9411,
+      "AntGrenDefiTipsID": 9412,
+      "PickUpRTipsId": 4516
+    },
+    "AIAvatarID": 2017
+  },
+  "219": {
+    "ID": 219,
+    "Skill": {
+      "ShopRelID": 1021,
+      "AntGrenOverTipsID": 2404,
+      "AntGrenDefiTipsID": 2403,
+      "PickUpRTipsId": 4518
+    },
+    "AIAvatarID": 2025
+  },
+  "201": {
+    "ID": 201,
+    "Skill": {
+      "ShopRelID": 1008,
+      "AntGrenOverTipsID": 2295,
+      "AntGrenDefiTipsID": 2226,
+      "PickUpRTipsId": 4508
+    },
+    "AIAvatarID": 2002
+  },
+  "205": {
+    "ID": 205,
+    "Skill": {
+      "ShopRelID": 1008,
+      "AntGrenOverTipsID": 2295,
+      "AntGrenDefiTipsID": 2226,
+      "PickUpRTipsId": 4508
+    },
+    "AIAvatarID": 2001
+  }
+}

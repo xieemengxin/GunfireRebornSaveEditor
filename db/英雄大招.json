@@ -1,0 +1,1608 @@
+﻿{
+  "1301": {
+    "ID": 0,
+    "Name": "精英双持",
+    "Desc": "拿出备用的枪械，<color=#E0C480>同时操控两把武器，</color>向敌人疯狂地倾泻子弹，持续{0}秒。",
+    "SimpleDesc": "拿出备用的枪械，<color=#E0C480>同时操纵两把武器，</color>向敌人疯狂地倾泻子弹。",
+    "VideoPath": "Res/Video/1301",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2000,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4000,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 2000,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [
+      1644
+    ],
+    "CareerPerformSubType": 2,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1302": {
+    "ID": 0,
+    "Name": "源力法球",
+    "Desc": "向前发射一颗能量球，能量球命中后会爆炸，对其5米范围内的敌人造成{0}点普通伤害并<color=#E0C480>禁锢范围内的敌人2秒。</color>",
+    "SimpleDesc": "向前发射一颗能量球，能量球命中敌人后会爆炸，造成普通伤害并<color=#E0C480>禁锢范围内的敌人。</color>",
+    "VideoPath": "Res/Video/1302",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 40000,
+        "ErrorRate": 10000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1303": {
+    "ID": 0,
+    "Name": "冲锋（废弃）",
+    "Desc": "向前方跃击，对范围内的敌人重击并造成伤害",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2004,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1000,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 40000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 3,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1304": {
+    "ID": 0,
+    "Name": "跃击",
+    "Desc": "奋力跃起施展飞踢，落地时对7米范围内的敌人造成{0}点普通伤害，<color=#E0C480>且每命中一个目标，护甲值回复20%。</color>",
+    "SimpleDesc": "奋力跃起施展飞踢，落地时对范围内的敌人造成普通伤害，<color=#E0C480>且命中目标会回复护甲值。</color>",
+    "VideoPath": "Res/Video/1303",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2004,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [
+      1044
+    ],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 7.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 50000,
+        "ErrorRate": 7000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 4,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1305": {
+    "ID": 0,
+    "Name": "惊雷引",
+    "Desc": "激活身上的雷纹以活化电流，使自身获得30%的移动速度加成和50%的技能伤害加成，持续{0}秒。<br><br><color=#E0C480>技能期间射击命中敌人时，施展【雷霆一击】</color>使本次伤害增加100%，并对该敌人召唤一道{1}点雷电伤害的【惊雷】，随后结束技能。",
+    "SimpleDesc": "激活身上的雷纹以活化电流，使自身增强，并<color=#E0C480>在技能期间射击命中敌人时，施展【雷霆一击】</color>提高本次伤害，并对敌人召唤【惊雷】，随后结束技能。",
+    "VideoPath": "Res/Video/1305",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2006,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1600,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 500,
+        "Atk": 80000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [
+      1670
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1310": {
+    "ID": 0,
+    "Name": "冲刺",
+    "Desc": "向任意方向快速突进一段距离",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1022,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 250,
+        "Radius": 14.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 70000,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1312": {
+    "ID": 0,
+    "Name": "出鞘",
+    "Desc": "向前方发出多把飞剑，每把飞剑造成{0}点普通伤害。<color=#E0C480>飞剑的数量由“剑心”层数决定，</color>每层“剑心”会发射3把飞剑。每消耗15发弹药，可获得1层“剑心”（最高6层）。",
+    "SimpleDesc": "<color=#E0C480>根据“剑心”层数，</color>向前方发出多把飞剑，每把飞剑造成普通伤害。",
+    "VideoPath": "Res/Video/1312",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2008,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 520,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 20000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [
+      1313,
+      8503,
+      4301
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1313": {
+    "ID": 0,
+    "Name": "#剑雨飞弹",
+    "Desc": "#NT#真实发射飞弹",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 10,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 20000,
+        "ErrorRate": 1000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1314": {
+    "ID": 0,
+    "Name": "潮汐之盾",
+    "Desc": "召唤水盾，格挡所有来自前方敌人的攻击，持续5秒，期间再次使用可结束技能并攻击前方敌人。举盾时，开火键可使用冲拳，且【冲刺】强化为【猛撞】，移动距离翻倍，并能击退敌人和造成{0}点普通伤害。",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2010,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1400,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 500,
+        "Atk": 70000,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1315": {
+    "ID": 0,
+    "Name": "破魂",
+    "Desc": "拔下一根毫毛吹出，命中敌人后化为分身对其周围10米范围内的敌人进行最多4次【猛击】。<color=#E0C480>猛击会基于主武器造成武器伤害，而非技能伤害。</color><br><br><color=#E0C480>破魂会基于武器类型获得不同加成。</color>单次技能内一个敌人最多被【猛击】一次。",
+    "SimpleDesc": "拔下一根毫毛吹出，命中敌人后化为分身对其周围范围内的敌人进行【猛击】造成武器伤害，<color=#E0C480>并基于武器类型获得不同加成。</color>",
+    "VideoPath": "Res/Video/1315",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2012,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1600,
+        "Radius": 6.0,
+        "BulletType": 0,
+        "Duration": 1,
+        "Atk": 0,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [
+      8505,
+      1319
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1316": {
+    "ID": 0,
+    "Name": "炽炎有灵",
+    "Desc": "发射一道冲击波对沿途的敌人造成{0}点火焰伤害。<color=#E0C480>每蓄力消耗1点能量都会使伤害增加2%，最多消耗60点。</color><br><br><color=#E0C480>消耗30点能量时技能【进化】，</color>伤害和半径额外增加100%。能量初始上限为60，每秒回复2%，<color=#E0C480>通过火焰伤害击败敌人时回复2点。</color>",
+    "SimpleDesc": "发射一道<color=#E0C480>可消耗能量蓄力【进化】</color>的攻击波对沿途的敌人造成火焰伤害。能量存在初始上限并随时间回复，此外<color=#E0C480>通过火焰伤害击败敌人也可以回复。</color>",
+    "VideoPath": "Res/Video/1316",
+    "DamageType": "DAM_TYPE_FIRE",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2014,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 35000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      1318
+    ],
+    "CareerPerformSubType": 6,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1317": {
+    "ID": 0,
+    "Name": "星落",
+    "Desc": "<color=#E0C480>随机获得【星象】直到填满槽位获得【阵图】，根据【阵图】</color>接引星辰坠落，对一定范围内的敌人造成伤害，随后清空【阵图】。",
+    "SimpleDesc": "<color=#E0C480>随机获得【星象】直到填满槽位获得【阵图】，根据【阵图】</color>接引星辰坠落，对一定范围内的敌人造成伤害。",
+    "VideoPath": "Res/Video/1317",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2016,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 3.5,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 80000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1318": {
+    "ID": 0,
+    "Name": "炽炎有灵触发",
+    "Desc": "#NT#炽炎有灵触发",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_FIRE",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 35000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1319": {
+    "ID": 0,
+    "Name": "指定破魂斩",
+    "Desc": "向前方发射出一个剑魂，命中敌人后向主目标及其周围15m范围内的敌人进行最多4次斩击，每次斩击造成一次武器伤害，单次技能内同一个敌人只能被斩击一次",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 6.0,
+        "BulletType": 0,
+        "Duration": 1,
+        "Atk": 0,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1321": {
+    "ID": 0,
+    "Name": "天降神兵",
+    "Desc": "<color=#FFFFFF>铁翼-冲击模式会对目标点位进行俯冲攻击，对周围10米范围内的敌人造成攻击力*150%的普通伤害，</color><color=#E0C480>同时嘲讽敌人3秒。</color>",
+    "SimpleDesc": "<color=#FFFFFF>铁翼-冲击模式会对目标点位进行俯冲攻击，对周围的敌人造成普通伤害，</color><color=#E0C480>同时嘲讽敌人。</color>",
+    "VideoPath": "Res/Video/1321",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2018,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 10.0,
+        "BulletType": 0,
+        "Duration": 300,
+        "Atk": 80000,
+        "ErrorRate": 10000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 7,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1322": {
+    "ID": 0,
+    "Name": "重新部署",
+    "Desc": "<color=#FFFFFF>铁翼-火力模式会在目标点位进行</color><color=#E0C480>阵地部署。</color>",
+    "SimpleDesc": "<color=#FFFFFF>铁翼-火力模式会在目标点位进行</color><color=#E0C480>阵地部署。</color>",
+    "VideoPath": "Res/Video/1322",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2019,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1200,
+        "Radius": 15.0,
+        "BulletType": 0,
+        "Duration": 1,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 7,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1323": {
+    "ID": 0,
+    "Name": "潮汐之盾",
+    "Desc": "召唤水盾，格挡所有来自前方敌人的攻击，持续5秒。<br><color=#E0C480>期间再次使用可结束技能，并挥盾攻击前方敌人，</color>造成1次武器射击伤害和1次冲拳伤害。<br><br><color=#E0C480>举盾时，开火键可使用冲拳，且冲刺强化为【猛撞】，</color>移动距离翻倍，并能击退敌人和造成{0}点普通伤害。",
+    "SimpleDesc": "召唤水盾，格挡所有来自前方敌人的攻击。<color=#E0C480>再次使用可结束技能，并挥盾攻击前方敌人，</color>造成武器伤害和冲拳伤害。<br><color=#E0C480>举盾时，开火键可使用冲拳，且冲刺强化为【猛撞】，</color>能击退敌人并造成伤害。",
+    "VideoPath": "Res/Video/1323",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2010,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1400,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 500,
+        "Atk": 70000,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [
+      1428
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1324": {
+    "ID": 0,
+    "Name": "霜葬",
+    "Desc": "汇聚霜雪之力，对目标造成700点普通伤害，且目标的【终结线】越高则伤害越高。<color=#E0C480>若目标的生命总值低于【终结线】，则会对其进行【终结】。</color><br><br>霜葬的目标处于可【终结】或失衡状态时，后续还会造成随距离递减的范围伤害。",
+    "SimpleDesc": "汇聚霜雪之力，对目标造成伤害。<color=#E0C480>若目标的生命总值低于【终结线】，则将其【终结】。</color>",
+    "VideoPath": "Res/Video/1324",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2021,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1000,
+        "Radius": 2.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 70000,
+        "ErrorRate": 7000.0
+      }
+    },
+    "ExAddSkill": [
+      1328
+    ],
+    "CareerPerformSubType": 3,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1325": {
+    "ID": 0,
+    "Name": "灵墨化形",
+    "Desc": "化身墨灵，持续16秒。此时场内会<color=#E0C480>生成2颗墨珠，拾取后可增加10点“墨韵”。<br><br>按下开火键可消耗15点“墨韵”释放【墨锋四散】，</color>对自身周围5米范围的所有敌人造成450点浊墨伤害。",
+    "SimpleDesc": "化身墨灵并在场内生成墨珠，<color=#E0C480>拾取墨珠增加“墨韵”。按下开火键消耗“墨韵”释放【墨锋四散】，</color>对周围范围内的所有敌人造成浊墨伤害。",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      1326,
+      1918,
+      1920,
+      1921
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1326": {
+    "ID": 0,
+    "Name": "浊墨爆炸",
+    "Desc": "按下鼠标左键消耗1点【墨染值】引发浊墨爆炸，对自身3米范围的目标造成400%的浊墨伤害",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 45000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1328": {
+    "ID": 0,
+    "Name": "#NT#处决（灵佑触发）",
+    "Desc": "#NT#选中单个目标，召唤冰霜裂缝在吟唱结束后根据其【斩杀线】对其造成一次单体伤害并且额外对4m内所有目标造成一次范围伤害。若选中目标血量低于【斩杀线】，将其立即处决并强化本次范围伤害。",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 2.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 70000,
+        "ErrorRate": 7000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1335": {
+    "ID": 0,
+    "Name": "#NT#连续拳",
+    "Desc": "",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1336": {
+    "ID": 0,
+    "Name": "#NT#冲拳",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1670": {
+    "ID": 0,
+    "Name": "游侠雷击",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_THUNDER",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 80000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1918": {
+    "ID": 0,
+    "Name": "#NT#球形浊墨领域",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 7500,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1920": {
+    "ID": 0,
+    "Name": "#NT#通用浊墨伤害",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 10000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1921": {
+    "ID": 0,
+    "Name": "#NT#同心球形浊墨领域",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 16.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 7500,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7141": {
+    "ID": 0,
+    "Name": "#NT#木机甲普攻1",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 135,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7142": {
+    "ID": 0,
+    "Name": "#NT#木机甲跳砍",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 300,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7143": {
+    "ID": 0,
+    "Name": "#NT#木机甲远程普攻",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 140,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7148": {
+    "ID": 0,
+    "Name": "#NT#木机甲普攻2",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 250,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7149": {
+    "ID": 0,
+    "Name": "#NT#木机甲旋风斩",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 800,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 50000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7150": {
+    "ID": 0,
+    "Name": "#NT#木机甲冲击波",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1200,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 120000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7152": {
+    "ID": 0,
+    "Name": "#NT#木机甲自爆",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 30000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7153": {
+    "ID": 0,
+    "Name": "#NT#木机甲人型机能爆发",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [
+      1039
+    ],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 80000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7168": {
+    "ID": 0,
+    "Name": "#NT#园丁植物普攻",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 80,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7169": {
+    "ID": 0,
+    "Name": "#NT#园丁植物立即普攻",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 80,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8503": {
+    "ID": 0,
+    "Name": "#被动剑雨飞弹",
+    "Desc": "#NT#改版桃Q命中发射飞弹",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 10,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 20000,
+        "ErrorRate": 1000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8504": {
+    "ID": 0,
+    "Name": "#被动剑雨直射飞弹",
+    "Desc": "#NT#改版桃武器命中发射飞弹",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 10,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 20000,
+        "ErrorRate": 1000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8505": {
+    "ID": 0,
+    "Name": "#单体破魂斩",
+    "Desc": "向前方发射出一个剑魂，命中敌人后向主目标及其周围15m范围内的敌人进行最多4次斩击，每次斩击造成一次武器伤害，单次技能内同一个敌人只能被斩击一次",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 10,
+        "Radius": 6.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 100,
+        "ErrorRate": 4000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1306": {
+    "ID": 0,
+    "Name": "狂怒",
+    "Desc": "消耗10%的当前生命值进入狂怒状态，持续10秒，获得50%武器最终伤害加成和每次射击命中3%已损生命值回复；期间可以消耗40%的最大生命值再次使用狂怒，刷新持续时间；狂怒结束后回复20%已损生命值",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1600,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 1000,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 5,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1307": {
+    "ID": 0,
+    "Name": "力场屏障",
+    "Desc": "聚合自身全部能量（至少25%），在原地产生一个的方形力场屏障。屏障可以阻挡远程弹道的伤害每1点能量可以抵挡1点伤害。可以通过再次按下E键主动收回，收回损耗剩余能量的50%。若护屏障被击破，则进入修复状态10s，无法回复能量",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 100,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 6,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1311": {
+    "ID": 0,
+    "Name": "妖星",
+    "Desc": "消耗灵力进行妖化，【妖化】状态下，获得20%的移速加成。 每次命中会对敌人附加持续7秒的【妖力侵蚀】，【妖力侵蚀】每秒会对敌人造成28点伤害，至多存在100层。且退出妖化状态前免疫受到的伤害，但每次受到伤害，扣除所受伤害1.5倍的灵力值。 处于妖化状态下，每秒扣除20点灵力，灵力不足时，自动结束妖化状态。",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2002,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 6,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1329": {
+    "ID": 0,
+    "Name": "#NT#变身",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      5327
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1330": {
+    "ID": 0,
+    "Name": "#NT#左右勾拳",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1331": {
+    "ID": 0,
+    "Name": "#NT#蓄力冲拳",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 40000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1332": {
+    "ID": 0,
+    "Name": "#NT#大跳",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [
+      1044
+    ],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1333": {
+    "ID": 0,
+    "Name": "#NT#荆棘花园",
+    "Desc": "#NT#在选定区域生成荆棘花园，生成2颗种子并造成持续伤害，范围内的植物攻速+50%，攻击范围+10m",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 2000,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 3,
+        "Atk": 4000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1334": {
+    "ID": 0,
+    "Name": "#NT#飞转",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1325",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [
+      1044
+    ],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 1500,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      1330,
+      1331,
+      1332,
+      1335,
+      1336
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  }
+}

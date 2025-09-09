@@ -1,0 +1,2296 @@
+﻿{
+  "50100": {
+    "ID": 50100,
+    "Name": "溢芳",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50101,
+      50102
+    ],
+    "MaxLevel": 1,
+    "Desc": "岚烟对普通敌人/精英怪/首领造成伤害时会额外造成其生命总上限的1/0.3/0.15%*状态层数的真实伤害。玩家对带有“岚”状态的敌人造成任意伤害时，岚烟都有20%的几率触发1次数值为（基础伤害*“岚”状态层数）的普通伤害，冷却时间1秒",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "岚烟对普通敌人/精英怪/首领造成伤害时会额外造成其生命总上限的1/0.3/0.15%*状态层数的真实伤害。玩家对带有“岚”状态的敌人造成任意伤害时，岚烟都有20%的几率触发1次数值为（基础伤害*“岚”状态层数）的普通伤害，冷却时间1秒",
+        "BriefDesc": "岚烟对普通敌人/精英怪/首领造成伤害时会额外造成其生命总上限的1/0.3/0.15%*状态层数的真实伤害。玩家对带有“岚”状态的敌人造成任意伤害时，岚烟都有20%的几率触发1次数值为（基础伤害*“岚”状态层数）的普通伤害，冷却时间1秒"
+      }
+    },
+    "IconID": 50102,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50101": {
+    "ID": 50101,
+    "Name": "云绕",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50100,
+      50102
+    ],
+    "MaxLevel": 1,
+    "Desc": "部署操作变为激活/关闭。激活时在自身位置生成烟雾，“岚”状态上限减少75%，每秒对敌人造成（基础伤害*所有敌人的“岚”状态层数）的伤害",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "部署操作变为激活/关闭。激活时在自身位置生成烟雾，“岚”状态上限减少75%，每秒对敌人造成（基础伤害*所有敌人的“岚”状态层数）的伤害",
+        "BriefDesc": "部署操作变为激活/关闭。激活时在自身位置生成烟雾，“岚”状态上限减少75%，每秒对敌人造成（基础伤害*所有敌人的“岚”状态层数）的伤害"
+      }
+    },
+    "IconID": 50102,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50102": {
+    "ID": 50102,
+    "Name": "昙花",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50100,
+      50101
+    ],
+    "MaxLevel": 1,
+    "Desc": "最终伤害-75%。对目标每添加4层“岚”状态，就会对其使用1次次要技能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "最终伤害-75%。对目标每添加4层“岚”状态，就会对其使用1次次要技能",
+        "BriefDesc": "最终伤害-75%。对目标每添加4层“岚”状态，就会对其使用1次次要技能"
+      }
+    },
+    "IconID": 50102,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50103": {
+    "ID": 50103,
+    "Name": "增幅模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "岚烟的基础伤害增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "岚烟的基础伤害+100%。每拥有1点能量，岚烟的伤害增加0.3%",
+        "BriefDesc": "基础伤害+100%。每拥有1点能量，岚烟的伤害增加0.3%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "岚烟的基础伤害+150%。每拥有1点能量，岚烟的伤害增加0.6%",
+        "BriefDesc": "基础伤害+150%。每拥有1点能量，岚烟的伤害增加0.6%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "岚烟的基础伤害+250%。每拥有1点能量，岚烟的伤害增加1%",
+        "BriefDesc": "基础伤害+250%。每拥有1点能量，岚烟的伤害增加1%"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 10,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 100.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 150.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 250.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50104": {
+    "ID": 50104,
+    "Name": "防御模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "施加“岚”状态时有几率额外+1层。每给敌人施加1层“岚”状态，玩家就会获得持续3秒的生命上限和护盾/护甲上限",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "施加“岚”状态时有30%几率额外+1层。每给敌人施加1层“岚”状态，玩家获得2点生命上限和护盾/护甲上限",
+        "BriefDesc": "30%的几率额外+1层。获得2点生命上限和护盾/护甲上限"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "施加“岚”状态时有60%几率额外+1层。每给敌人施加1层“岚”状态，玩家获得4点生命上限和护盾/护甲上限",
+        "BriefDesc": "60%的几率额外+1层。获得4点生命上限和护盾/护甲上限"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "施加“岚”状态时有100%几率额外+1层。每给敌人施加1层“岚”状态，玩家获得6点生命上限和护盾/护甲上限",
+        "BriefDesc": "100%的几率额外+1层。获得6点生命上限和护盾/护甲上限"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 6,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50105": {
+    "ID": 50105,
+    "Name": "迅捷模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "释放烟雾时，自身每有10%的移速加成，烟雾范围+3%（最多+30%）。烟雾内自身和队友的移动速度增加，敌人的移动速度减少",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "释放烟雾时，自身每有10%的移速加成，烟雾范围+3%（最多+30%）。烟雾内自身和队友的移动速度+10%，敌人的移动速度-20%",
+        "BriefDesc": "自身和队友的移动速度+10%，敌人的移动速度-20%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "释放烟雾时，自身每有10%的移速加成，烟雾范围+3%（最多+30%）。烟雾内自身和队友的移动速度+20%，敌人的移动速度-30%",
+        "BriefDesc": "自身和队友的移动速度+20%，敌人的移动速度-30%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "释放烟雾时，自身每有10%的移速加成，烟雾范围+3%（最多+30%）。烟雾内自身和队友的移动速度+30%，敌人的移动速度-40%",
+        "BriefDesc": "自身和队友的移动速度+30%，敌人的移动速度-40%"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 5,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50106": {
+    "ID": 50106,
+    "Name": "特化模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "使用主要技能后，一段时间内施加的“岚”状态的持续时间+1秒，每施加10层“岚”状态，持续时间就会回复少许",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "使用主要技能后，6秒内施加的“岚”状态的持续时间+1秒，每施加10层“岚”状态，持续时间回复0.5秒",
+        "BriefDesc": "6秒内施加的“岚”状态的持续时间+1秒；持续时间回复0.5秒"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "使用主要技能后，8秒内施加的“岚”状态的持续时间+1秒，每施加10层“岚”状态，持续时间回复1秒",
+        "BriefDesc": "8秒内施加的“岚”状态的持续时间+1秒；持续时间回复1秒"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "使用主要技能后，15秒内施加的“岚”状态的持续时间+1秒，每施加10层“岚”状态，持续时间回复1.5秒",
+        "BriefDesc": "15秒内施加的“岚”状态的持续时间+1秒；持续时间回复1.5秒"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 8,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50107": {
+    "ID": 50107,
+    "Name": "扩容模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "能量上限增加。敌人每有1层“岚”状态，所有的能量回复效果提升",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量上限+60。敌人每有1层“岚”状态，所有的能量回复效果提升1%",
+        "BriefDesc": "能量上限+60。能量回复效果提升1%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "能量上限+90。敌人每有1层“岚”状态，所有的能量回复效果提升1.5%",
+        "BriefDesc": "能量上限+90。能量回复效果提升1.5%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "能量上限+120。敌人每有1层“岚”状态，所有的能量回复效果提升2%",
+        "BriefDesc": "能量上限+120。能量回复效果提升2%"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 7,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 60.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 90.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 120.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50108": {
+    "ID": 50108,
+    "Name": "聚能模块",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "“岚”状态层数上限增加。敌人每有1层“岚”状态，受到的伤害+4%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "“岚”状态层数上限+1。敌人每有1层“岚”状态，受到的伤害+4%",
+        "BriefDesc": "层数上限+1"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "“岚”状态层数上限+2。敌人每有1层“岚”状态，受到的伤害+4%",
+        "BriefDesc": "层数上限+2"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "“岚”状态层数上限+3。敌人每有1层“岚”状态，受到的伤害+4%",
+        "BriefDesc": "层数上限+3"
+      }
+    },
+    "IconID": 50103,
+    "TypeIconID": 0,
+    "SortWeight": 9,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50120": {
+    "ID": 50120,
+    "Name": "逐星",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50121,
+      50122
+    ],
+    "MaxLevel": 1,
+    "Desc": "攻击方式变为发射激光，伤害类型变为武器伤害，射击频率提升100%，每道激光的能量消耗降低50%。碧霄每造成4次伤害，下次伤害会额外触发1次主武器必定暴击的射击",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "攻击方式变为发射激光，伤害类型变为武器伤害，射击频率提升100%，每道激光的能量消耗降低50%。碧霄每造成4次伤害，下次伤害会额外触发1次主武器必定暴击的射击",
+        "BriefDesc": "攻击方式变为发射激光，伤害类型变为武器伤害，射击频率提升100%，每道激光的能量消耗降低50%。碧霄每造成4次伤害，下次伤害会额外触发1次主武器必定暴击的射击"
+      }
+    },
+    "IconID": 50105,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 100.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 2.0
+      }
+    }
+  },
+  "50121": {
+    "ID": 50121,
+    "Name": "破空",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50120,
+      50122,
+      50207
+    ],
+    "MaxLevel": 1,
+    "Desc": "碧霄不再自动攻击敌人。玩家每造成6次伤害，碧霄将对玩家下次造成伤害的目标立即发射一颗飞弹。能量耗尽后在回复至上限前，将不再发射飞弹，在此期间玩家每造成1次伤害，回复0.5%的能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄不再自动攻击敌人。玩家每造成6次伤害，碧霄将对玩家下次造成伤害的目标立即发射一颗飞弹。能量耗尽后在回复至上限前，将不再发射飞弹，在此期间玩家每造成1次伤害，回复0.5%的能量",
+        "BriefDesc": "碧霄不再自动攻击敌人。玩家每造成6次伤害，碧霄将对玩家下次造成伤害的目标立即发射一颗飞弹。能量耗尽后在回复至上限前，将不再发射飞弹，在此期间玩家每造成1次伤害，回复0.5%的能量"
+      }
+    },
+    "IconID": 50105,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50122": {
+    "ID": 50122,
+    "Name": "震霆",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50120,
+      50121
+    ],
+    "MaxLevel": 1,
+    "Desc": "碧霄射击将不再消耗能量，每有1点能量，碧霄的最终伤害提高0.5%。碧霄5秒内未造成伤害，则能量以每秒+4的速度递增消耗，最多每秒消耗20点能量。\n能量到达40点：射击频率+50%；\n能量到达80点：碧霄的最终伤害加成提高至0.8%\n能量到达160点：命中目标后，对其5米范围内的一名敌人额外造成1次伤害\n能量到达200点：射击附带元素属性，且有50%的几率触发元素异常",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄射击将不再消耗能量，每有1点能量，碧霄的最终伤害提高0.5%。碧霄5秒内未造成伤害，则能量以每秒+4的速度递增消耗，最多每秒消耗20点能量。\n能量到达40点：射击频率+50%；\n能量到达80点：碧霄的最终伤害加成提高至0.8%\n能量到达160点：命中目标后，对其5米范围内的一名敌人额外造成1次伤害\n能量到达200点：射击附带元素属性，且有50%的几率触发元素异常",
+        "BriefDesc": "碧霄射击将不再消耗能量，每有1点能量，碧霄的最终伤害提高0.5%。碧霄5秒内未造成伤害，则能量以每秒+4的速度递增消耗，最多每秒消耗20点能量。\n能量到达40点：射击频率+50%；\n能量到达80点：碧霄的最终伤害加成提高至0.8%\n能量到达160点：命中目标后，对其5米范围内的一名敌人额外造成1次伤害\n能量到达200点：射击附带元素属性，且有50%的几率触发元素异常"
+      }
+    },
+    "IconID": 50105,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": -50.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50123": {
+    "ID": 50123,
+    "Name": "聚能模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "当前能量不低于50%时，能量消耗+3点，额外造成1次伤害。当前能量小于25%时，每秒能量回复增加，最终伤害降低",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "当前能量不低于50%时，能量消耗+3点，额外造成1次75%的伤害。当前能量小于25%时，每秒能量回复+4，最终伤害降低30%",
+        "BriefDesc": "额外造成1次75%的伤害。每秒能量回复+4，最终伤害降低30%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "当前能量不低于50%时，能量消耗+3点，额外造成1次100%的伤害。当前能量小于25%时，每秒能量回复+4，最终伤害降低15%",
+        "BriefDesc": "额外造成1次100%的伤害。每秒能量回复+4，最终伤害降低15%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "当前能量不低于50%时，能量消耗+3点，额外造成1次125%的伤害。当前能量小于25%时，每秒能量回复+4，不再降低最终伤害",
+        "BriefDesc": "额外造成1次125%的伤害。每秒能量回复+4，不再降低最终伤害"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 8,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50124": {
+    "ID": 50124,
+    "Name": "扩容模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "能量上限增加。玩家在碧霄12米范围内可自动为其充能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量上限+30。玩家在碧霄12米范围内时，碧霄每秒回复3点能量",
+        "BriefDesc": "能量上限+30。每秒回复3点能量"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "能量上限+60。玩家在碧霄12米范围内时，碧霄每秒回复4点能量",
+        "BriefDesc": "能量上限+60。每秒回复4点能量"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "能量上限+100。玩家在碧霄12米范围内时，碧霄每秒回复5点能量",
+        "BriefDesc": "能量上限+100。每秒回复5点能量"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 7,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 30.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 60.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 100.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50125": {
+    "ID": 50125,
+    "Name": "转化模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "当前能量不高于能量上限的50%时，使用次要技能会额外消耗50%的使用次数，并回复一定能量（冷却时间6秒）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "当前能量不高于能量上限的50%时，使用次要技能会额外消耗50%的使用次数，并回复能量上限的15%，每额外消耗1次使用次数，回复+2%（冷却时间6秒）",
+        "BriefDesc": "回复能量上限的15%，每额外消耗1次使用次数，回复+2%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "当前能量不高于能量上限的50%时，使用次要技能会额外消耗50%的使用次数，并回复能量上限的20%，每额外消耗1次使用次数，回复+3%（冷却时间6秒）",
+        "BriefDesc": "回复能量上限的20%，每额外消耗1次使用次数，回复+3%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "当前能量不高于能量上限的50%时，使用次要技能会额外消耗50%的使用次数，并回复能量上限的25%，每额外消耗1次使用次数，回复+4%（冷却时间6秒）",
+        "BriefDesc": "回复能量上限的25%，每额外消耗1次使用次数，回复+4%"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 6,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50126": {
+    "ID": 50126,
+    "Name": "特化模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "碧霄每移动一定距离后，下次攻击会对命中目标周围5米范围内的敌人造成禁锢并使其受到的伤害增加50%。碧霄持续静止一段时间后，能量消耗-1并禁锢目标0.5秒",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每移动30米，下次攻击会对命中目标周围5米范围内的敌人禁锢2秒并使其受到的伤害增加50%。碧霄持续静止3秒后，能量消耗-1并禁锢目标0.5秒",
+        "BriefDesc": "每移动30米，下次攻击造成2秒禁锢。持续静止3秒"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "碧霄每移动25米，下次攻击会对命中目标周围5米范围内的敌人禁锢3秒并使其受到的伤害增加50%。碧霄持续静止2.5秒后，能量消耗-1并禁锢目标0.5秒",
+        "BriefDesc": "每移动25米，下次攻击造成3秒禁锢。持续静止2.5秒"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "碧霄每移动20米，下次攻击会对命中目标周围5米范围内的敌人禁锢4秒并使其受到的伤害增加50%。碧霄持续静止2秒后，能量消耗-1并禁锢目标0.5秒",
+        "BriefDesc": "每移动20米，下次攻击造成4秒禁锢。持续静止2秒"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 5,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50127": {
+    "ID": 50127,
+    "Name": "加压模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "射击频率增加。当前能量大于一定阈值时，加成效果翻倍",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "射击频率+30%。当前能量大于能量上限的50%时，加成效果翻倍",
+        "BriefDesc": "射击频率+30%。当前能量大于能量上限的50%时，加成效果翻倍"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "射击频率+40%。当前能量大于能量上限的40%时，加成效果翻倍",
+        "BriefDesc": "射击频率+40%。当前能量大于能量上限的40%时，加成效果翻倍"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "射击频率+50%。当前能量大于能量上限的30%时，加成效果翻倍",
+        "BriefDesc": "射击频率+50%。当前能量大于能量上限的30%时，加成效果翻倍"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 9,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 30.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 40.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 50.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50128": {
+    "ID": 50128,
+    "Name": "增幅模块",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "基础伤害增加。3秒内，根据能量变化，碧霄伤害会额外增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "基础伤害+60%。3秒内，能量变化每有10点，碧霄伤害+15%",
+        "BriefDesc": "基础伤害+60%。3秒内，能量变化每有10点，碧霄伤害+15%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "基础伤害+120%。3秒内，能量变化每有8点，碧霄伤害+15%",
+        "BriefDesc": "基础伤害+120%。3秒内，能量变化每有8点，碧霄伤害+15%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "基础伤害+240%。3秒内，能量变化每有6点，碧霄伤害+15%",
+        "BriefDesc": "基础伤害+240%。3秒内，能量变化每有6点，碧霄伤害+15%"
+      }
+    },
+    "IconID": 50106,
+    "TypeIconID": 0,
+    "SortWeight": 10,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 60.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 120.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 240.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50140": {
+    "ID": 50140,
+    "Name": "独善",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50141,
+      50142
+    ],
+    "MaxLevel": 1,
+    "Desc": "屏障可跟随自身移动，但不再阻挡敌方投射物。能量消耗变为每秒12点，对接触屏障的敌人造成300%的屏障伤害，自身穿过屏障的投射物每造成15次伤害时附带1次120%的屏障伤害",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障可跟随自身移动，但不再阻挡敌方投射物。能量消耗变为每秒12点，对接触屏障的敌人造成300%的屏障伤害，自身穿过屏障的投射物每造成15次伤害时附带1次120%的屏障伤害",
+        "BriefDesc": "屏障可跟随自身移动，但不再阻挡敌方投射物。能量消耗变为每秒12点，对接触屏障的敌人造成300%的屏障伤害，自身穿过屏障的投射物每造成15次伤害时附带1次120%的屏障伤害"
+      }
+    },
+    "IconID": 50108,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50141": {
+    "ID": 50141,
+    "Name": "御道",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50140,
+      50142
+    ],
+    "MaxLevel": 1,
+    "Desc": "基础伤害额外提升200%。生成的屏障会向前移动，并消耗30点能量。该屏障对投射物无阻拦或增伤效果，可穿透敌人。屏障对敌人的减速效果降低50%，命中已被屏障减速的敌人时会造成禁锢，每有5%的减速效果，禁锢持续0.3秒",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "基础伤害额外提升200%。生成的屏障会向前移动，并消耗30点能量。该屏障对投射物无阻拦或增伤效果，可穿透敌人。屏障对敌人的减速效果降低50%，命中已被屏障减速的敌人时会造成禁锢，每有5%的减速效果，禁锢持续0.3秒",
+        "BriefDesc": "基础伤害额外提升200%。生成的屏障会向前移动，并消耗30点能量。该屏障对投射物无阻拦或增伤效果，可穿透敌人。屏障对敌人的减速效果降低50%，命中已被屏障减速的敌人时会造成禁锢，每有5%的减速效果，禁锢持续0.3秒"
+      }
+    },
+    "IconID": 50108,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 200.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50142": {
+    "ID": 50142,
+    "Name": "天幕",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [
+      50140,
+      50141
+    ],
+    "MaxLevel": 1,
+    "Desc": "部署屏障时消耗40点能量，屏障持续4秒，且阻挡敌方投射物将不会消耗能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "部署屏障时消耗40点能量，屏障持续4秒，且阻挡敌方投射物将不会消耗能量",
+        "BriefDesc": "部署屏障时消耗40点能量，屏障持续4秒，且阻挡敌方投射物将不会消耗能量"
+      }
+    },
+    "IconID": 50108,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50143": {
+    "ID": 50143,
+    "Name": "聚能模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "友方投射物穿过屏障时，最终伤害会进一步提高",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "友方投射物穿过屏障时，最终伤害额外提高10%",
+        "BriefDesc": "最终伤害额外提高10%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "友方投射物穿过屏障时，最终伤害额外提高20%",
+        "BriefDesc": "最终伤害额外提高20%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "友方投射物穿过屏障时，最终伤害额外提高30%",
+        "BriefDesc": "最终伤害额外提高30%"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 9,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50144": {
+    "ID": 50144,
+    "Name": "能源模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "屏障每造成3次伤害或自身投射物穿过屏障并击败敌人后，回复能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障每造成3次伤害或自身投射物穿过屏障并击败敌人后，回复能量上限7%的能量",
+        "BriefDesc": "回复能量上限7%的能量"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "屏障每造成3次伤害或自身投射物穿过屏障并击败敌人后，回复能量上限10%的能量",
+        "BriefDesc": "回复能量上限10%的能量"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "屏障每造成3次伤害或自身投射物穿过屏障并击败敌人后，回复能量上限13%的能量",
+        "BriefDesc": "回复能量上限13%的能量"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 6,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50145": {
+    "ID": 50145,
+    "Name": "增幅模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "基础伤害增加。屏障每造成1次伤害，4秒内屏障伤害+20%（最多+100%）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "基础伤害+100%。屏障每造成1次伤害，4秒内屏障伤害+20%（最多+100%）",
+        "BriefDesc": "基础伤害+100%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "基础伤害+200%。屏障每造成1次伤害，4秒内屏障伤害+20%（最多+100%）",
+        "BriefDesc": "基础伤害+200%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "基础伤害+300%。屏障每造成1次伤害，4秒内屏障伤害+20%（最多+100%）",
+        "BriefDesc": "基础伤害+300%"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 10,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 100.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 200.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 300.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50146": {
+    "ID": 50146,
+    "Name": "拓展模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "屏障的长度和高度增加。部署屏障后的2秒内，能量消耗减少（阻挡敌方投射物所消耗的能量不受此加成影响）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障的长度和高度+30%。部署屏障后的2秒内，能量消耗减少10%（阻挡敌方投射物所消耗的能量不受此加成影响）",
+        "BriefDesc": "长度和高度+30%。能量消耗减少10%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "屏障的长度和高度+40%。部署屏障后的2秒内，能量消耗减少20%（阻挡敌方投射物所消耗的能量不受此加成影响）",
+        "BriefDesc": "长度和高度+40%。能量消耗减少20%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "屏障的长度和高度+50%。部署屏障后的2秒内，能量消耗减少30%（阻挡敌方投射物所消耗的能量不受此加成影响）",
+        "BriefDesc": "长度和高度+50%。能量消耗减少30%"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 8,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50147": {
+    "ID": 50147,
+    "Name": "节能模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "阻挡投射物时，额外的能量消耗减少。天幕中屏障的持续时间增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "阻挡投射物时，额外的能量消耗变为原来的80%。天幕中屏障的持续时间+0.3秒",
+        "BriefDesc": "额外的能量消耗变为原来的80%。持续时间+0.3秒"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "阻挡投射物时，额外的能量消耗变为原来的60%。天幕中屏障的持续时间+0.6秒",
+        "BriefDesc": "额外的能量消耗变为原来的60%。持续时间+0.6秒"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "阻挡投射物时，额外的能量消耗变为原来的40%。天幕中屏障的持续时间+1秒",
+        "BriefDesc": "额外的能量消耗变为原来的40%。持续时间+1秒"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 5,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {}
+  },
+  "50148": {
+    "ID": 50148,
+    "Name": "扩容模块",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "能量上限增加。能量低于一定阈值时，额外每秒回复3点能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量上限+30。能量低于20%时，额外每秒回复3点能量",
+        "BriefDesc": "能量上限+30。能量低于20%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "能量上限+60。能量低于30%时，额外每秒回复3点能量",
+        "BriefDesc": "能量上限+60。能量低于30%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "能量上限+100。能量低于40%时，额外每秒回复3点能量",
+        "BriefDesc": "能量上限+100。能量低于40%"
+      }
+    },
+    "IconID": 50109,
+    "TypeIconID": 0,
+    "SortWeight": 7,
+    "Type": "DEVICECOMP_TYPE_DEVICE",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 30.0,
+        "REnergy": 1.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 60.0,
+        "REnergy": 3.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 100.0,
+        "REnergy": 5.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50160": {
+    "ID": 50160,
+    "Name": "扩容组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "能量上限增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量上限+30",
+        "BriefDesc": "能量上限+30"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "能量上限+60",
+        "BriefDesc": "能量上限+60"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "能量上限+100",
+        "BriefDesc": "能量上限+100"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 7,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 30.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 60.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 100.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50161": {
+    "ID": 50161,
+    "Name": "拓展组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器范围增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器范围+10%",
+        "BriefDesc": "秘器范围+10%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器范围+15%",
+        "BriefDesc": "秘器范围+15%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器范围+20%",
+        "BriefDesc": "秘器范围+20%"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 8,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50162": {
+    "ID": 50162,
+    "Name": "能源组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器被部署后，提供能量回复，未部署时提供的效果变为3倍",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器被部署后，+1点能量/秒，未部署时变为3倍",
+        "BriefDesc": "+1点能量/秒"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器被部署后，+2点能量/秒，未部署时变为3倍",
+        "BriefDesc": "+2点能量/秒"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器被部署后，+3点能量/秒，未部署时变为3倍",
+        "BriefDesc": "+3点能量/秒"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 6,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 1.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 2.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 0.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 3.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50163": {
+    "ID": 50163,
+    "Name": "转化组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器每对敌人造成一定次数的伤害，额外回复5点能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器每对敌人造成5次伤害，额外回复5点能量",
+        "BriefDesc": "需要造成5次伤害"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器每对敌人造成4次伤害，额外回复5点能量",
+        "BriefDesc": "需要造成4次伤害"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器每对敌人造成3次伤害，额外回复5点能量",
+        "BriefDesc": "需要造成3次伤害"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 5,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50164": {
+    "ID": 50164,
+    "Name": "攻坚组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器对精英/首领/通幽石的最终伤害提高",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器对精英/首领/通幽石的最终伤害提高15%",
+        "BriefDesc": "最终伤害提升15%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器对精英/首领/通幽石的最终伤害提高30%",
+        "BriefDesc": "最终伤害提升30%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器对精英/首领/通幽石的最终伤害提高50%",
+        "BriefDesc": "最终伤害提升50%"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 9,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50165": {
+    "ID": 50165,
+    "Name": "迅捷组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器每消耗一定能量，获得1次临时的冲刺使用次数（最多存储3次）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器每消耗35点能量，获得1次临时的冲刺使用次数（最多存储3次）",
+        "BriefDesc": "每消耗35点能量"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器每消耗25点能量，获得1次临时的冲刺使用次数（最多存储3次）",
+        "BriefDesc": "每消耗25点能量"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器每消耗15点能量，获得1次临时的冲刺使用次数（最多存储3次）",
+        "BriefDesc": "每消耗15点能量"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 2,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50166": {
+    "ID": 50166,
+    "Name": "补给组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器每消耗一定能量，回复1次次要技能的使用次数和15发随机备弹",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器每消耗35点能量，回复1次次要技能的使用次数和15发随机备弹",
+        "BriefDesc": "每消耗35点能量"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器每消耗25点能量，回复1次次要技能的使用次数和15发随机备弹",
+        "BriefDesc": "每消耗25点能量"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器每消耗15点能量，回复1次次要技能的使用次数和15发随机备弹",
+        "BriefDesc": "每消耗15点能量"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 1,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50167": {
+    "ID": 50167,
+    "Name": "冷却组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器每消耗一定能量，有几率刷新主要技能的冷却时间",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器每消耗35点能量，有20%的几率刷新主要技能的冷却时间",
+        "BriefDesc": "每消耗35点能量，有20%的几率刷新"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器每消耗25点能量，有20%的几率刷新主要技能的冷却时间",
+        "BriefDesc": "每消耗25点能量，有20%的几率刷新"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器每消耗15点能量，有20%的几率刷新主要技能的冷却时间",
+        "BriefDesc": "每消耗15点能量，有20%的几率刷新"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 3,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50168": {
+    "ID": 50168,
+    "Name": "增幅组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "秘器的伤害增加。每拥有1点能量上限，伤害将会额外增加",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "秘器的伤害+50%。每拥有1点能量上限，伤害额外+0.5%",
+        "BriefDesc": "伤害+50%。每拥有1点能量上限，伤害额外+0.5%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "秘器的伤害+100%。每拥有1点能量上限，伤害额外+1%",
+        "BriefDesc": "伤害+100%。每拥有1点能量上限，伤害额外+1%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "秘器的伤害+150%。每拥有1点能量上限，伤害额外+2%",
+        "BriefDesc": "伤害+150%。每拥有1点能量上限，伤害额外+2%"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 10,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {
+      "1": {
+        "Level": 1,
+        "Att": 50.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "2": {
+        "Level": 2,
+        "Att": 100.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      },
+      "3": {
+        "Level": 3,
+        "Att": 150.0,
+        "AttSpeed": 0.0,
+        "EnergyMax": 0.0,
+        "REnergy": 0.0,
+        "EnergyCost": 0.0
+      }
+    }
+  },
+  "50169": {
+    "ID": 50169,
+    "Name": "防御组件",
+    "ExclusiveDevice": [],
+    "ExclusiveHero": [],
+    "ExclusiveComp": [],
+    "MaxLevel": 3,
+    "Desc": "能量回复的一部分会转化为持续5秒的生命上限与护盾/甲上限",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量回复的一部分会转化为持续5秒的生命上限与护盾/甲上限。能量未满时，能量回复的30%；能量已满时，能量回复的60%",
+        "BriefDesc": "能量未满时，能量回复的30%；能量已满时，能量回复的60%"
+      },
+      "2": {
+        "Level": 2,
+        "Desc": "能量回复的一部分会转化为持续5秒的生命上限与护盾/甲上限。能量未满时，能量回复的40%；能量已满时，能量回复的90%",
+        "BriefDesc": "能量未满时，能量回复的40%；能量已满时，能量回复的90%"
+      },
+      "3": {
+        "Level": 3,
+        "Desc": "能量回复的一部分会转化为持续5秒的生命上限与护盾/甲上限。能量未满时，能量回复的50%；能量已满时，能量回复的120%",
+        "BriefDesc": "能量未满时，能量回复的50%；能量已满时，能量回复的120%"
+      }
+    },
+    "IconID": 50110,
+    "TypeIconID": 0,
+    "SortWeight": 4,
+    "Type": "DEVICECOMP_TYPE_COMMON",
+    "Attribute": {}
+  },
+  "50200": {
+    "ID": 50200,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      201
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "獒乌造成爆炸伤害时会施加“岚”状态，该效果对每个敌人有0.4秒的冷却时间",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "獒乌造成爆炸伤害时会施加“岚”状态，该效果对每个敌人有0.4秒的冷却时间",
+        "BriefDesc": "獒乌造成爆炸伤害时会施加“岚”状态，该效果对每个敌人有0.4秒的冷却时间"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50201": {
+    "ID": 50201,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      201
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄每第8次伤害会在目标处额外造成1次300%的爆炸伤害，爆炸范围与触爆手雷相同",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每第8次伤害会在目标处额外造成1次300%的爆炸伤害，爆炸范围与触爆手雷相同",
+        "BriefDesc": "碧霄每第8次伤害会在目标处额外造成1次300%的爆炸伤害，爆炸范围与触爆手雷相同"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50202": {
+    "ID": 50202,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      201
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "双持期间，能量回复速度+50%，屏障对友方投射物的最终伤害提升效果提高60%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "双持期间，能量回复速度+50%，屏障对友方投射物的最终伤害提升效果提高60%",
+        "BriefDesc": "双持期间，能量回复速度+50%，屏障对友方投射物的最终伤害提升效果提高60%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50203": {
+    "ID": 50203,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      205
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "烟雾手雷会在爆炸处释放岚烟的烟雾（冷却时间2秒），该烟雾的持续时间等于烟雾手雷持续时间的33%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "烟雾手雷会在爆炸处释放岚烟的烟雾（冷却时间2秒），该烟雾的持续时间等于烟雾手雷持续时间的33%",
+        "BriefDesc": "烟雾手雷会在爆炸处释放岚烟的烟雾（冷却时间2秒），该烟雾的持续时间等于烟雾手雷持续时间的33%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50204": {
+    "ID": 50204,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      205
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄会优先攻击被禁锢的敌人，且对其造成的最终伤害提高50%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄会优先攻击被禁锢的敌人，且对其造成的最终伤害提高50%",
+        "BriefDesc": "碧霄会优先攻击被禁锢的敌人，且对其造成的最终伤害提高50%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50205": {
+    "ID": 50205,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      205
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "无元素属性的投射物穿过屏障后，附加随机元素属性。当前能量与能量上限每差1点，太子伤害+2.5%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "无元素属性的投射物穿过屏障后，附加随机元素属性。当前能量与能量上限每差1点，太子伤害+2.5%",
+        "BriefDesc": "无元素属性的投射物穿过屏障后，附加随机元素属性。当前能量与能量上限每差1点，太子伤害+2.5%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50206": {
+    "ID": 50206,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      206
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "跃击会消耗当前能量的20%，分别在跃击的起点和终点各生成1次烟雾，冷却时间3秒。当次跃击每消耗5点能量，烟雾范围+5%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "跃击会消耗当前能量的20%，分别在跃击的起点和终点各生成1次烟雾，冷却时间3秒。当次跃击每消耗5点能量，烟雾范围+5%",
+        "BriefDesc": "跃击会消耗当前能量的20%，分别在跃击的起点和终点各生成1次烟雾，冷却时间3秒。当次跃击每消耗5点能量，烟雾范围+5%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50207": {
+    "ID": 50207,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      206
+    ],
+    "ExclusiveComp": [
+      50121
+    ],
+    "MaxLevel": 1,
+    "Desc": "碧霄的攻击变为霰弹枪模式：每次发射5发弹道，最终伤害降低60%。会自动攻击敌人，攻击距离-80%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄的攻击变为霰弹枪模式：每次发射5发弹道，最终伤害降低60%。会自动攻击敌人，攻击距离-80%",
+        "BriefDesc": "碧霄的攻击变为霰弹枪模式：每次发射5发弹道，最终伤害降低60%。会自动攻击敌人，攻击距离-80%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50208": {
+    "ID": 50208,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      206
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "挥砍命中屏障时，会向准星方向释放一道可穿透2次的冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "挥砍命中屏障时，会向准星方向释放一道可穿透2次的冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+        "BriefDesc": "挥砍命中屏障时，会向准星方向释放一道可穿透2次的冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50209": {
+    "ID": 50209,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      207
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "连环闪电命中带有“岚”状态的敌人时在目标处触发5米范围的闪电爆炸",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "连环闪电命中带有“岚”状态的敌人时在目标处触发5米范围的闪电爆炸",
+        "BriefDesc": "连环闪电命中带有“岚”状态的敌人时在目标处触发5米范围的闪电爆炸"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50210": {
+    "ID": 50210,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      207
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄命中敌人后对目标触发1次惊雷（冷却时间0.5秒）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄命中敌人后对目标触发1次惊雷（冷却时间0.5秒）",
+        "BriefDesc": "碧霄命中敌人后对目标触发1次惊雷（冷却时间0.5秒）"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50211": {
+    "ID": 50211,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      207
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "自身投射物穿过屏障并暴击时，会对目标周围15米范围内的1名敌人造成数值为此次伤害50%的真实伤害",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "自身投射物穿过屏障并暴击时，会对目标周围15米范围内的1名敌人造成数值为此次伤害50%的真实伤害",
+        "BriefDesc": "自身投射物穿过屏障并暴击时，会对目标周围15米范围内的1名敌人造成数值为此次伤害50%的真实伤害"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50212": {
+    "ID": 50212,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      212
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "对目标添加飞花标记或造成8次飞花伤害时，会额外施加1层“岚”状态",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "对目标添加飞花标记或造成8次飞花伤害时，会额外施加1层“岚”状态",
+        "BriefDesc": "对目标添加飞花标记或造成8次飞花伤害时，会额外施加1层“岚”状态"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50213": {
+    "ID": 50213,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      212
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄每次攻击都有50%几率发射1把飞剑并为“剑心”充能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每次攻击都有50%几率发射1把飞剑并为“剑心”充能",
+        "BriefDesc": "碧霄每次攻击都有50%几率发射1把飞剑并为“剑心”充能"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50214": {
+    "ID": 50214,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      212
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "飞剑穿过屏障时，会额外消耗4点能量使飞剑附带飞花的伤害和效果（冷却时间1秒）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "飞剑穿过屏障时，会额外消耗4点能量使飞剑附带飞花的伤害和效果（冷却时间1秒）",
+        "BriefDesc": "飞剑穿过屏障时，会额外消耗4点能量使飞剑附带飞花的伤害和效果（冷却时间1秒）"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50215": {
+    "ID": 50215,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      213
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "添加“岚”状态后，8秒内自身移动速度+3%，该移速加成的层数上限等于能量上限的20%。自身每拥有1%的移动速度加成，技能伤害+2%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "添加“岚”状态后，8秒内自身移动速度+3%，该移速加成的层数上限等于能量上限的20%。自身每拥有1%的移动速度加成，技能伤害+2%",
+        "BriefDesc": "添加“岚”状态后，8秒内自身移动速度+3%，该移速加成的层数上限等于能量上限的20%。自身每拥有1%的移动速度加成，技能伤害+2%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50216": {
+    "ID": 50216,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      213
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄造成伤害时，有几率造成2倍伤害。每有1层拳意，几率+1%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄造成伤害时，有几率造成2倍伤害。每有1层拳意，几率+1%",
+        "BriefDesc": "碧霄造成伤害时，有几率造成2倍伤害。每有1层拳意，几率+1%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50217": {
+    "ID": 50217,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      213
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "冲拳命中屏障时，会向准星方向释放一道冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "冲拳命中屏障时，会向准星方向释放一道冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能",
+        "BriefDesc": "冲拳命中屏障时，会向准星方向释放一道冲击波，对所有被冲击波命中的敌人无消耗使用一次次要技能"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50218": {
+    "ID": 50218,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      214
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "能量不低于50%时，镇妖命中敌人会消耗5点能量并施加1层“岚”状态",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "能量不低于50%时，镇妖命中敌人会消耗5点能量并施加1层“岚”状态",
+        "BriefDesc": "能量不低于50%时，镇妖命中敌人会消耗5点能量并施加1层“岚”状态"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50219": {
+    "ID": 50219,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      214
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄每造成1次伤害，武器+1“临时等级”，持续8秒。临时等级最多等于主/副武器中最高的武器等级",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每造成1次伤害，武器+1“临时等级”，持续8秒。临时等级最多等于主/副武器中最高的武器等级",
+        "BriefDesc": "碧霄每造成1次伤害，武器+1“临时等级”，持续8秒。临时等级最多等于主/副武器中最高的武器等级"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50220": {
+    "ID": 50220,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      214
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "破魂穿过屏障后，【猛击】次数+2。破魂的范围会随着屏障长度/宽度的提升而提升",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "破魂穿过屏障后，【猛击】次数+2。破魂的范围会随着屏障长度/宽度的提升而提升",
+        "BriefDesc": "破魂穿过屏障后，【猛击】次数+2。破魂的范围会随着屏障长度/宽度的提升而提升"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50221": {
+    "ID": 50221,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002,
+      1003
+    ],
+    "ExclusiveHero": [
+      215
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "璃和秘器在消耗能量时，其中的50%会为对方进行充能",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "璃和秘器在消耗能量时，其中的50%会为对方进行充能",
+        "BriefDesc": "璃和秘器在消耗能量时，其中的50%会为对方进行充能"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50222": {
+    "ID": 50222,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      216
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "每有1张卡牌穿过屏障，则屏障对友方投射物的最终伤害提升效果提高2%，持续4秒",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "每有1张卡牌穿过屏障，则屏障对友方投射物的最终伤害提升效果提高2%，持续4秒",
+        "BriefDesc": "每有1张卡牌穿过屏障，则屏障对友方投射物的最终伤害提升效果提高2%，持续4秒"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50223": {
+    "ID": 50223,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      216
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "每施加1层“岚”状态，有2%的几率获得1次秘卷升级次数。每剩余1次秘卷升级次数，技能伤害+12%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "每施加1层“岚”状态，有2%的几率获得1次秘卷升级次数。每剩余1次秘卷升级次数，技能伤害+12%",
+        "BriefDesc": "每施加1层“岚”状态，有2%的几率获得1次秘卷升级次数。每剩余1次秘卷升级次数，技能伤害+12%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50224": {
+    "ID": 50224,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      216
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄每造成3次伤害，获得1个当前概率最高的【星象】，有20%的几率获得【幻变星象】",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每造成3次伤害，获得1个当前概率最高的【星象】，有20%的几率获得【幻变星象】",
+        "BriefDesc": "碧霄每造成3次伤害，获得1个当前概率最高的【星象】，有20%的几率获得【幻变星象】"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50225": {
+    "ID": 50225,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      217
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "岚烟的基础能量消耗+50%，会额外在铁翼位置生成1次烟雾。敌人每有1层“岚”状态，对其造成的技能伤害+25%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "岚烟的基础能量消耗+50%，会额外在铁翼位置生成1次烟雾。敌人每有1层“岚”状态，对其造成的技能伤害+25%",
+        "BriefDesc": "岚烟的基础能量消耗+50%，会额外在铁翼位置生成1次烟雾。敌人每有1层“岚”状态，对其造成的技能伤害+25%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50226": {
+    "ID": 50226,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      217
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "铁翼冲击模式下发射冲击波时，碧霄也会发射冲击波。铁翼火力模式下发射肩炮时，碧霄也会发射肩炮。伤害受碧霄伤害加成影响。",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "铁翼冲击模式下发射冲击波时，碧霄也会发射冲击波。铁翼火力模式下发射肩炮时，碧霄也会发射肩炮。伤害受碧霄伤害加成影响。",
+        "BriefDesc": "铁翼冲击模式下发射冲击波时，碧霄也会发射冲击波。铁翼火力模式下发射肩炮时，碧霄也会发射肩炮。伤害受碧霄伤害加成影响。"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50227": {
+    "ID": 50227,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      217
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "屏障激活且自身未装配“御道”时，铁翼面前也会展开一道相同效果的屏障。",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障激活且自身未装配“御道”时，铁翼面前也会展开一道相同效果的屏障。",
+        "BriefDesc": "屏障激活且自身未装配“御道”时，铁翼面前也会展开一道相同效果的屏障。"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50228": {
+    "ID": 50228,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      215
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "岚烟的基础能量消耗+50%，施加“岚”状态时会额外增加1层，且有30%几率触发腐蚀异常。当能量低于40%时，消耗璃自身50%的能量，并回复对应2倍数值的岚烟能量（冷却时间5秒）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "岚烟的基础能量消耗+50%，施加“岚”状态时会额外增加1层，且有30%几率触发腐蚀异常。当能量低于40%时，消耗璃自身50%的能量，并回复对应2倍数值的岚烟能量（冷却时间5秒）",
+        "BriefDesc": "岚烟的基础能量消耗+50%，施加“岚”状态时会额外增加1层，且有30%几率触发腐蚀异常。当能量低于40%时，消耗璃自身50%的能量，并回复对应2倍数值的岚烟能量（冷却时间5秒）"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50229": {
+    "ID": 50229,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      218
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "击碎“破绽”时，岚烟将消耗2点能量并对目标敌人施加2层“岚”状态",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "击碎“破绽”时，岚烟将消耗2点能量并对目标敌人施加2层“岚”状态",
+        "BriefDesc": "击碎“破绽”时，岚烟将消耗2点能量并对目标敌人施加2层“岚”状态"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50230": {
+    "ID": 50230,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      218
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "击碎“破绽”时，碧霄将消耗2倍能量对目标额外攻击1次。碧霄的伤害有25%的概率使目标进入失衡状态",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "击碎“破绽”时，碧霄将消耗2倍能量对目标额外攻击1次。碧霄的伤害有25%的概率使目标进入失衡状态",
+        "BriefDesc": "击碎“破绽”时，碧霄将消耗2倍能量对目标额外攻击1次。碧霄的伤害有25%的概率使目标进入失衡状态"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50231": {
+    "ID": 50231,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      218
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "穿过屏障的子弹，其暴击伤害提高20%。每有10点能量，主武器暴击倍率+0.1x（最多+3x）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "穿过屏障的子弹，其暴击伤害提高20%。每有10点能量，主武器暴击倍率+0.1x（最多+3x）",
+        "BriefDesc": "穿过屏障的子弹，其暴击伤害提高20%。每有10点能量，主武器暴击倍率+0.1x（最多+3x）"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50232": {
+    "ID": 50232,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      219
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "浊墨伤害有30%的概率对敌人施加1层“岚”状态。自身每有30%的移动速度加成，触发概率+10%（触发概率最高为100%）",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "浊墨伤害有30%的概率对敌人施加1层“岚”状态。自身每有30%的移动速度加成，触发概率+10%（触发概率最高为100%）",
+        "BriefDesc": "浊墨伤害有30%的概率对敌人施加1层“岚”状态。自身每有30%的移动速度加成，触发概率+10%（触发概率最高为100%）"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50233": {
+    "ID": 50233,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      219
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "墨咻获得墨影状态时，碧霄也会获得墨影状态加成且能量消耗减少50%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "墨咻获得墨影状态时，碧霄也会获得墨影状态加成且能量消耗减少50%",
+        "BriefDesc": "墨咻获得墨影状态时，碧霄也会获得墨影状态加成且能量消耗减少50%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50234": {
+    "ID": 50234,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      219
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "屏障激活期间，【挥墨成卷】尺寸减少70%，但会连续释放3次",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障激活期间，【挥墨成卷】尺寸减少70%，但会连续释放3次",
+        "BriefDesc": "屏障激活期间，【挥墨成卷】尺寸减少70%，但会连续释放3次"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  }
+}

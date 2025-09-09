@@ -1,0 +1,90 @@
+﻿{
+  "13801": {
+    "EntryIDs": [
+      1013
+    ],
+    "Name": "猛攻",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "Att"
+      }
+    }
+  },
+  "13802": {
+    "EntryIDs": [
+      1014
+    ],
+    "Name": "扩容",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "MaxBullet"
+      }
+    }
+  },
+  "13803": {
+    "EntryIDs": [
+      1015
+    ],
+    "Name": "灵巧",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "FillTime"
+      }
+    }
+  },
+  "13804": {
+    "EntryIDs": [
+      1016
+    ],
+    "Name": "神速",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "AttSpeed"
+      }
+    }
+  },
+  "13805": {
+    "EntryIDs": [
+      1017
+    ],
+    "Name": "暴击",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "CrazyEff"
+      }
+    }
+  },
+  "13806": {
+    "EntryIDs": [
+      1018
+    ],
+    "Name": "多重",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "Trajectory"
+      }
+    }
+  },
+  "13807": {
+    "EntryIDs": [
+      1019
+    ],
+    "Name": "幸运",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "LuckyHit"
+      }
+    }
+  },
+  "13808": {
+    "EntryIDs": [
+      1020
+    ],
+    "Name": "元素",
+    "PropertyEnhance": {
+      "0": {
+        "AddedProperty": "DebuffProb"
+      }
+    }
+  }
+}

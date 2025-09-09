@@ -1,0 +1,56 @@
+﻿{
+  "1001": {
+    "SID": 1001,
+    "Name": "清除",
+    "ItemType": "DICESPECIAL_CLEAR",
+    "EnergyCost": 0,
+    "IconID": 50107,
+    "Desc": "清除",
+    "NotifyID": 9707
+  },
+  "1002": {
+    "SID": 1002,
+    "Name": "重掷",
+    "ItemType": "DICESPECIAL_RETHROW",
+    "EnergyCost": 1,
+    "IconID": 50211,
+    "Desc": "重掷",
+    "NotifyID": 9708
+  },
+  "1003": {
+    "SID": 1003,
+    "Name": "加工",
+    "ItemType": "DICESPECIAL_PROCESS",
+    "EnergyCost": 2,
+    "IconID": 50213,
+    "Desc": "加工",
+    "NotifyID": 9709
+  },
+  "1004": {
+    "SID": 1004,
+    "Name": "二选一",
+    "ItemType": "DICESPECIAL_ALTERNATIVE",
+    "EnergyCost": 2,
+    "IconID": 50211,
+    "Desc": "二选一",
+    "NotifyID": 9710
+  },
+  "1005": {
+    "SID": 1005,
+    "Name": "复制",
+    "ItemType": "DICESPECIAL_COPY",
+    "EnergyCost": 3,
+    "IconID": 50215,
+    "Desc": "复制",
+    "NotifyID": 9711
+  },
+  "1006": {
+    "SID": 1006,
+    "Name": "大小",
+    "ItemType": "DICESPECIAL_MAXORMIN",
+    "EnergyCost": 3,
+    "IconID": 50216,
+    "Desc": "大小",
+    "NotifyID": 9709
+  }
+}

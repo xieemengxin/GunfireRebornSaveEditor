@@ -1,0 +1,5955 @@
+﻿{
+  "5701": {
+    "Name": "野蛮拳套",
+    "IconID": 5701,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未触发暴击时，本次武器/技能的伤害增加35%"
+      },
+      "2": {
+        "Desc": "武器伤害和技能伤害增加50%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5702": {
+    "Name": "偏折护盾",
+    "IconID": 5702,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到来自15米外的最终伤害降低90%，受到来自15米内的最终伤害提高90%"
+      },
+      "2": {
+        "Desc": "主武器为1号位武器时，受到来自15米外的最终伤害降低90%，受到来自15米内的最终伤害提高90%；主武器为2号位武器时，受到来自15米内的最终伤害降低90%，受到来自15米外的最终伤害提高90%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5703": {
+    "Name": "异能之躯",
+    "IconID": 5703,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命上限固定为1点，护盾/护甲上限翻倍"
+      },
+      "2": {
+        "Desc": "护盾/护甲上限翻倍"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5704": {
+    "Name": "血肉之躯",
+    "IconID": 5704,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "所有护盾/护甲转化为生命值，同时每秒回复4%的最大生命值"
+      },
+      "2": {
+        "Desc": "所有护盾/护甲转化为生命值，同时每秒回复4%的最大生命值，每损失1%的生命值，该回复效果增强4%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5705": {
+    "Name": "救命稻草",
+    "IconID": 5705,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命值归零时触发，5秒内生命值将维持在1点。持续时间内击败任意敌人，回复50%的最大值生命值和50%的最大护盾值/护甲值，效果结束后秘卷销毁"
+      },
+      "2": {
+        "Desc": "生命值归零时触发，5秒内生命值将维持在1点。持续时间内击败任意敌人，回复50%的最大值生命值和50%的最大护盾值/护甲值（冷却时间120秒）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5706": {
+    "Name": "铁毛公鸡",
+    "IconID": 5706,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在行脚商处购买的第一件商品不会消耗铜币（不可丢弃）"
+      },
+      "2": {
+        "Desc": "在行脚商处购买的第一件商品不消耗铜币；灵佑使和奇货商处的随机一件商品不消耗精魄（不可丢弃）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5707": {
+    "Name": "浸血弹药",
+    "IconID": 5707,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器无法自动换弹，当弹夹为空时仍可以继续射击，此时每次射击会对自身造成生命总值1%的伤害"
+      },
+      "2": {
+        "Desc": "武器无法自动换弹，当弹夹为空时仍可以继续射击，此时每次射击会对自身造成生命总值1%的伤害，同时武器伤害增加10%，持续5秒（最高100%）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1022
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5708": {
+    "Name": "六发夺命",
+    "IconID": 5708,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每射击5次后，下一次射击的武器伤害增加80%（换弹时重置次数）"
+      },
+      "2": {
+        "Desc": "每射击5次后，下一次射击的武器伤害增加160%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5709": {
+    "Name": "改良弹夹",
+    "IconID": 5709,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取的弹药会直接补充至弹夹内；拾取弹药后，直到下次换弹前移动速度增加25%"
+      },
+      "2": {
+        "Desc": "拾取的弹药会直接补充至弹夹内；拾取弹药后，直到下次换弹前移动速度增加25%，武器伤害增加50%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5710": {
+    "Name": "先声夺人",
+    "IconID": 5710,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "弹夹内的第一发子弹武器伤害增加50%"
+      },
+      "2": {
+        "Desc": "弹夹内前30%的子弹（包含第一发）武器伤害增加60%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5711": {
+    "Name": "虚张声势",
+    "IconID": 5711,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "当生命值为满时，造成的所有伤害增加25%"
+      },
+      "2": {
+        "Desc": "当生命值为满时，造成的所有伤害增加50%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5712": {
+    "Name": "破釜沉舟",
+    "IconID": 5712,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "当护盾值/护甲值为0时，移动速度增加50%，且所有伤害增加50%，护盾回复的时间间隔变为原来4倍"
+      },
+      "2": {
+        "Desc": "当护盾值/护甲值为0时，移动速度增加50%，且所有伤害增加50%（该加成最少持续10秒）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5713": {
+    "Name": "元素圣物",
+    "IconID": 5713,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%"
+      },
+      "2": {
+        "Desc": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%，触发元素异常概率增加5%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5714": {
+    "Name": "元素馈赠",
+    "IconID": 5714,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每造成一次元素异常，回复1%的最大生命值，并获得5发主武器相应类型的弹药补给（冷却时间1秒）"
+      },
+      "2": {
+        "Desc": "每造成一次元素异常，回复1%的最大生命值和1%的护盾/护甲，并补充5发弹药到主武器弹夹（冷却时间1秒）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5715": {
+    "Name": "元素奥能",
+    "IconID": 5715,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "元素伤害增加25%; 触发元素异常时，会将元素异常扩散给目标附近的一个随机敌人"
+      },
+      "2": {
+        "Desc": "元素伤害增加25%; 触发元素异常时，会将元素异常扩散给目标周围5米范围内的所有敌人"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5716": {
+    "Name": "三重轮回",
+    "IconID": 5716,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾恢复时间间隔变为原来的2倍，护盾恢复速度降低50%，同时获得2次额外的重生机会（效果结束后秘卷销毁）"
+      },
+      "2": {
+        "Desc": "获得2次额外的重生机会（效果结束后秘卷销毁）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5717": {
+    "Name": "鲜血圣物",
+    "IconID": 5717,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命上限提升50%，伤害抗性-50%。每次造成伤害会恢复已损失生命值*30%的生命值，冷却时间0.5秒"
+      },
+      "2": {
+        "Desc": "生命上限提升50%，每次造成伤害会恢复已损失生命值*30%的生命值，冷却时间0.5秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5718": {
+    "Name": "双倍惊喜",
+    "IconID": 5718,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "次要技能储存上限增加100%"
+      },
+      "2": {
+        "Desc": "次要技能储存上限增加100%，使用次要技能时有50%的概率不消耗使用次数"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5719": {
+    "Name": "回光返照",
+    "IconID": 5719,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "若玩家单次受到的伤害超过生命总上限的20%，重置所有技能的冷却时间，冷却时间2秒"
+      },
+      "2": {
+        "Desc": "若玩家单次受到的伤害超过生命总上限的20%，重置所有技能的冷却时间，并获得一次临时的主要技能使用次数（不可叠加）。冷却时间2秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "2": {
+        "DetailLabel": [
+          1023
+        ]
+      },
+      "1": {
+        "DetailLabel": [
+          1023
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5720": {
+    "Name": "鹰眼瞄具",
+    "IconID": 5720,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "所有武器的暴击倍率+2x，但未触发暴击时，武器的最终伤害减半。拥有倍镜的武器，开镜后，倍镜的放大倍数翻倍"
+      },
+      "2": {
+        "Desc": "所有武器的暴击倍率+2x。拥有倍镜的武器，开镜后，倍镜的放大倍数翻倍"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1007
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1007
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5723": {
+    "Name": "巨人杀手",
+    "IconID": 5723,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "攻击时有10%的几率对敌人额外造成其当前生命值15%的真实伤害，最高2000点"
+      },
+      "2": {
+        "Desc": "攻击时有10%的几率对敌人额外造成其生命上限15%的真实伤害（最高造成组队人数x5000点伤害）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5724": {
+    "Name": "阴阳魔镜",
+    "IconID": 5724,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每12秒会在“阴”和“阳”状态间切换，“阴”：伤害抗性+20%，“阳”：所造成的伤害增加50%"
+      },
+      "2": {
+        "Desc": "对敌人造成伤害后，获得“阳”效果：武器和技能伤害增加50%，持续12秒；受到敌人的伤害后，获得“阴”效果：伤害抗性+20%，持续12秒"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5725": {
+    "Name": "元素魔方",
+    "IconID": 5725,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次换弹后，随机指定一种元素属性，使其元素伤害增加50%"
+      },
+      "2": {
+        "Desc": "换弹后，随机指定两种元素属性，使其元素伤害增加50%，元素异常的触发概率翻倍"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5726": {
+    "Name": "双刃之剑",
+    "IconID": 5726,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击败一个敌人，所造成的伤害增加1%，同时自身的伤害抗性-0.2%"
+      },
+      "2": {
+        "Desc": "每击败一个敌人，所造成的伤害增加1%；同时自身的伤害抗性-0.2%（最多-20%）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5727": {
+    "Name": "魔鬼契约",
+    "IconID": 5727,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命上限减少50%，铜币获取量增加50%"
+      },
+      "2": {
+        "Desc": "铜币获取量增加50%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5728": {
+    "Name": "弹药腰带",
+    "IconID": 5728,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "携弹量翻倍"
+      },
+      "2": {
+        "Desc": "携弹量增加150%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5729": {
+    "Name": "雪地战靴",
+    "IconID": 5729,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "免疫减速效果，受到的陷阱伤害额外降低50%"
+      },
+      "2": {
+        "Desc": "免疫减速效果和陷阱伤害"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5730": {
+    "Name": "忍者无敌",
+    "IconID": 5730,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每3秒增加30层计数，每层使幸运一击几率+0.5%（最多叠加90层），造成武器伤害后减少10层"
+      },
+      "2": {
+        "Desc": "每3秒增加30层计数，每层使幸运一击几率+0.5%（最多叠加120层），造成武器伤害后减少8层"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5731": {
+    "Name": "绝地反击",
+    "IconID": 5731,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到伤害后，未来3秒内射击必然触发暴击"
+      },
+      "2": {
+        "Desc": "受到伤害后，未来6秒内射击必然触发暴击"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5732": {
+    "Name": "银质徽章",
+    "IconID": 5732,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击败敌人或摧毁阻挡后，护盾将立即开始回复"
+      },
+      "2": {
+        "Desc": "击败敌人或摧毁阻挡后，护盾将立即开始回复，且护盾的回复速度增加50%，持续6秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5733": {
+    "Name": "金质徽章",
+    "IconID": 5733,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次使用主要技能或冲刺技能，回复15%的最大护盾值/护甲值"
+      },
+      "2": {
+        "Desc": "每次使用主要技能、次要技能或冲刺技能，回复15%的最大护盾值/护甲值"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5734": {
+    "Name": "灵猫九命",
+    "IconID": 5734,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "伤害抗性-100%，但每次受到的伤害不会超过生命总上限的14%"
+      },
+      "2": {
+        "Desc": "伤害抗性-100%，但每次受到的伤害不会超过生命总上限的11%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1023
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1023
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5735": {
+    "Name": "魔术弹夹",
+    "IconID": 5735,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "换弹时有33%的几率不消耗备弹，且此弹夹的武器伤害增加30%"
+      },
+      "2": {
+        "Desc": "换弹时有33%的几率不消耗备弹，并增加与弹夹容量相等的弹药至备弹，且此弹夹的武器伤害增加30%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5736": {
+    "Name": "无中生有",
+    "IconID": 5736,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "射击时有20%的几率增加弹夹内的子弹数量"
+      },
+      "2": {
+        "Desc": "射击时有30%的几率增加弹夹内的子弹数量"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5738": {
+    "Name": "厄运诅咒",
+    "IconID": 5738,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "最大生命值减少75%，武器伤害和技能伤害增加75%"
+      },
+      "2": {
+        "Desc": "技能伤害和武器伤害增加75%；当生命值大于25%时，每秒损失2%的生命值"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5739": {
+    "Name": "穿甲子弹",
+    "IconID": 5739,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "暴击伤害的50%无视护甲和护盾"
+      },
+      "2": {
+        "Desc": "暴击伤害无视护甲和护盾"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5740": {
+    "Name": "元素汇流",
+    "IconID": 5740,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "自身周围，每存在一个处于元素异常的敌人，都会使自身的元素伤害增加15%，至多增加75%"
+      },
+      "2": {
+        "Desc": "自身周围，每存在一个处于元素异常的敌人，都会使自身的元素伤害增加15%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5741": {
+    "Name": "元素编织",
+    "IconID": 5741,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "切换武器后必定触发元素异常，持续3秒"
+      },
+      "2": {
+        "Desc": "切换武器后必定触发元素异常，持续6秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5742": {
+    "Name": "生命之源",
+    "IconID": 5742,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次拾取铜币或弹药，生命值回复1点，若生命值已满，则生命上限增加1点，持续10秒"
+      },
+      "2": {
+        "Desc": "每次拾取铜币或弹药，生命值回复1点；同时生命上限增加1点，持续10秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5743": {
+    "Name": "随风而动",
+    "IconID": 5743,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "处于移动状态时，移动的速度越快，伤害抗性增加的越多，最多+20%"
+      },
+      "2": {
+        "Desc": "处于移动状态时，移动的速度越快，伤害抗性增加的越多（最多+20%），造成的伤害越高（最多增加50%武器伤害和技能伤害）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5744": {
+    "Name": "为所欲为",
+    "IconID": 5744,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每持有100枚铜币，武器伤害增加2%"
+      },
+      "2": {
+        "Desc": "每持有100枚铜币，武器伤害增加4%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5745": {
+    "Name": "坚如磐石",
+    "IconID": 5745,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "静止时，所造成的伤害增加50%（移动后，在4秒内衰减至0）"
+      },
+      "2": {
+        "Desc": "静止时，所造成的伤害增加80%；开始移动后，伤害加成仍会持续4秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5746": {
+    "Name": "愈挫愈坚",
+    "IconID": 5746,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每损失1%的生命值，伤害抗性+0.5%"
+      },
+      "2": {
+        "Desc": "每损失1%的生命总值，伤害抗性+0.8%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5747": {
+    "Name": "妙手空空",
+    "IconID": 5747,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击败敌人或摧毁阻挡后，2秒内射击不消耗弹药"
+      },
+      "2": {
+        "Desc": "击败敌人或摧毁阻挡后，4秒内射击不消耗弹药"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5748": {
+    "Name": "军火商人",
+    "IconID": 5748,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每消耗100发弹药，伤害抗性+10%，武器伤害和技能伤害增加30%，持续10秒"
+      },
+      "2": {
+        "Desc": "每消耗10发弹药，伤害抗性+10%，武器伤害和技能伤害增加30%，持续3秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5749": {
+    "Name": "无光之盾",
+    "IconID": 5749,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每30秒获得3层无光之盾，每层无光之盾可以抵挡一次伤害，抵挡后消失，最多保留3层无光之盾"
+      },
+      "2": {
+        "Desc": "每30秒获得4层无光之盾，每层无光之盾可以抵挡一次伤害，抵挡后消失，最多保留4层无光之盾"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5750": {
+    "Name": "幽魂皮肤",
+    "IconID": 5750,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每10秒获得1层幽魂皮肤，受到伤害后会消失，每消耗一层幽魂皮肤，护盾值/护甲值回复30%，最多保留3层幽魂皮肤"
+      },
+      "2": {
+        "Desc": "每10秒获得1层幽魂皮肤，受到伤害后会消失，每消耗一层幽魂皮肤，护盾值/护甲值回复100%，最多保留3层幽魂皮肤"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5751": {
+    "Name": "魔术怀表",
+    "IconID": 5751,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次使用冲刺/主要技能，都有33%的几率重置冲刺/主要技能的冷却时间"
+      },
+      "2": {
+        "Desc": "每次使用主要技能或冲刺技能，都有33%的几率重置所有技能的冷却时间"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5752": {
+    "Name": "电磁线圈",
+    "IconID": 5752,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每6秒向周围施放一次电磁脉冲，对敌人造成350点雷电伤害与电击异常。觉醒等级每有1级，伤害增加50点"
+      },
+      "2": {
+        "Desc": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次电磁脉冲，对敌人造成350点雷电伤害与电击异常。觉醒等级每有1级，伤害增加50点"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1004
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1004
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5753": {
+    "Name": "终焉审判",
+    "IconID": 5753,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器攻击可以立即击败生命值低于15%的普通敌人或精英，或生命值低于8%的首领"
+      },
+      "2": {
+        "Desc": "武器及技能攻击可以立即击败生命值低于20%的普通敌人或精英，或生命值低于10%的首领"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5754": {
+    "Name": "异能神速",
+    "IconID": 5754,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每拥有10%的护盾值/护甲值，移动速度增加3%"
+      },
+      "2": {
+        "Desc": "每拥有10%的生命总值，移动速度增加5%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5755": {
+    "Name": "荆棘外壳",
+    "IconID": 5755,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "被命中后，反弹腐蚀伤害。该伤害受护盾/护甲上限、生命上限、与技能伤害影响"
+      },
+      "2": {
+        "Desc": "被命中后，反弹2次腐蚀伤害。该伤害受护盾/护甲上限、生命上限、与技能伤害影响"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1002
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1002
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5756": {
+    "Name": "投币攻击",
+    "IconID": 5756,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次射击命中敌人时，会消耗2枚铜币使本次射击的幸运一击几率增加30%；若触发幸运一击，则不消耗铜币"
+      },
+      "2": {
+        "Desc": "每次命中敌人时消耗2枚铜币使本次的武器伤害增加60%；若5次命中内击败敌人，则返还在该敌人消耗的铜币；若造成暴击/幸运一击/元素异常，则不消耗铜币"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5757": {
+    "Name": "时光如水",
+    "IconID": 5757,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器射击命中时，技能剩余冷却时间-1秒（每2秒可触发一次）"
+      },
+      "2": {
+        "Desc": "武器射击命中时，技能剩余冷却时间-1秒（每1秒可触发一次）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5758": {
+    "Name": "高级弹库",
+    "IconID": 5758,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "射击时优先消耗备用携弹数量，射击时有50%的几率消耗双倍弹药"
+      },
+      "2": {
+        "Desc": "射击时优先消耗备用携弹数量"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5759": {
+    "Name": "凌空打击",
+    "IconID": 5759,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "处在空中时，武器和技能的伤害增加50%"
+      },
+      "2": {
+        "Desc": "处在空中时，武器和技能的伤害增加50%，且受到的伤害额外减少90%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5760": {
+    "Name": "高级跑鞋",
+    "IconID": 5760,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "冲刺技能的冷却时间减半"
+      },
+      "2": {
+        "Desc": "冲刺技能的冷却时间减半，使用冲刺技能时有33%的几率重置其冷却时间"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5761": {
+    "Name": "推进装置",
+    "IconID": 5761,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "冲刺技能可以储存3次"
+      },
+      "2": {
+        "Desc": "冲刺技能可以储存3次，且冲刺距离+3米"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5762": {
+    "Name": "子弹银行",
+    "IconID": 5762,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取的任一弹药将转化为主武器的弹药类型"
+      },
+      "2": {
+        "Desc": "拾取的任一弹药将转化为主武器的弹药类型，同时获得3铜币"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5763": {
+    "Name": "淘金工人",
+    "IconID": 5763,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在自身7米范围内死亡的敌人会掉落双倍的基础奖励"
+      },
+      "2": {
+        "Desc": "在自身15米范围内死亡的敌人会掉落双倍的基础奖励，若在7米范围内则掉落三倍的基础奖励"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5764": {
+    "Name": "美食专家",
+    "IconID": 5764,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取包子后，生命值会回复满值"
+      },
+      "2": {
+        "Desc": "拾取包子后，生命值会回复满值，且护盾/护甲上限+50，持续20秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5765": {
+    "Name": "战场老兵",
+    "IconID": 5765,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在自身7米范围内每击败一个敌人，生命上限增加1点"
+      },
+      "2": {
+        "Desc": "在自身7米范围内每击败一个敌人，护盾/护甲上限增加1点"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5766": {
+    "Name": "精英杀手",
+    "IconID": 5766,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击败或协助击败一个精英/首领，所造成的伤害增加10%"
+      },
+      "2": {
+        "Desc": "每击败或协助击败一个精英/首领，所造成的伤害增加10%（包括获得秘卷前的击败）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5767": {
+    "Name": "随缘枪法",
+    "IconID": 5767,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "幸运一击几率增加20%，未造成幸运一击时，武器伤害减少20%"
+      },
+      "2": {
+        "Desc": "幸运一击几率增加20%，未命中弱点时也有20%的几率造成暴击"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5768": {
+    "Name": "元素折磨",
+    "IconID": 5768,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "攻击处于元素异常的敌人时，幸运一击几率增加20%"
+      },
+      "2": {
+        "Desc": "攻击处于元素异常的敌人时，幸运一击几率增加20%；攻击未处于元素异常的敌人时，20%的几率对其造成元素异常"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012,
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012,
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5769": {
+    "Name": "中场休息",
+    "IconID": 5769,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "切换武器或换弹后，在1秒内免疫伤害（冷却时间2秒）"
+      },
+      "2": {
+        "Desc": "切换武器后，在0.5秒内免疫伤害"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5770": {
+    "Name": "疾速追杀",
+    "IconID": 5770,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用冲刺技能后，幸运一击几率增加50%，持续2秒"
+      },
+      "2": {
+        "Desc": "使用冲刺技能后，幸运一击几率增加50%，持续2秒；造成幸运一击后，冲刺技能剩余冷却时间减少1秒"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5771": {
+    "Name": "狂战之魂",
+    "IconID": 5771,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命值每降低1%，幸运一击几率增加0.5%"
+      },
+      "2": {
+        "Desc": "生命总值每降低1%，幸运一击几率增加1%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012,
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5772": {
+    "Name": "无情打击",
+    "IconID": 5772,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "暴击时，幸运一击几率增加50%；未暴击时，幸运一击几率减少50%"
+      },
+      "2": {
+        "Desc": "暴击时，幸运一击几率增加50%；造成幸运一击时，暴击倍率+0.5x"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5773": {
+    "Name": "强化蛋壳",
+    "IconID": 5773,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾值/护甲值不为0时，伤害抗性+15%，护盾值/护甲值为0时，伤害抗性-15%"
+      },
+      "2": {
+        "Desc": "护盾值/护甲值不为0时，伤害抗性+15%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5774": {
+    "Name": "战术优势",
+    "IconID": 5774,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用冲刺技能后，3秒内移动速度提升40%"
+      },
+      "2": {
+        "Desc": "使用冲刺技能后，3秒内移动速度及射击速度提升40%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5775": {
+    "Name": "复原灵龛",
+    "IconID": 5775,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在5秒内未受到伤害时，每秒生命值恢复5%，受到伤害后会中断恢复，单次最多回复50%"
+      },
+      "2": {
+        "Desc": "在5秒内未受到伤害时，每秒生命值恢复5%，受到伤害后，恢复效果仍然会持续5秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5776": {
+    "Name": "驱邪护符",
+    "IconID": 5776,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "免疫所有诅咒秘卷的负面效果"
+      },
+      "2": {
+        "Desc": "免疫所有诅咒秘卷的负面效果，且可以丢弃诅咒秘卷"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5777": {
+    "Name": "鸵鸟骑士",
+    "IconID": 5777,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "移动速度+50%，冲刺的冷却时间增加300%"
+      },
+      "2": {
+        "Desc": "移动速度+60%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5778": {
+    "Name": "刷步神器",
+    "IconID": 5778,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每移动1米，会随机恢复一发弹药"
+      },
+      "2": {
+        "Desc": "每移动1米，所有弹药类型的弹药会各恢复一发"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5779": {
+    "Name": "火焰之环",
+    "IconID": 5779,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每6秒向周围施放一次火焰脉冲，对敌人造成350点火焰伤害与燃烧异常。觉醒等级每有1级，伤害增加50点"
+      },
+      "2": {
+        "Desc": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次火焰脉冲，对敌人造成350点火焰伤害与燃烧异常。觉醒等级每有1级，伤害增加50点"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5780": {
+    "Name": "腐蚀领域",
+    "IconID": 5780,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每6秒向周围施放一次腐蚀脉冲，对敌人造成350点腐蚀伤害与腐化异常。觉醒等级每有1级，伤害增加50点"
+      },
+      "2": {
+        "Desc": "每隔6秒或每次对敌人造成暴击伤害时（冷却时间1秒），会向周围释放一次腐蚀脉冲，对敌人造成350点腐蚀伤害与腐化异常。觉醒等级每有1级，伤害增加50点"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1006
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1006
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5781": {
+    "Name": "火焰碎片",
+    "IconID": 5781,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "火焰伤害增加25%，并免疫燃烧异常的持续伤害。自身处于燃烧异常时，加成效果翻倍"
+      },
+      "2": {
+        "Desc": "火焰伤害增加75%，并免疫燃烧异常的持续伤害。"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5782": {
+    "Name": "雷电碎片",
+    "IconID": 5782,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "雷电伤害增加25%，并免疫电击异常的易伤效果。自身处于电击异常时，加成效果翻倍"
+      },
+      "2": {
+        "Desc": "雷电伤害增加75%，并免疫电击异常的易伤效果。"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1003,
+          1004
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1003,
+          1004
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5783": {
+    "Name": "腐蚀碎片",
+    "IconID": 5783,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "腐蚀伤害增加25%，并免疫腐化异常的减速效果。自身处于腐化异常时，加成效果翻倍"
+      },
+      "2": {
+        "Desc": "腐蚀伤害增加75%，并免疫腐化异常的减速效果。"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1002,
+          1006
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1002,
+          1006
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5784": {
+    "Name": "门板重盾",
+    "IconID": 5784,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "被命中后移动速度降低10%，持续10秒。有40%的几率免疫所有伤害（精英怪和boss为25%）"
+      },
+      "2": {
+        "Desc": "被命中后，有50%的几率免疫所有伤害（精英怪和boss为30%）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5785": {
+    "Name": "噬邪法剑",
+    "IconID": 5785,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每携带一个诅咒秘卷，武器和技能伤害增加25%"
+      },
+      "2": {
+        "Desc": "每携带一个诅咒秘卷，武器和技能伤害增加40%，幸运一击几率增加20%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5786": {
+    "Name": "勃勃生机",
+    "IconID": 5786,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾回复期间，武器的最终伤害提高75%，护盾/护甲回复满时，下一次武器射击的最终伤害提高75%"
+      },
+      "2": {
+        "Desc": "护盾回复期间，武器的最终伤害提高75%，护盾恢复无法被打断，护盾/护甲回复满时，下一次武器射击的最终伤害提高75%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5787": {
+    "Name": "备用护盾",
+    "IconID": 5787,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾/护甲破碎时，会立即恢复40%的护盾值/护甲值，冷却时间10秒"
+      },
+      "2": {
+        "Desc": "护盾/护甲破碎时，会立即恢复100%的护盾值/护甲值，冷却时间5秒"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5788": {
+    "Name": "安全气囊",
+    "IconID": 5788,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "当英雄的护盾/护甲值为100%时，每秒损失4%的生命值，当护盾/护甲值由100%变为0时，立即回复100%的生命值"
+      },
+      "2": {
+        "Desc": "当英雄的护盾/护甲值不为0时，每秒损失4%的生命值，当护盾/护甲值变为0时，立即回复100%的生命值"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5789": {
+    "Name": "逆水行舟",
+    "IconID": 5789,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "对敌人造成伤害后，每秒回复15%的弹药到弹夹内，持续4秒；若4秒内未对敌人造成伤害，每秒损失1发随机类型的备弹"
+      },
+      "2": {
+        "Desc": "对敌人造成伤害后，每秒回复15%的弹药到弹夹内，持续4秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5790": {
+    "Name": "事功各半",
+    "IconID": 5790,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用次要技能时，有50%的几率消耗双倍的使用次数，有50%的几率使该技能的最终伤害提高100%"
+      },
+      "2": {
+        "Desc": "使用次要技能时，有50%的几率不消耗使用次数，有50%的几率使该技能的最终伤害提高100%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5791": {
+    "Name": "无情连击",
+    "IconID": 5791,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击中一次敌人，武器伤害增加15%，持续2秒，最多可以叠加50层"
+      },
+      "2": {
+        "Desc": "每击中一次敌人，武器伤害增加15%，持续3秒，最多可以叠加50层"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5792": {
+    "Name": "快速装填",
+    "IconID": 5792,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "切换武器后，立即补充满弹夹，且幸运一击几率增加30%（在3秒内衰减至0）"
+      },
+      "2": {
+        "Desc": "切换武器后，立即补充满弹夹，前3次攻击不消耗弹药，且幸运一击几率增加30%（在3秒内衰减至0）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5793": {
+    "Name": "滑板玩家",
+    "IconID": 5793,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用冲刺技能后，立即补充满弹夹"
+      },
+      "2": {
+        "Desc": "使用冲刺技能后，立即补充满弹夹，且在2秒内射击不消耗弹药"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5794": {
+    "Name": "亡羊补牢",
+    "IconID": 5794,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到伤害后的1秒内释放冲刺技能，可以回复本次伤害50%的生命总值"
+      },
+      "2": {
+        "Desc": "受到伤害后的2秒内释放冲刺技能，可以回复本次伤害50%的生命总值"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1022
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5795": {
+    "Name": "火焰狂热",
+    "IconID": 5795,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "自身处于燃烧异常时，每次造成火焰伤害会回复已损失生命值*20%的生命值，冷却时间0.5秒。对敌人造成燃烧异常后，也会对自己造成燃烧异常（受到持续伤害）"
+      },
+      "2": {
+        "Desc": "每次造成火焰伤害会回复已损失生命值*20%的生命值，冷却时间0.5秒。对敌人造成燃烧异常后，也会对自己造成燃烧异常（受到持续伤害）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1001,
+          1005
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5796": {
+    "Name": "腐蚀狂热",
+    "IconID": 5796,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "自身处于腐化异常时，伤害抗性增加10%，移动速度增加40%。对敌人造成腐化异常后，也会对自己造成腐化异常（移动速度减少50%）"
+      },
+      "2": {
+        "Desc": "伤害抗性增加10%，移动速度增加40%。对敌人造成腐化异常后，也会对自己造成腐化异常（移动速度减少50%）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1006
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1006
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5797": {
+    "Name": "雷电狂热",
+    "IconID": 5797,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "自身处于电击异常时，雷电伤害增加75%。对敌人造成电击异常后，也会对自己造成电击异常（受到伤害增加10%）"
+      },
+      "2": {
+        "Desc": "雷电伤害增加75%。对敌人造成电击异常后，也会对自己造成电击异常（受到伤害增加10%）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1003,
+          1004
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1003,
+          1004
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5798": {
+    "Name": "神行太保",
+    "IconID": 5798,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每使用3次冲刺后，使自身免疫伤害，持续2秒"
+      },
+      "2": {
+        "Desc": "每使用2次冲刺后，使自身免疫伤害，持续2秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5799": {
+    "Name": "背水之战",
+    "IconID": 5799,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "当次要技能的使用次数为0时，武器伤害增加50%，且该加成最少持续12秒"
+      },
+      "2": {
+        "Desc": "当次要技能的使用次数为0或主要技能处于冷却状态时，武器伤害增加50%，且该加成最少持续20秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5801": {
+    "Name": "雷鸣反击",
+    "IconID": 5801,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾/护甲破碎时，对自身周围12米范围内的敌人造成雷电伤害。伤害受护盾/护甲上限、生命上限、与技能伤害影响"
+      },
+      "2": {
+        "Desc": "被命中或受到伤害后，对自身周围12米范围内的敌人造成雷电伤害。伤害受护盾/护甲上限、生命上限、与技能伤害影响（每秒最多触发1次）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1003
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1003
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5802": {
+    "Name": "福无双至",
+    "IconID": 5802,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器射击时，每条弹道有（100%-当前弹道数*3.5%）的几率最终伤害降低50%，但额外造成1次伤害"
+      },
+      "2": {
+        "Desc": "武器射击时，每条弹道有（100%-当前弹道数*3.5%）的几率最终伤害降低20%，但额外造成1次伤害"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5803": {
+    "Name": "穿云神箭",
+    "IconID": 5803,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "命中敌人时增加武器伤害，与敌人之间的距离越远，获得的伤害加成越高（最高100%）"
+      },
+      "2": {
+        "Desc": "命中敌人时增加武器伤害，与敌人之间的距离越远，获得的伤害加成越高（最高200%）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5804": {
+    "Name": "腐化驱动",
+    "IconID": 5804,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "造成腐化异常或伤害处于腐化异常的敌人后，移动速度提高20%，持续3秒"
+      },
+      "2": {
+        "Desc": "造成腐化异常或伤害处于腐化异常的敌人后，移动速度提高40%，持续5秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1006
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1006
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5805": {
+    "Name": "惺惺相惜",
+    "IconID": 5805,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "周围每有一名玩家（包括自己）持有秘卷“惺惺相惜”时，自身武器伤害增加15%，伤害抗性增加5%"
+      },
+      "2": {
+        "Desc": "队伍中每有一名玩家（包括自己）持有秘卷“惺惺相惜”时，自身武器伤害增加15%，伤害抗性增加5%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5806": {
+    "Name": "有福同享",
+    "IconID": 5806,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "包子的回复量提升50%；拾取/获得包子时，所有的队友获得25%的回复效果"
+      },
+      "2": {
+        "Desc": "包子的回复量提升50%；拾取/获得包子时，所有的队友获得25%的回复效果；队友拾取包子时，自己获得25%的回复效果"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5807": {
+    "Name": "极速支援",
+    "IconID": 5807,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "处于移动状态时，自身及周围15米范围内的友军武器伤害增加15%"
+      },
+      "2": {
+        "Desc": "处于移动状态时，自身及友军造成的伤害增加30%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5808": {
+    "Name": "刮地三尺",
+    "IconID": 5808,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击碎罐子掉落铜币，有较低的概率掉落精魄和包子"
+      },
+      "2": {
+        "Desc": "击碎罐子掉落铜币，有较高的概率掉落精魄和包子"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5809": {
+    "Name": "待时而动",
+    "IconID": 5809,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每隔10秒，下一次射击必然暴击"
+      },
+      "2": {
+        "Desc": "每隔10秒，下一次射击必然暴击（最高10层）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5810": {
+    "Name": "额外惊喜",
+    "IconID": 5810,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击杀敌人掉落额外的铜币，并有几率掉落次要技能补给"
+      },
+      "2": {
+        "Desc": "击杀敌人掉落额外的铜币，并必定掉落次要技能补给"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5811": {
+    "Name": "能力透支",
+    "IconID": 5811,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "次要技能的使用次数不足时仍可使用，但每点使用次数的消耗都会对自身造成一次较大伤害"
+      },
+      "2": {
+        "Desc": "次要技能的使用次数不足时仍可使用，但每点使用次数的消耗都会对自身造成一次较大伤害，同时技能伤害增加30%，持续5秒（最高5层）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5812": {
+    "Name": "储能核心",
+    "IconID": 5812,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "主要技能的使用次数+1，但主要技能的冷却时间增加30%"
+      },
+      "2": {
+        "Desc": "主要技能的使用次数+2"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5813": {
+    "Name": "蓄能草鞋",
+    "IconID": 5813,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次使用冲刺时储存24点能量，使用主要技能或次要技能时消耗所有能量。每消耗1点能量增加1%的技能伤害，最高积累600点能量"
+      },
+      "2": {
+        "Desc": "每次使用冲刺时储存24点能量，有50%的几率获得120点能量，使用主要技能或次要技能时消耗所有能量。每消耗1点能量增加1%的技能伤害，最高积累600点能量"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5814": {
+    "Name": "积水成渊",
+    "IconID": 5814,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次暴击获得4点能量，释放主要技能或次要技能时，消耗所有能量并增强技能伤害。每消耗1点能量增加1%的技能伤害，最高积累500点能量"
+      },
+      "2": {
+        "Desc": "每次暴击获得4点能量，有50%的几率获得20能量，释放主要技能或次要技能时，消耗所有能量并增强技能伤害。每消耗1点能量增加1%的技能伤害，最高积累500点能量"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5815": {
+    "Name": "孤狼只影",
+    "IconID": 5815,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "自身周围12米内没有怪物时，每0.5秒获得1层状态（最高20层）。反之，每0.5秒失去一层状态。每层状态增加1%幸运一击几率,20层时，额外增加5%幸运一击几率"
+      },
+      "2": {
+        "Desc": "自身周围8米内没有怪物时，每0.5秒获得2层状态（最高40层）。反之，每0.5秒失去一层状态。每层状态增加1%幸运一击几率，40层时，额外增加10%幸运一击几率"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5816": {
+    "Name": "余弹之辉",
+    "IconID": 5816,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "弹夹内剩余子弹越少，武器伤害越高，最高增加75%武器伤害"
+      },
+      "2": {
+        "Desc": "弹夹内剩余子弹越少，武器伤害越高，最高增加75%武器伤害。弹夹弹药不高于10%（或2发）时，每秒回复10%的弹夹弹药（最少1发）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5817": {
+    "Name": "备弹之光",
+    "IconID": 5817,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次射击都会额外消耗1发备弹，并增加25%幸运一击几率，如果触发幸运一击，则返还消耗的备弹"
+      },
+      "2": {
+        "Desc": "幸运一击几率+25%，触发幸运一击时，则恢复一发弹夹弹药和备弹"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1012
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1012
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5818": {
+    "Name": "步步惊雷",
+    "IconID": 5818,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用冲刺技能后，在原地释放一道雷电，造成伤害并短暂禁锢敌人"
+      },
+      "2": {
+        "Desc": "使用冲刺技能后，对25米范围内最近的3个敌人各释放一道雷电，造成伤害并短暂禁锢敌人"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1003
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1003
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5819": {
+    "Name": "战术周旋",
+    "IconID": 5819,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "换弹时，伤害抗性增加20%，移动速度增加30%"
+      },
+      "2": {
+        "Desc": "换弹时和换弹后4秒内，伤害抗性增加20%，移动速度增加30%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5820": {
+    "Name": "爆破子弹",
+    "IconID": 5820,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器射击时会造成一次额外的爆炸伤害，伤害为武器伤害的50%（冷却时间2秒）"
+      },
+      "2": {
+        "Desc": "武器射击时会造成一次额外的爆炸伤害，伤害为武器伤害的100%（冷却时间2秒）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5821": {
+    "Name": "坚忍之躯",
+    "IconID": 5821,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到伤害后，每秒回复3%的最大生命值，持续5秒"
+      },
+      "2": {
+        "Desc": "受到伤害后，每秒回复3%的最大生命值，持续5秒（最高5层）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5822": {
+    "Name": "有效分裂",
+    "IconID": 5822,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取后随机获得两个无法丢弃的秘卷"
+      },
+      "2": {
+        "Desc": "拾取后随机获得两个无法丢弃的秘卷，有50%的几率获得强化秘卷"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "CONSUMABLE"
+    ]
+  },
+  "5823": {
+    "Name": "秘密魔匣",
+    "IconID": 5823,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取后随机获得1-3个秘卷（极低的概率出现诅咒秘卷）"
+      },
+      "2": {
+        "Desc": "拾取后随机获得1-3个强化秘卷（极低的概率出现诅咒秘卷）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "CONSUMABLE"
+    ]
+  },
+  "5824": {
+    "Name": "亦正亦邪",
+    "IconID": 5824,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未携带诅咒秘卷时，幸运一击几率增加15%；携带诅咒秘卷时，每个诅咒秘卷为自身提供15点护盾/护甲上限"
+      },
+      "2": {
+        "Desc": "未携带诅咒秘卷时，幸运一击几率增加30%，冲刺/主要技能的冷却时间减少30%；携带诅咒秘卷时，每个诅咒秘卷为自身提供15点生命上限和护盾/护甲上限"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1008
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1008
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5825": {
+    "Name": "石化皮肤",
+    "IconID": 5825,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到伤害后，伤害抗性+30%，持续3秒（不可叠加）"
+      },
+      "2": {
+        "Desc": "伤害抗性+30%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5826": {
+    "Name": "高级会员",
+    "IconID": 5826,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "消耗铜币时会返还30%"
+      },
+      "2": {
+        "Desc": "消耗铜币时有25%的几率返还100%，有75%的几率返还30%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5827": {
+    "Name": "灵蕴宝典",
+    "IconID": 5827,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "技能伤害增加120%"
+      },
+      "2": {
+        "Desc": "技能伤害增加120%。每携带一个秘卷，技能伤害额外增加3%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5828": {
+    "Name": "元素弹夹",
+    "IconID": 5828,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器伤害触发元素异常时，会额外造成一次50%的伤害"
+      },
+      "2": {
+        "Desc": "武器伤害触发元素异常/暴击/幸运一击时，会额外造成一次50%的伤害"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5829": {
+    "Name": "合理幸运",
+    "IconID": 5829,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "幸运一击几率增加80%，但幸运一击几率无法超过150%"
+      },
+      "2": {
+        "Desc": "幸运一击几率增加80%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5830": {
+    "Name": "贵气凌人",
+    "IconID": 5830,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每当技能造成伤害时，会额外造成基于当前铜币数量的技能伤害（每个敌人每3秒最多触发一次）"
+      },
+      "2": {
+        "Desc": "每当技能造成伤害时，会额外造成基于当前铜币数量的技能伤害（每个敌人每2秒最多触发一次）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5831": {
+    "Name": "涌能护盾",
+    "IconID": 5831,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护盾会持续回复，但是护盾回复速度下降50%"
+      },
+      "2": {
+        "Desc": "护盾会持续回复，但是护盾回复速度下降25%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5832": {
+    "Name": "防弹痂壳",
+    "IconID": 5832,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到伤害后，将此次伤害转化为护盾/护甲上限，持续12秒（冷却时间45秒）"
+      },
+      "2": {
+        "Desc": "受到伤害后，将此次伤害转化为护盾/护甲上限，持续25秒（冷却时间25秒）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5833": {
+    "Name": "幕后交易",
+    "IconID": 5833,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在工匠处强化武器时，有33%的几率使武器等级额外+1"
+      },
+      "2": {
+        "Desc": "工匠提供一次额外的强化次数。在工匠处强化武器时，有33%的几率使武器等级额外+1"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5834": {
+    "Name": "交叉火力",
+    "IconID": 5834,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用次要技能会使主要技能的冷却时间-1秒"
+      },
+      "2": {
+        "Desc": "使用次要技能会使主要技能的冷却时间-1秒，使用主要技能会回复3次次要技能的使用次数"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5835": {
+    "Name": "意外过载",
+    "IconID": 5835,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "造成技能伤害时，有15%的几率最终伤害提高100%"
+      },
+      "2": {
+        "Desc": "造成技能伤害时，有15%的几率最终伤害提高100%，有5%的几率最终伤害200%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5836": {
+    "Name": "趁其不备",
+    "IconID": 5836,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "对生命值高于70%的敌人造成的技能伤害增加45%"
+      },
+      "2": {
+        "Desc": "敌人每拥有1%的生命总值，对其造成的技能伤害增加0.7%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5837": {
+    "Name": "重型法师",
+    "IconID": 5837,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每拥有5点生命总上限，技能伤害增加1%"
+      },
+      "2": {
+        "Desc": "每拥有5点生命总值，技能伤害增加2%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1023
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5838": {
+    "Name": "睚眦必报",
+    "IconID": 5838,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "被敌人命中后，武器和技能伤害增加40%，持续10秒"
+      },
+      "2": {
+        "Desc": "被敌人命中后，武器和技能伤害增加40%，对攻击来源的敌人效果翻倍，持续10秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5841": {
+    "Name": "来者不拒",
+    "IconID": 5841,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "所有秘卷变为不可丢弃，神秘宝箱可以选择多个选项，选择6次神秘宝箱选项后销毁"
+      },
+      "2": {
+        "Desc": "神秘宝箱可以选择多个选项"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5842": {
+    "Name": "货如轮转",
+    "IconID": 5842,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "行脚商可以额外刷新一次"
+      },
+      "2": {
+        "Desc": "行脚商和奇货商可以额外刷新一次"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5843": {
+    "Name": "陈年沙漏",
+    "IconID": 5843,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "主要技能的冷却时间减少50%，但次要技能会有3秒的冷却时间"
+      },
+      "2": {
+        "Desc": "主要技能的冷却时间减少50%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5845": {
+    "Name": "抛砖引玉",
+    "IconID": 5845,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "随机将一个最低等级的觉醒降低1级并获得5个秘卷，且必定有一个传说秘卷（等级上限为1的觉醒不参与判断）"
+      },
+      "2": {
+        "Desc": "随机将一个最低等级的觉醒降低1级并获得5个秘卷，且必定有三个传说秘卷（等级上限为1的觉醒不参与判断）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "CONSUMABLE",
+      "BREED_RELIC_GROUP"
+    ]
+  },
+  "5847": {
+    "Name": "事不过三",
+    "IconID": 5847,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器伤害增加50%。每开启3个神秘宝箱，增加一个诅咒秘卷（不可丢弃）"
+      },
+      "2": {
+        "Desc": "武器伤害增加50%。每开启3个神秘宝箱，增加一个秘卷（不可丢弃）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5848": {
+    "Name": "琉璃瞄具",
+    "IconID": 5848,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "所有武器的暴击倍率+1.5x。但生命值受到50次敌人或陷阱伤害后，变为所有武器的暴击倍率+0.5x（不可丢弃）"
+      },
+      "2": {
+        "Desc": "所有武器的暴击倍率+0.5x。每拥有10%的生命值，暴击倍率额外增加0.1x"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5849": {
+    "Name": "理性消费",
+    "IconID": 5849,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "技能伤害增加80%。但在行脚商每购买1件商品，技能伤害减少5%（不可丢弃）"
+      },
+      "2": {
+        "Desc": "技能伤害增加80%，每交互一个行脚商会使技能伤害额外增加10%。但在行脚商每购买1件商品，技能伤害减少5%（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5850": {
+    "Name": "挥金如土",
+    "IconID": 5850,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每消耗100铜币，所有伤害增加1%；切换关卡时若持有超过500铜币，则会消耗掉超出部分"
+      },
+      "2": {
+        "Desc": "本局游戏中每消耗100铜币，所有伤害增加1%；切换关卡时若持有超过500铜币，则会消耗掉超出部分"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5851": {
+    "Name": "铁索连环",
+    "IconID": 5851,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "伤害抗性+25%，每有一位队友携带【铁索连环】，伤害抗性再+5%。受到伤害时，携带【铁索连环】的其他队友会分担30%的最终伤害，该伤害不会使队友倒地（冷却时间5秒）"
+      },
+      "2": {
+        "Desc": "伤害抗性+25%，每有一位队友，伤害抗性再+5%。受到伤害时，携带【铁索连环】的其他队友会分担30%的最终伤害，该伤害不会使队友倒地（冷却时间5秒）。自身受到【铁索连环】带来的伤害变为0"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5852": {
+    "Name": "标准弹丸",
+    "IconID": 5852,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "标准弹武器射击时会额外扣除1倍其他类型弹药。本次射击每额外扣除1发子弹，武器伤害增加30%"
+      },
+      "2": {
+        "Desc": "标准弹武器射击时会额外扣除1倍其他类型弹药。本次射击每消耗1发标准弹，武器伤害增加30%；每扣除1发大号弹，幸运一击几率增加30%；每扣除1发特种弹，暴击倍率+0.5x"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5853": {
+    "Name": "大号弹丸",
+    "IconID": 5853,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "大号弹武器射击时会额外扣除1倍特种弹药。本次射击每额外扣除1发子弹，暴击倍率+0.5x"
+      },
+      "2": {
+        "Desc": "大号弹武器射击时会额外扣除2倍特种弹药。本次射击每消耗1发大号弹，幸运一击几率增加30%；每扣除1发特种弹，暴击倍率+0.5x"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5854": {
+    "Name": "特种弹丸",
+    "IconID": 5854,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "特种弹武器射击时会额外扣除4倍大号弹药。本次射击每额外扣除1发子弹，幸运一击几率增加12%"
+      },
+      "2": {
+        "Desc": "特种弹武器射击时会额外扣除4倍大号弹药。本次射击每扣除1发大号弹，幸运一击几率增加12%；每消耗1发特种弹，暴击倍率+0.5x"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5855": {
+    "Name": "心意相通",
+    "IconID": 5855,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每和一位队友携带相同的武器类型时，武器伤害增加10%；武器一样则再额外增加10%"
+      },
+      "2": {
+        "Desc": "每和一位队友携带相同耗弹的武器，武器伤害增加10%；携带相同的武器类型，幸运一击增加10%；携带相同的武器，暴击倍率+0.2x"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5856": {
+    "Name": "涅槃之力",
+    "IconID": 5856,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "倒地期间，每秒会对周围8米范围内的敌人造成伤害（自身生命总上限越低，伤害越高），其他队友的移动速度增加15%，救助时间减少30%"
+      },
+      "2": {
+        "Desc": "自身不再有倒地惩罚。倒地期间，每秒会对周围8米范围内的敌人造成伤害（自身生命总上限越低，伤害越高），其他队友的移动速度增加15%，救助时间减少30%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1022
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1022
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5857": {
+    "Name": "顺水推舟",
+    "IconID": 5857,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "换弹后每秒扣除10%的弹夹弹药并获得一层状态，每层状态会使武器伤害增加10%（最多100%）。弹夹小于等于50%或剩余1发时停止扣除，换弹后层数清零"
+      },
+      "2": {
+        "Desc": "换弹后每消耗10%的弹夹弹药可获得一层状态，每层状态会使武器伤害增加10%（最多200%）。换弹后层数清零"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5858": {
+    "Name": "水满则溢",
+    "IconID": 5858,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "次要技能次数达到上限时会全部消耗。每消耗一个，武器伤害增加10%，持续20秒"
+      },
+      "2": {
+        "Desc": "使用次要技能时会消耗全部次数。每消耗一个，武器伤害增加10%，持续20秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5859": {
+    "Name": "塞翁失马",
+    "IconID": 5859,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "觉醒选项固定为2个。有3次机会可选择全部觉醒选项（不可丢弃）"
+      },
+      "2": {
+        "Desc": "觉醒选项固定为2个。有5次机会可选择全部觉醒选项（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "BREED_RELIC_GROUP"
+    ]
+  },
+  "5860": {
+    "Name": "幸运轮盘",
+    "IconID": 5860,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取该秘卷后，从下一关开始铜币上限修改为9876。切换关卡时，铜币的各个位数中，将最大的数字变为1，然后随机排列组合"
+      },
+      "2": {
+        "Desc": "拾取该秘卷后，从下一关开始铜币上限修改为9876。切换关卡时，铜币的各个位数中，将最小的数字变为9，然后随机排列组合"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5861": {
+    "Name": "慑敌之威",
+    "IconID": 5861,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击败强化怪时，会对该怪物周围7米范围内的所有怪物造成一次傀儡异常"
+      },
+      "2": {
+        "Desc": "击败强化怪时，会对自身和该怪物周围7米范围内的所有怪物造成一次傀儡异常"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5862": {
+    "Name": "破法子弹",
+    "IconID": 5862,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "对敌人造成武器伤害后，5秒内对该敌人造成的技能伤害增加40%"
+      },
+      "2": {
+        "Desc": "对敌人造成武器伤害后，5秒内该敌人受到的技能伤害增加40%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5863": {
+    "Name": "爆破弹夹",
+    "IconID": 5863,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "换弹会对周围8米范围内的敌人造成一次主武器伤害，换弹时长每有0.5秒，则额外造成一次伤害（冷却时间3秒）"
+      },
+      "2": {
+        "Desc": "换弹会对周围8米范围内的敌人造成一次主武器伤害，换弹时长每有0.5秒，则额外造成一次伤害；换弹结束时也会造成一次伤害（冷却时间3秒）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5864": {
+    "Name": "匠心独运",
+    "IconID": 5864,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "获得的武器专属铭刻的数量上限固定为2条且必定会有2条，但总铭刻数量不超过4（不可丢弃）"
+      },
+      "2": {
+        "Desc": "获得的武器专属铭刻的数量至少有2条（不可丢弃）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5865": {
+    "Name": "殊途同归",
+    "IconID": 5865,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用武器技能后，武器伤害增加40%，技能伤害减少25%，持续10秒；使用主要技能后，技能伤害增加50%，武器伤害减少20%，持续10秒。当两种效果同时存在时，增益效果翻倍，减益效果消失"
+      },
+      "2": {
+        "Desc": "使用武器技能后，10秒内武器伤害提高80%；使用主要技能后，10秒内技能伤害提高100%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5866": {
+    "Name": "额外服务",
+    "IconID": 5866,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每个工匠的强化次数无限制，第3次强化后，强化费用每次增加130，不受【铁匠传人】的效果影响（不可丢弃）"
+      },
+      "2": {
+        "Desc": "每个工匠的强化次数无限制，第3次强化后，强化费用每次增加100，不受【铁匠传人】的效果影响（不可丢弃）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5867": {
+    "Name": "神兵聚能",
+    "IconID": 5867,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "主武器每有一条普通/稀有/专属/双子铭刻，技能伤害+5/10/15/20%"
+      },
+      "2": {
+        "Desc": "主武器和副武器合计每有一条普通/稀有/专属/双子铭刻，技能伤害+10/20/30/40%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5868": {
+    "Name": "富贵在天",
+    "IconID": 5868,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "秘卷掉落物、商店、神秘宝箱只会刷新【秘密魔匣】。拾取4个【秘密魔匣】后，该秘卷自动销毁（不可丢弃）"
+      },
+      "2": {
+        "Desc": "秘卷掉落物、商店、神秘宝箱只会刷新【秘密魔匣】或【强化·秘密魔匣】。拾取6个【秘密魔匣】后（包括强化版本），该秘卷自动销毁（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "BREED_RELIC_GROUP"
+    ]
+  },
+  "5869": {
+    "Name": "趁势而为",
+    "IconID": 5869,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "周围15米范围内有队友使用主要或次要技能时，获得1层状态（最多10层）。使用主要或次要技能时清空所有层数，每层会使技能伤害增加10%"
+      },
+      "2": {
+        "Desc": "周围15米范围内有队友使用主要或次要技能时，获得1层状态（最多20层）。使用主要或次要技能时清空所有层数，每层会使技能伤害增加20%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5870": {
+    "Name": "否极泰来",
+    "IconID": 5870,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "丢弃该秘卷后自动销毁，自身失去所有觉醒，并获得对应次数的金爵"
+      },
+      "2": {
+        "Desc": "丢弃该秘卷后自动销毁，自身失去所有觉醒，并获得对应次数+1的金爵"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5871": {
+    "Name": "心无二用",
+    "IconID": 5871,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每3秒不使用主要和次要技能，武器伤害增加20%（最多3层）。每3秒不进行武器射击，技能伤害增加20%（最多3层）"
+      },
+      "2": {
+        "Desc": "每3秒不使用主要和次要技能，武器伤害增加30%（最多5层）。每3秒不进行武器射击，技能伤害增加30%（最多5层）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5872": {
+    "Name": "临危不惧",
+    "IconID": 5872,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "周围10米范围内有2名以上的敌人，武器和技能伤害增加50%"
+      },
+      "2": {
+        "Desc": "周围10米范围内有敌人时，武器和技能伤害增加70%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5873": {
+    "Name": "华章天求",
+    "IconID": 5873,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每回收一个秘卷，随机强化一个持有秘卷，自身除外；每次强化成功后100%概率销毁【华章天求】。背包里每有一个非强化且非诅咒秘卷，销毁概率-10%（最多-90%）。每次强化成功且【华章天求】没有被销毁，销毁概率+20%"
+      },
+      "2": {
+        "Desc": "每回收一个秘卷，随机强化一个持有秘卷，自身除外；每次强化成功后100%概率销毁【华章天求】。背包里每有一个非强化且非诅咒秘卷，销毁概率-10%（最多-100%）。每次强化成功且【华章天求】没有被销毁，销毁概率+15%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5874": {
+    "Name": "顺手牵羊",
+    "IconID": 5874,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "提供1次将宝箱内3个秘卷全部拾取的机会。生效后获得的秘卷不可丢弃，全选次数耗尽后该秘卷自动销毁（不可丢弃）"
+      },
+      "2": {
+        "Desc": "提供2次将宝箱内3个秘卷全部拾取的机会。生效后获得的秘卷不可丢弃，全选次数耗尽后该秘卷自动销毁（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5875": {
+    "Name": "扬长避短",
+    "IconID": 5875,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "丢弃该秘卷后自动销毁，随机将一个最低等级的觉醒降低1级，然后使一个最高等级的觉醒升高1级（等级上限为1级的觉醒不参与判断）"
+      },
+      "2": {
+        "Desc": "丢弃该秘卷后自动销毁，选择一个觉醒降低1级，然后选择一个觉醒升高1级"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5876": {
+    "Name": "有始有终",
+    "IconID": 5876,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "若弹夹清空后换弹，则武器伤害增加40%，持续6秒"
+      },
+      "2": {
+        "Desc": "若弹夹少于50%时换弹，则武器伤害增加60%，持续6秒"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5877": {
+    "Name": "火中取栗",
+    "IconID": 5877,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "切换关卡后生命值变为1，提供被扣除的生命值3倍数量的铜币"
+      },
+      "2": {
+        "Desc": "切换关卡后生命值变为1，提供被扣除的生命值6倍数量的铜币"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5878": {
+    "Name": "见机行事",
+    "IconID": 5878,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "次要技能使用次数小于50%，在回复使用次数时有50%的几率额外回复1次；使用次数大于等于50%时，次要技能伤害增加60%"
+      },
+      "2": {
+        "Desc": "次要技能回复使用次数时有50%的几率额外回复1次。次要技能使用次数大于等于50%时，次要技能伤害增加100%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5879": {
+    "Name": "应有尽有",
+    "IconID": 5879,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "行脚商的商品栏至少出售一个秘卷"
+      },
+      "2": {
+        "Desc": "行脚商的商品栏固定出售两个秘卷"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5880": {
+    "Name": "愈行愈速",
+    "IconID": 5880,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每移动100米，移动速度增加0.5%（最多60层）。当层数达到60后，移动速度增加10%"
+      },
+      "2": {
+        "Desc": "每移动50米，移动速度增加0.5%（最多120层）。当层数达到60后，移动速度增加20%"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5881": {
+    "Name": "先苦后甜",
+    "IconID": 5881,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "立即获得3个诅咒秘卷。当关卡完成时，有50%的几率将1个诅咒秘卷替换为随机秘卷"
+      },
+      "2": {
+        "Desc": "立即获得3个诅咒秘卷。当关卡完成时，将1个诅咒秘卷替换为随机秘卷"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "BREED_RELIC_GROUP"
+    ]
+  },
+  "5882": {
+    "Name": "熔炉赐福",
+    "IconID": 5882,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "熔炉射击命中后可直接击败普通敌人，或对精英怪/首领造成8%/4%生命上限的真实伤害（冷却时间5秒）"
+      },
+      "2": {
+        "Desc": "每过5秒，熔炉射击命中后可直接击败普通敌人，或对精英怪/首领造成8%/4%生命上限的真实伤害，最多存储3次"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5884": {
+    "Name": "争分夺秒",
+    "IconID": 5884,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "进入关卡后，主要技能冷却时间减少40%，射击速度增加40%，持续40秒"
+      },
+      "2": {
+        "Desc": "进入关卡后，主要技能冷却时间减少40%，射击速度增加40%，移动速度增加20%，持续40秒。每完成1个房间，持续时间+5秒"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5885": {
+    "Name": "好事成双",
+    "IconID": 5885,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "当携带该秘卷的情况下，再次出现【好事成双】的概率增加，且再次拾取【好事成双】后会将上次选择的觉醒提升1级，并销毁所有【好事成双】"
+      },
+      "2": {
+        "Desc": "立即获得1个金爵，且觉醒选项优先是已拥有的觉醒"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "CAN_REPICKUP"
+    ]
+  },
+  "5886": {
+    "Name": "大饱口福",
+    "IconID": 5886,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命值为满时，仍可以拾取包子。包子提供的溢出回复会转化为等量的过量护盾/护甲（单次溢出的回复量最多为护盾/护甲值的10%）"
+      },
+      "2": {
+        "Desc": "怪物掉落包子的几率增加。生命值为满时，仍可以拾取包子。包子提供的溢出回复会转化为1.5倍的过量护盾/护甲（单次溢出的回复量最多为护盾/护甲值的15%）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5887": {
+    "Name": "神秘秘卷",
+    "IconID": 5887,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_MYSTERY",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未知效果的秘卷，回收后可获得一个同品质秘卷，但也许在其他地方会有用处..."
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "NORMALLOCK_RELICLABEL",
+      "ILLUS_HIDESHOW_RELICLABEL"
+    ]
+  },
+  "5888": {
+    "Name": "神秘秘卷",
+    "IconID": 5887,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_MYSTERY",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未知效果的秘卷，回收后可获得一个同品质秘卷，但也许在其他地方会有用处..."
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "NORMALLOCK_RELICLABEL",
+      "ILLUS_HIDESHOW_RELICLABEL"
+    ]
+  },
+  "5889": {
+    "Name": "神秘秘卷",
+    "IconID": 5887,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_MYSTERY",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未知效果的秘卷，回收后可获得一个同品质秘卷，但也许在其他地方会有用处..."
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "NORMALLOCK_RELICLABEL",
+      "ILLUS_HIDESHOW_RELICLABEL"
+    ]
+  },
+  "5890": {
+    "Name": "恶咒退散",
+    "IconID": 5890,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "丢弃该秘卷后自动销毁，可以选择2个诅咒秘卷使其失效"
+      },
+      "2": {
+        "Desc": "丢弃该秘卷后自动销毁，可以选择3个诅咒秘卷使其失效"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5906": {
+    "Name": "黑毛公鸡",
+    "IconID": 5906,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "行脚商商品涨价20%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5909": {
+    "Name": "劣质弹夹",
+    "IconID": 5909,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "弹夹容量减少20%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5915": {
+    "Name": "元素咒能",
+    "IconID": 5915,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器造成元素异常的几率大幅降低"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5920": {
+    "Name": "猫眼瞄具",
+    "IconID": 5920,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器的暴击倍率-1x"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1007
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1007
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5928": {
+    "Name": "破旧腰带",
+    "IconID": 5928,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "携弹量减少20%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5929": {
+    "Name": "老旧战靴",
+    "IconID": 5929,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "受到的陷阱伤害翻倍，移动速度减缓10%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5935": {
+    "Name": "咒术弹夹",
+    "IconID": 5935,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "换弹时有33%的几率消耗双倍弹药"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5939": {
+    "Name": "破碎子弹",
+    "IconID": 5939,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "对护盾/护甲造成的伤害减少20%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5946": {
+    "Name": "脆弱之躯",
+    "IconID": 5946,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命值每降低1%，伤害抗性-0.25%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5948": {
+    "Name": "军火黑商",
+    "IconID": 5948,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "武器升级将花费巨额铜币"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5949": {
+    "Name": "拙劣手艺",
+    "IconID": 5949,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "使用次要技能时，有50%的几率使其消耗+1"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5950": {
+    "Name": "霉变包子",
+    "IconID": 5950,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "拾取/购买的包子，回复数值随机"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5951": {
+    "Name": "突然哑火",
+    "IconID": 5951,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "射击时有15%的几率仅造成1点伤害"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5952": {
+    "Name": "弹夹克星",
+    "IconID": 5952,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每次射击都有20%的几率使弹夹内失去一发子弹"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5953": {
+    "Name": "欺软怕硬",
+    "IconID": 5953,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "对精英怪造成的最终伤害降低30%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5954": {
+    "Name": "负重前行",
+    "IconID": 5954,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命总上限越高，移动速度越低（最多降低20%）"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1023
+        ]
+      }
+    },
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5955": {
+    "Name": "谨慎射击",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "未命中敌人的射击，会对自身生命直接造成1点伤害，但不会倒地"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5961": {
+    "Name": "误人庸医",
+    "IconID": 5961,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "救助队友的时间增加30%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5962": {
+    "Name": "刚愎自用",
+    "IconID": 5962,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "无法拾取队友分享的秘卷，也无法分享秘卷给队友"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5963": {
+    "Name": "有难同当",
+    "IconID": 5963,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "队友获得诅咒秘卷时，自身有50%几率获得相同秘卷"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5964": {
+    "Name": "独木难支",
+    "IconID": 5964,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "周围15米范围内没有队友时，自身每15秒会受到一次50%生命上限的伤害，该伤害不会使玩家倒地"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5965": {
+    "Name": "孤掌难鸣",
+    "IconID": 5965,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "周围15米范围内没有队友时，最终伤害降低15%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5966": {
+    "Name": "货不对板",
+    "IconID": 5966,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在获得秘卷时，有概率变为同品质秘卷"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5967": {
+    "Name": "破洞口袋",
+    "IconID": 5967,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "切换关卡后，铜币数量减少7%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5968": {
+    "Name": "枷锁缠身",
+    "IconID": 5968,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "移动速度降低10%。移动速度的最终加成最高不会超过80%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "15701": {
+    "Name": "挥金如土",
+    "IconID": 5850,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每消耗100铜币，所有伤害增加1%；每持有超过1600铜币，则会消耗掉超出部分"
+      },
+      "2": {
+        "Desc": "本局游戏中每消耗100铜币，所有伤害增加1%；每持有超过1600铜币，则会消耗掉超出部分"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15702": {
+    "Name": "元素圣物",
+    "IconID": 5713,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%（最多50层）"
+      },
+      "2": {
+        "Desc": "每击败一个处于元素异常的敌人，10秒内元素伤害增加5%，触发元素异常概率增加5%（最多50层）"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {
+      "1": {
+        "DetailLabel": [
+          1010
+        ]
+      },
+      "2": {
+        "DetailLabel": [
+          1010
+        ]
+      }
+    },
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15703": {
+    "Name": "货如轮转",
+    "IconID": 5842,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "行脚商可以额外刷新一次"
+      },
+      "2": {
+        "Desc": "行脚商可以额外刷新两次"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15704": {
+    "Name": "铁毛公鸡",
+    "IconID": 5706,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在行脚商处购买的第一件商品不会消耗铜币"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15705": {
+    "Name": "高级会员",
+    "IconID": 5826,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "消耗铜币时会返还30%"
+      },
+      "2": {
+        "Desc": "消耗铜币时有25%的几率返还100%，有75%的几率返还30%"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15706": {
+    "Name": "双刃之剑",
+    "IconID": 5726,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每击败一个敌人，所造成的伤害增加0.5%；同时自身的伤害抗性-0.1%（最多1500层）"
+      },
+      "2": {
+        "Desc": "每击败一个敌人，所造成的伤害增加0.5%（最多1500层）；同时自身的伤害抗性-0.1%（最多-20%）"
+      }
+    },
+    "DropModelID": 5525,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15707": {
+    "Name": "战场老兵",
+    "IconID": 5765,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "在自身7米范围内每击败一个敌人，生命上限增加1点（最高200点）"
+      },
+      "2": {
+        "Desc": "在自身7米范围内每击败一个敌人，护盾/护甲上限增加1点（最高200点）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15708": {
+    "Name": "魔鬼契约",
+    "IconID": 5727,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "生命上限减少50%，铜币获取量增加10%"
+      },
+      "2": {
+        "Desc": "铜币获取量增加10%"
+      }
+    },
+    "DropModelID": 5523,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15709": {
+    "Name": "理性消费",
+    "IconID": 5849,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "技能伤害增加80%。但在行脚商每购买1件商品，技能伤害减少1%（不可丢弃）"
+      },
+      "2": {
+        "Desc": "技能伤害增加80%，每交互一个行脚商会使技能伤害额外增加10%。但在行脚商每购买1件商品，技能伤害减少1%（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "15710": {
+    "Name": "塞翁失马",
+    "IconID": 5859,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "觉醒选项固定为2个。有3次机会可选择全部觉醒选项（不可丢弃）"
+      },
+      "2": {
+        "Desc": "觉醒选项固定为2个。有5次机会可选择全部觉醒选项（不可丢弃）"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 1,
+    "RelicLabelInfo": {},
+    "PassiveMap": 1,
+    "SpecialTags": []
+  },
+  "5883": {
+    "Name": "#NT#混沌奖励",
+    "IconID": 5883,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_NORMAL"
+      }
+    },
+    "RelicType": "RELIC_TYPE_NORMAL",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "获得2个随机秘卷和2个随机诅咒秘卷"
+      },
+      "2": {
+        "Desc": "获得2个随机强化秘卷和2个随机诅咒秘卷"
+      }
+    },
+    "DropModelID": 5524,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": [
+      "CONSUMABLE"
+    ]
+  },
+  "5956": {
+    "Name": "精疲力竭",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "冲刺和主要技能冷却时间增加30%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5957": {
+    "Name": "火候欠缺",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "升级武器时，有15%几率升级失败"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5958": {
+    "Name": "破旧衣物",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "护甲/护盾上限减半，生命上限加50"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5959": {
+    "Name": "蹑手蹑脚",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "击碎一个罐子，消耗5金币"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "5960": {
+    "Name": "元素敏感",
+    "IconID": 5955,
+    "DefaultLock": 0,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_CURSE"
+      }
+    },
+    "RelicType": "RELIC_TYPE_CURSE",
+    "Dropable": 0,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "处于元素异常时，伤害抗性-20%"
+      }
+    },
+    "DropModelID": 5531,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "15800": {
+    "Name": "吞天秘卷",
+    "IconID": 5530,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_BOSS",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "12米范围内每存在一个敌人，都会增加护盾或护甲上限"
+      }
+    },
+    "DropModelID": 5568,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  },
+  "15801": {
+    "Name": "连城秘卷",
+    "IconID": 5530,
+    "DefaultLock": 1,
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_HIGH"
+      }
+    },
+    "RelicType": "RELIC_TYPE_BOSS",
+    "Dropable": 1,
+    "RelicDescInfo": {
+      "1": {
+        "Desc": "每造成20次技能伤害会叠加一层陨石层数，释放主要技能时消耗所有层数，召唤对应数量的陨石攻击被主要技能命中的敌人"
+      }
+    },
+    "DropModelID": 5568,
+    "Showable": 0,
+    "RelicLabelInfo": {},
+    "PassiveMap": 0,
+    "SpecialTags": []
+  }
+}

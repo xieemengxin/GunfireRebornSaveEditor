@@ -1,0 +1,1933 @@
+﻿{
+  "1001": {
+    "SID": 1001,
+    "Name": "次要技能",
+    "IconID": 50194,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "使用3/3/2次次要技能（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 16,
+    "MaxCount": 0
+  },
+  "1002": {
+    "SID": 1002,
+    "Name": "射击",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "射击30/26/22次（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 12,
+    "MaxCount": 0
+  },
+  "1003": {
+    "SID": 1003,
+    "Name": "暴击",
+    "IconID": 50186,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "暴击20/17/14次（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 14,
+    "MaxCount": 0
+  },
+  "1004": {
+    "SID": 1004,
+    "Name": "击败",
+    "IconID": 50187,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "参与击败3/2/1次敌人（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 9,
+    "MaxCount": 0
+  },
+  "1005": {
+    "SID": 1005,
+    "Name": "移动",
+    "IconID": 50216,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "移动35/30/25米（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 20,
+    "MaxCount": 0
+  },
+  "1006": {
+    "SID": 1006,
+    "Name": "技能伤害",
+    "IconID": 50187,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "造成30/25/20次技能伤害（随令牌品质变化，令牌和增幅玉直接造成的伤害提供5倍进度）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 10,
+    "MaxCount": 0
+  },
+  "1007": {
+    "SID": 1007,
+    "Name": "冲刺",
+    "IconID": 50216,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "冲刺4/3/2次（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 21,
+    "MaxCount": 0
+  },
+  "1008": {
+    "SID": 1008,
+    "Name": "主要技能",
+    "IconID": 50185,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "使用2/2/1次主要技能（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 19,
+    "MaxCount": 0
+  },
+  "1009": {
+    "SID": 1009,
+    "Name": "铜币变化",
+    "IconID": 50217,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "铜币数量变化30",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1002,
+      1008
+    ],
+    "SortPriority": 8,
+    "MaxCount": 0
+  },
+  "1010": {
+    "SID": 1010,
+    "Name": "消耗弹药",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "消耗100%弹夹弹药",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1005
+    ],
+    "SortPriority": 4,
+    "MaxCount": 0
+  },
+  "1011": {
+    "SID": 1011,
+    "Name": "狩猎标记",
+    "IconID": 50187,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "参与击败有标记的敌人",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_DAMAGE"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1009
+    ],
+    "SortPriority": 3,
+    "MaxCount": 0
+  },
+  "1012": {
+    "SID": 1012,
+    "Name": "换弹",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "进行1次换弹",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1013
+    ],
+    "SortPriority": 5,
+    "MaxCount": 0
+  },
+  "1013": {
+    "SID": 1013,
+    "Name": "射击",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "3": {
+        "Level": 0,
+        "Desc": "射击18次",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1018
+    ],
+    "SortPriority": 1,
+    "MaxCount": 0
+  },
+  "1014": {
+    "SID": 1014,
+    "Name": "元素异常",
+    "IconID": 50190,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "造成12/10/8次元素异常（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 18,
+    "MaxCount": 0
+  },
+  "1015": {
+    "SID": 1015,
+    "Name": "武器技能资源",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "消耗14/12/10点武器技能资源（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 11,
+    "MaxCount": 0
+  },
+  "1016": {
+    "SID": 1016,
+    "Name": "射击命中",
+    "IconID": 50186,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "武器命中40/32/24次（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 15,
+    "MaxCount": 0
+  },
+  "1017": {
+    "SID": 1017,
+    "Name": "定时",
+    "IconID": 50193,
+    "Type": 0,
+    "CompLevelDict": {
+      "3": {
+        "Level": 0,
+        "Desc": "每隔1秒自动满足条件",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 2,
+    "MaxCount": 0
+  },
+  "1018": {
+    "SID": 1018,
+    "Name": "消耗弹药",
+    "IconID": 50188,
+    "Type": 0,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "消耗400%/300%/200%弹夹弹药（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "ExclusiveWandLst": [],
+    "SortPriority": 13,
+    "MaxCount": 0
+  },
+  "1020": {
+    "SID": 1020,
+    "Name": "蓄力",
+    "IconID": 50193,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使用武器或英雄技能进行蓄力",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1019
+    ],
+    "SortPriority": 6,
+    "MaxCount": 0
+  },
+  "1021": {
+    "SID": 1021,
+    "Name": "定时",
+    "IconID": 50193,
+    "Type": 0,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "每隔4/3/2秒自动满足条件（随令牌品质变化）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      13729
+    ],
+    "SortPriority": 7,
+    "MaxCount": 0
+  },
+  "2001": {
+    "SID": 2001,
+    "Name": "技能增幅",
+    "IconID": 50165,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "技能伤害增加30%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "技能伤害增加60%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "技能伤害增加100%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 58,
+    "MaxCount": 20
+  },
+  "2002": {
+    "SID": 2002,
+    "Name": "迅捷",
+    "IconID": 50210,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "移动速度增加25%，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "移动速度增加50%，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "移动速度增加80%，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 79,
+    "MaxCount": 0
+  },
+  "2003": {
+    "SID": 2003,
+    "Name": "暴击转化",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "武器伤害有60%概率造成暴击，持续2秒（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "武器伤害必然造成暴击，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 55,
+    "MaxCount": 0
+  },
+  "2004": {
+    "SID": 2004,
+    "Name": "强力一击",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高40%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高80%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "下一次使用主要技能、次要技能或下一次射击造成的伤害提高120%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON",
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 72,
+    "MaxCount": 0
+  },
+  "2005": {
+    "SID": 2005,
+    "Name": "武器增幅",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "武器伤害增加30%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "武器伤害增加60%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "武器伤害增加100%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 56,
+    "MaxCount": 20
+  },
+  "2006": {
+    "SID": 2006,
+    "Name": "冷却减少",
+    "IconID": 50164,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "主要技能剩余冷却时间减少15%",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "主要技能剩余冷却时间减少25%",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "主要技能剩余冷却时间减少40%",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 64,
+    "MaxCount": 0
+  },
+  "2007": {
+    "SID": 2007,
+    "Name": "灵力回复",
+    "IconID": 50162,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "回复1次次要技能使用次数",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "回复2次次要技能使用次数",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 85,
+    "MaxCount": 0
+  },
+  "2009": {
+    "SID": 2009,
+    "Name": "元素附着",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "下次造成伤害时，有50%概率附带3种元素异常（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "下次造成伤害时，必定附带3种元素异常（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 88,
+    "MaxCount": 0
+  },
+  "2011": {
+    "SID": 2011,
+    "Name": "幸运弹丸",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "下次射击时，幸运一击几率+80%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "下次射击时，幸运一击几率+160%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 81,
+    "MaxCount": 0
+  },
+  "2012": {
+    "SID": 2012,
+    "Name": "投币增幅",
+    "IconID": 50209,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "下次使用主要技能/次要技能或射击时，消耗0.5%当前铜币，使造成的伤害提高(60+消耗铜币数)%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_DAMAGE"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1002
+    ],
+    "SortPriority": 95,
+    "MaxCount": 0
+  },
+  "2013": {
+    "SID": 2013,
+    "Name": "获得铜币",
+    "IconID": 50209,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "获得2铜币，战斗期间效果增至20铜币",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "获得4铜币，战斗期间效果增至40铜币",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 94,
+    "MaxCount": 0
+  },
+  "2014": {
+    "SID": 2014,
+    "Name": "紧急回复",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": " 回复生命总值的20%，武器和技能伤害增加（0.2*回复量）%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": " 回复生命总值的40%，武器和技能伤害增加（0.2*回复量）%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 90,
+    "MaxCount": 0
+  },
+  "2017": {
+    "SID": 2017,
+    "Name": "融兵打击",
+    "IconID": 50173,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "下次造成伤害时，额外附带手持武器伤害（单个增幅玉最多叠加5层）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 80,
+    "MaxCount": 5
+  },
+  "2018": {
+    "SID": 2018,
+    "Name": "武器充能",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "回复40%武器技能资源",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "回复60%武器技能资源",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 57,
+    "MaxCount": 0
+  },
+  "2022": {
+    "SID": 2022,
+    "Name": "充能电弧",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（200+主手持武器等级*60+觉醒等级*30）点雷电伤害。每额外消耗1层，会有5%的概率额外电击1次",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（400+主手持武器等级*120+觉醒等级*60）点雷电伤害。每额外消耗1层，会有7%的概率额外电击1次",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "下次命中敌人时会消耗全部“电弧”层数，并进行1次电击，造成（600+主手持武器等级*180+觉醒等级*90）点雷电伤害。每额外消耗1层，会有10%的概率额外电击1次",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1005
+    ],
+    "SortPriority": 74,
+    "MaxCount": 0
+  },
+  "2023": {
+    "SID": 2023,
+    "Name": "星轨加速",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "使“星轨”旋转速度大幅提高，持续4秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "使“星轨”旋转速度大幅提高，持续6秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "使“星轨”旋转速度大幅提高，持续8秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1006
+    ],
+    "SortPriority": 73,
+    "MaxCount": 0
+  },
+  "2024": {
+    "SID": 2024,
+    "Name": "裂空秘法",
+    "IconID": 50162,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "消耗1个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "消耗2个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "消耗3个次要技能使用次数，对前方敌人造成消耗的次要技能效果",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1007
+    ],
+    "SortPriority": 63,
+    "MaxCount": 0
+  },
+  "2026": {
+    "SID": 2026,
+    "Name": "伤害附加",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "3": {
+        "Level": 0,
+        "Desc": "下次命中敌人时，消耗令牌中存储伤害的20%并造成等量真实伤害（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM",
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1010
+    ],
+    "SortPriority": 75,
+    "MaxCount": 0
+  },
+  "2027": {
+    "SID": 2027,
+    "Name": "流星",
+    "IconID": 50165,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "对25米范围内的敌人释放共3颗流星，每颗流星造成（400+觉醒等级*100）点火焰伤害",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "对25米范围内的敌人释放共3颗流星，每颗流星造成（800+觉醒等级*200）点火焰伤害",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "对25米范围内的敌人释放共5颗流星，每颗流星造成（1200+觉醒等级*300）点火焰伤害",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 60,
+    "MaxCount": 0
+  },
+  "2028": {
+    "SID": 2028,
+    "Name": "隐身",
+    "IconID": 50210,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "进入隐身状态",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 92,
+    "MaxCount": 0
+  },
+  "2029": {
+    "SID": 2029,
+    "Name": "爆射",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "下次射击时，会将特殊弹夹内的子弹全部射出",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1013
+    ],
+    "SortPriority": 84,
+    "MaxCount": 0
+  },
+  "2030": {
+    "SID": 2030,
+    "Name": "武器强化",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "武器临时等级+2，持续6秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "武器临时等级+2，持续8秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "武器临时等级+2，持续10秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 54,
+    "MaxCount": 0
+  },
+  "2031": {
+    "SID": 2031,
+    "Name": "琉璃之盾",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "获得1层琉璃之盾，每层琉璃之盾能抵挡1次伤害，抵挡后免疫伤害0.2秒（单个增幅玉最多提供1层琉璃之盾）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 97,
+    "MaxCount": 0
+  },
+  "2032": {
+    "SID": 2032,
+    "Name": "威能增幅",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高20%，持续5秒（单个增幅玉最多叠加5层）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高30%，持续5秒（单个增幅玉最多叠加5层）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "获得1层【威能增幅】，每层【威能增幅】使令牌和增幅玉直接造成的最终伤害提高40%，持续5秒（单个增幅玉最多叠加5层）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 71,
+    "MaxCount": 5
+  },
+  "2033": {
+    "SID": 2033,
+    "Name": "落雷",
+    "IconID": 50165,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "释放一道落雷，对敌人造成（1600+600*觉醒等级）点雷电伤害，使其受到的伤害增加20%并禁锢，持续1.5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "释放一道落雷，对敌人造成（3200+1200*觉醒等级）点雷电伤害，使其受到的伤害增加30%并禁锢，持续1.5秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 59,
+    "MaxCount": 0
+  },
+  "2034": {
+    "SID": 2034,
+    "Name": "子弹装填",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "回复100%的弹夹弹药",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 96,
+    "MaxCount": 0
+  },
+  "2035": {
+    "SID": 2035,
+    "Name": "压缩弹夹",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "消耗弹夹内的子弹至1发，每消耗1发子弹，下次武器射击的伤害提高10%（单个增幅玉效果不可叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 83,
+    "MaxCount": 0
+  },
+  "2036": {
+    "SID": 2036,
+    "Name": "射速增幅",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "射击速度增加10%，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "射击速度增加20%，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 52,
+    "MaxCount": 0
+  },
+  "2038": {
+    "SID": 2038,
+    "Name": "无限灵力",
+    "IconID": 50162,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使用次要技能不消耗使用次数，持续1.5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 86,
+    "MaxCount": 0
+  },
+  "2039": {
+    "SID": 2039,
+    "Name": "灵力膨胀",
+    "IconID": 50162,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "下3次次要技能的技能范围或作用人数增加50%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "下3次次要技能的技能范围或作用人数增加80%（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 61,
+    "MaxCount": 0
+  },
+  "2041": {
+    "SID": 2041,
+    "Name": "暴击增幅",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "武器暴击倍率+0.3x，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "武器暴击倍率+0.5x，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 53,
+    "MaxCount": 0
+  },
+  "2042": {
+    "SID": 2042,
+    "Name": "备弹回复",
+    "IconID": 50172,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "回复15%与主武器同类型的备弹",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "回复30%与主武器同类型的备弹",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_INITIAL",
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 82,
+    "MaxCount": 0
+  },
+  "2043": {
+    "SID": 2043,
+    "Name": "元素增幅",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "元素伤害增加30%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "元素伤害增加60%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "元素伤害增加100%，持续5秒",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 65,
+    "MaxCount": 0
+  },
+  "2044": {
+    "SID": 2044,
+    "Name": "额外弹丸",
+    "IconID": 50173,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "武器射击时，增加10%额外造成1次伤害的概率，持续5秒（最多100%）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "武器射击时，增加15%额外造成1次伤害的概率，持续5秒（最多100%）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "武器射击时，增加20%额外造成1次伤害的概率，持续5秒（最多100%）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1018
+    ],
+    "SortPriority": 51,
+    "MaxCount": 0
+  },
+  "2045": {
+    "SID": 2045,
+    "Name": "灵力迸发",
+    "IconID": 50162,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": " 次要技能伤害增加90%，每秒减少30%该加成效果（单个增幅玉最多增加1500%）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": " 次要技能伤害增加180%，每秒减少60%该加成效果（单个增幅玉最多增加1500%）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": " 次要技能伤害增加300%，每秒减少100%该加成效果（单个增幅玉最多增加1500%）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 62,
+    "MaxCount": 0
+  },
+  "2047": {
+    "SID": 2047,
+    "Name": "复制之力",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "3": {
+        "Level": 0,
+        "Desc": "视为右侧相邻的增幅玉",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 77,
+    "MaxCount": 0
+  },
+  "2048": {
+    "SID": 2048,
+    "Name": "近距增幅",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "对5米范围内的敌人造成的最终伤害提高40%，持续4秒（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "对8米范围内的敌人造成的最终伤害提高80%，持续4秒（单个增幅玉重复触发，效果不叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON",
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 78,
+    "MaxCount": 0
+  },
+  "2050": {
+    "SID": 2050,
+    "Name": "蓄力一击",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "使蓄力结束的当次射击或技能造成的最终伤害提高20%",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "使蓄力结束的当次射击或技能造成的最终伤害提高40%",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "使蓄力结束的当次射击或技能造成的最终伤害提高60%",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1019
+    ],
+    "SortPriority": 69,
+    "MaxCount": 0
+  },
+  "2109": {
+    "SID": 2109,
+    "Name": "复制秘法",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "3": {
+        "Level": 0,
+        "Desc": "视为右侧相邻的增幅玉。自身被触发时会额外触发1次",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      13730
+    ],
+    "SortPriority": 77,
+    "MaxCount": 0
+  },
+  "2115": {
+    "SID": 2115,
+    "Name": "元素之力",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "元素异常几率提高100%，持续3秒（不可叠加）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 87,
+    "MaxCount": 0
+  },
+  "2116": {
+    "SID": 2116,
+    "Name": "异能转化",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "损失30%的生命总值，将其中的20%转化为护盾/护甲上限加成，持续5秒（单个增幅玉最多提供500点护盾/护甲上限）",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "损失40%的生命总值，将其中的30%转化为护盾/护甲上限加成，持续5秒（单个增幅玉最多提供500点护盾/护甲上限）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 89,
+    "MaxCount": 0
+  },
+  "2117": {
+    "SID": 2117,
+    "Name": "腐蚀剑气",
+    "IconID": 50169,
+    "Type": 1,
+    "CompLevelDict": {
+      "1": {
+        "Level": 0,
+        "Desc": "向准星方向发射一道宽3米的“腐蚀剑气”，命中敌人时造成（800+生命总上限*6+100*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+        "RareLevel": "WANDCOMP_RARITY_NORMAL"
+      },
+      "2": {
+        "Level": 0,
+        "Desc": "向准星方向发射一道宽4米的“腐蚀剑气”，命中敌人时造成（1600+生命总上限*12+200*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "向准星方向发射一道宽5米的“腐蚀剑气”，命中敌人时造成（2400+生命总上限*18+300*觉醒等级）点腐蚀伤害。每损失33%的生命值，剑气大小增加50%",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "UnLock": 0,
+    "DeployLst": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [
+      1003
+    ],
+    "SortPriority": 70,
+    "MaxCount": 0
+  },
+  "2118": {
+    "SID": 2118,
+    "Name": "火焰秘法",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为火焰伤害，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为火焰伤害，且火焰元素克制效果增加25%，持续5秒（不可叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 66,
+    "MaxCount": 0
+  },
+  "2119": {
+    "SID": 2119,
+    "Name": "雷电秘法",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为雷电伤害，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为雷电伤害，且雷电元素克制效果增加25%，持续5秒（不可叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 67,
+    "MaxCount": 0
+  },
+  "2120": {
+    "SID": 2120,
+    "Name": "腐蚀秘法",
+    "IconID": 50167,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，持续3秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      },
+      "3": {
+        "Level": 0,
+        "Desc": "使无属性主要技能和次要技能的伤害类型转化为腐蚀伤害，且腐蚀元素克制效果增加25%，持续5秒（不可叠加）",
+        "RareLevel": "WANDCOMP_RARITY_TALE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 68,
+    "MaxCount": 0
+  },
+  "2121": {
+    "SID": 2121,
+    "Name": "封锁秘法",
+    "IconID": 50166,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "封锁自身和右侧所有槽位。每封锁一个槽位，令牌的冷却时间减少0.4秒（无法被复制之力和复制秘法复制）",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 91,
+    "MaxCount": 0
+  },
+  "2122": {
+    "SID": 2122,
+    "Name": "无限冲刺",
+    "IconID": 50210,
+    "Type": 1,
+    "CompLevelDict": {
+      "2": {
+        "Level": 0,
+        "Desc": "使用冲刺技能不消耗使用次数，持续1秒",
+        "RareLevel": "WANDCOMP_RARITY_RARE"
+      }
+    },
+    "TagLst": [
+      "WANDTAG_OTHER"
+    ],
+    "UnLock": 0,
+    "DeployLst": [
+      "WANDCOMPPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "ExclusiveWandLst": [],
+    "SortPriority": 93,
+    "MaxCount": 0
+  }
+}

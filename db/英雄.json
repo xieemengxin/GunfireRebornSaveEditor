@@ -1,0 +1,1348 @@
+﻿{
+  "201": {
+    "Name": "獒乌",
+    "ID": 0,
+    "Career": 101,
+    "Shape": 1002,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6001,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6002,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6003,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6004,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6005,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1301,
+      "Throw": 1409,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 10000.0,
+      "Shield": 3000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 400.0,
+      "MoveSpeed": 520.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "善用爆破，精熟枪械\n獒乌熟练的枪械技艺，使他可以在需要时同步操控两把武器。同时深爱爆炸美学的他，又总能将爆炸类武器使出远超常人的威力。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3011,
+        "TypeName": "<color=#e14e0d>枪火",
+        "Desc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3013,
+        "TypeName": "<color=#11ad16>老兵",
+        "Desc": "<color=#11ad16>强化防御属性</color=#11ad16>",
+        "TalentDesc": "<color=#11ad16>强化防御属性</color=#11ad16>"
+      },
+      "3": {
+        "IconID": 3012,
+        "TypeName": "<color=#e78b00>爆破",
+        "Desc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>",
+        "TalentDesc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3001,
+    "AdditionIconID": 3101,
+    "BenedictionIconID": 3206,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "205": {
+    "Name": "太子",
+    "ID": 0,
+    "Career": 102,
+    "Shape": 1001,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6006,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6007,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6008,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6009,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6010,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1302,
+      "Throw": 1410,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 6500.0,
+      "Shield": 6500.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 300.0,
+      "MoveSpeed": 500.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "谙于方术，精于元素\n神秘的灵界来客。深谙方术的太子，可以使用源力法球困锁并静止敌人的动作。深埋的身世，让太子更善于使用各种元素，并巧妙地结合出非凡的威力。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3021,
+        "TypeName": "<color=#e14e0d>元素",
+        "Desc": "<color=#e14e0d>强化元素伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化元素伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3023,
+        "TypeName": "<color=#7bc3d6>烟雾",
+        "Desc": "<color=#7bc3d6>强化烟雾手雷</color=#7bc3d6>",
+        "TalentDesc": "<color=#7bc3d6>强化烟雾手雷</color=#7bc3d6>"
+      },
+      "3": {
+        "IconID": 3022,
+        "TypeName": "<color=#9240b4>源力",
+        "Desc": "<color=#9240b4>强化源力法球</color=#9240b4>",
+        "TalentDesc": "<color=#9240b4>强化源力法球</color=#9240b4>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3002,
+    "AdditionIconID": 3102,
+    "BenedictionIconID": 3207,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "206": {
+    "Name": "青燕",
+    "ID": 0,
+    "Career": 103,
+    "Shape": 1003,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6011,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6012,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6013,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6014,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6015,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1304,
+      "Throw": 1411,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 7000.0,
+      "Shield": 0.0,
+      "ShieldRate": 0.0,
+      "ShieldInterval": 0.0,
+      "MoveSpeed": 550.0,
+      "Armor": 7000.0
+    },
+    "DefendTrend": 2,
+    "BigIconPath": "",
+    "HeroBrief": "工于武艺，突进击敌\n侠影无痕，不同于其他人，青燕并不钟爱方术与护盾，反而沉迷武艺与护甲。惯用武艺的青燕总是喜欢使用跃击突进敌群，挥砍打击敌人。当然，偶尔他也喜欢霰弹枪的烟雾与轰鸣。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3031,
+        "TypeName": "<color=#8EBFFF>飞翎</color=#8EBFFF>",
+        "Desc": "<color=#8EBFFF>强化跃击输出</color=#8EBFFF>",
+        "TalentDesc": "<color=#8EBFFF>强化跃击输出</color=#8EBFFF>"
+      },
+      "2": {
+        "IconID": 3033,
+        "TypeName": "<color=#FF0000>武备</color=#FF0000>",
+        "Desc": "<color=#FF0000>强化体术格斗</color=#FF0000>",
+        "TalentDesc": "<color=#FF0000>强化体术格斗</color=#FF0000>"
+      },
+      "3": {
+        "IconID": 3032,
+        "TypeName": "<color=#EE7C00>刃击</color=#EE7C00>",
+        "Desc": "<color=#EE7C00>强化挥砍输出</color=#EE7C00>",
+        "TalentDesc": "<color=#EE7C00>强化挥砍输出</color=#EE7C00>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3003,
+    "AdditionIconID": 3103,
+    "BenedictionIconID": 3208,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "207": {
+    "Name": "雷落",
+    "ID": 0,
+    "Career": 104,
+    "Shape": 1004,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6018,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6017,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6016,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6019,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6020,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1305,
+      "Throw": 1412,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 6000.0,
+      "ShieldRate": 12.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 600.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "御雷役电，破天一击\n天生雷纹的雷落可以轻松地操御雷霆打击敌人。在不断的磨练中，雷落还将天赋融入到了自身的枪械技艺中，尤擅狙击的他总能打出令人瞠目的雷霆一击。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3043,
+        "TypeName": "<color=#71eeff>飞虹",
+        "Desc": "<color=#71eeff>强化射击技巧</color=#71eeff>",
+        "TalentDesc": "<color=#71eeff>强化射击技巧</color=#71eeff>"
+      },
+      "2": {
+        "IconID": 3044,
+        "TypeName": "<color=#5daaff>御雷",
+        "Desc": "<color=#5daaff>强化引雷妙术</color=#5daaff>",
+        "TalentDesc": "<color=#5daaff>强化引雷妙术</color=#5daaff>"
+      },
+      "3": {
+        "IconID": 3045,
+        "TypeName": "<color=#9a4dff>役电",
+        "Desc": "<color=#9a4dff>强化闪电连击</color=#9a4dff>",
+        "TalentDesc": "<color=#9a4dff>强化闪电连击</color=#9a4dff>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3004,
+    "AdditionIconID": 3104,
+    "BenedictionIconID": 3209,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "212": {
+    "Name": "桃",
+    "ID": 0,
+    "Career": 109,
+    "Shape": 1009,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6071,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6072,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6073,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6074,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6075,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1312,
+      "Throw": 1419,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 8000.0,
+      "ShieldRate": 8.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 520.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "桃之夭夭，灼灼其华\n精擅御剑之术的桃操御心命所依的飞剑打击敌人。同时可以凝元成象，以飞花对敌人造成暗伤。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3052,
+        "TypeName": "<color=#ff7fb0>夭华",
+        "Desc": "<color=#ff7fb0>强化飞花妙法</color=#ff7fb0>",
+        "TalentDesc": "<color=#ff7fb0>强化飞花妙法</color=#ff7fb0>"
+      },
+      "2": {
+        "IconID": 3053,
+        "TypeName": "<color=#ff9842>砥兵",
+        "Desc": "<color=#ff9842>强化剑法射艺</color=#ff9842>",
+        "TalentDesc": "<color=#ff9842>强化剑法射艺</color=#ff9842>"
+      },
+      "3": {
+        "IconID": 3051,
+        "TypeName": "<color=#dc11f7>剑雨",
+        "Desc": "<color=#dc11f7>强化御剑之术</color=#dc11f7>",
+        "TalentDesc": "<color=#dc11f7>强化御剑之术</color=#dc11f7>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3005,
+    "AdditionIconID": 3105,
+    "BenedictionIconID": 3210,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "213": {
+    "Name": "千岁",
+    "ID": 0,
+    "Career": 110,
+    "Shape": 1010,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6076,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6077,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6078,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6079,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6080,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1323,
+      "Throw": 1427,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 6000.0,
+      "Shield": 9000.0,
+      "ShieldRate": 12.0,
+      "ShieldInterval": 280.0,
+      "MoveSpeed": 520.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "铜墙铁臂，攻守兼济\n骁勇善战的千岁擅长使用近身搏击之术，游走于战场之中。同时与水结缘的千岁能够召唤水盾抵挡敌人的强攻猛击，并用他那潮汐般的重拳粉碎一切阻碍他前进步伐的敌人。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3061,
+        "TypeName": "<color=#d64522>破浪",
+        "Desc": "<color=#d64522>强化冲拳输出</color=#d64522>",
+        "TalentDesc": "<color=#d64522>强化冲拳输出</color=#d64522>"
+      },
+      "2": {
+        "IconID": 3062,
+        "TypeName": "<color=#7097ff>惊澜",
+        "Desc": "<color=#7097ff>强化武器输出</color=#7097ff>",
+        "TalentDesc": "<color=#7097ff>强化武器输出</color=#7097ff>"
+      },
+      "3": {
+        "IconID": 3063,
+        "TypeName": "<color=#44d0e9>镇海",
+        "Desc": "<color=#44d0e9>强化盾牌能力</color=#44d0e9>",
+        "TalentDesc": "<color=#44d0e9>强化盾牌能力</color=#44d0e9>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3006,
+    "AdditionIconID": 3106,
+    "BenedictionIconID": 3211,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "214": {
+    "Name": "行者",
+    "ID": 0,
+    "Career": 111,
+    "Shape": 1011,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6081,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6082,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6083,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6084,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6085,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1315,
+      "Throw": 1422,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 3500.0,
+      "Shield": 7500.0,
+      "ShieldRate": 12.0,
+      "ShieldInterval": 320.0,
+      "MoveSpeed": 550.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "千机万变，镇妖破魂\n行者的来历扑朔迷离，无人知晓。精于元神的他可以幻化出分身，因主武器种类的不同施展出千变万化的会心猛击。此外，行者还可以用手中的仙索吸取敌人真气并强化自身武器。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3066,
+        "TypeName": "<color=#FEBF4A>御影",
+        "Desc": "<color=#FEBF4A>强化分身之术</color=#FEBF4A>",
+        "TalentDesc": "<color=#FEBF4A>强化分身之术</color=#FEBF4A>"
+      },
+      "2": {
+        "IconID": 3065,
+        "TypeName": "<color=#4FE8E3>索魄",
+        "Desc": "<color=#4FE8E3>强化镇妖之法</color=#4FE8E3>",
+        "TalentDesc": "<color=#4FE8E3>强化镇妖之法</color=#4FE8E3>"
+      },
+      "3": {
+        "IconID": 3064,
+        "TypeName": "<color=#CE450A>神兵",
+        "Desc": "<color=#CE450A>强化武器之力</color=#CE450A>",
+        "TalentDesc": "<color=#CE450A>强化武器之力</color=#CE450A>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3008,
+    "AdditionIconID": 3108,
+    "BenedictionIconID": 3213,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "215": {
+    "Name": "璃",
+    "ID": 0,
+    "Career": 112,
+    "Shape": 1012,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6086,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6087,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6088,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6089,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6090,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1316,
+      "Throw": 1423,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 5000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 520.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "炙灵栩栩，赤焰焚天\n身为青丘一族的后裔，璃擅用璀璨的焰火使敌人消陨，也能在必要之时结合秘术召唤炎灵，扫荡面前的一切障碍。另外，璃还巧妙地将火焰的艺术融入枪械之中，能轰出爆烈而优雅的焰光。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3054,
+        "TypeName": "<color=#F4A142>淬火",
+        "Desc": "<color=#F4A142>强化武器伤害</color=#F4A142>",
+        "TalentDesc": "<color=#F4A142>强化武器伤害</color=#F4A142>"
+      },
+      "2": {
+        "IconID": 3055,
+        "TypeName": "<color=#DE784D>余烬",
+        "Desc": "<color=#DE784D>强化火陨输出</color=#DE784D>",
+        "TalentDesc": "<color=#DE784D>强化火陨输出</color=#DE784D>"
+      },
+      "3": {
+        "IconID": 3056,
+        "TypeName": "<color=#CE4444>赤狐",
+        "Desc": "<color=#CE4444>强化炽炎有灵</color=#CE4444>",
+        "TalentDesc": "<color=#CE4444>强化炽炎有灵</color=#CE4444>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3007,
+    "AdditionIconID": 3107,
+    "BenedictionIconID": 3212,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "216": {
+    "Name": "紫鸮",
+    "ID": 0,
+    "Career": 113,
+    "Shape": 1013,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6091,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6092,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6093,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6094,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6095,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1317,
+      "Throw": 1424,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 9000.0,
+      "ShieldRate": 15.0,
+      "ShieldInterval": 400.0,
+      "MoveSpeed": 570.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "卦演天意，万星来朝\n与星域相系的紫鸮对秘卷之力的运用比任何人更洞彻本源。其指尖跃动的星牌锐利如刃，亦能积攒星力。当气运圆满时，来自外域的星辰会听从他的号令，从至高天穹垂落绚烂的宙光。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3067,
+        "TypeName": "<color=#986bff>运筹",
+        "Desc": "<color=#986bff>强化星牌轮转</color=#986bff>",
+        "TalentDesc": "<color=#986bff>强化星牌轮转</color=#986bff>"
+      },
+      "2": {
+        "IconID": 3068,
+        "TypeName": "<color=#f9bc35>坠星",
+        "Desc": "<color=#f9bc35>强化星辰之力</color=#f9bc35>",
+        "TalentDesc": "<color=#f9bc35>强化星辰之力</color=#f9bc35>"
+      },
+      "3": {
+        "IconID": 3069,
+        "TypeName": "<color=#58a7f7>秘法",
+        "Desc": "<color=#58a7f7>强化武器潜能</color=#58a7f7>",
+        "TalentDesc": "<color=#58a7f7>强化武器潜能</color=#58a7f7>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3009,
+    "AdditionIconID": 3109,
+    "BenedictionIconID": 3216,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "217": {
+    "Name": "小玖",
+    "ID": 0,
+    "Career": 114,
+    "Shape": 1014,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6901,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6902,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6903,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6904,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6905,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "": 1322,
+      "Career": 1321,
+      "Throw": 1426
+    },
+    "BaseAttr": {
+      "Hp": 8000.0,
+      "Shield": 3000.0,
+      "ShieldRate": 50.0,
+      "ShieldInterval": 250.0,
+      "MoveSpeed": 550.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "千伶百俐，巧夺天工\n小玖稚气未脱便已造出了名震八方的机关造物——“铁翼”。根据核心运转模式的不同，“铁翼”或势如雷霆，横推一切，或岿然不动，倾泻飞弹。除却机关术的造诣，细致入微的她亦精通于构造精密的手枪武器。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 46034,
+        "TypeName": "<color=#F2B30D>天工",
+        "Desc": "<color=#F2B30D>强化冲击之能</color=#F2B30D>",
+        "TalentDesc": "<color=#F2B30D>强化冲击之能</color=#F2B30D>"
+      },
+      "2": {
+        "IconID": 46035,
+        "TypeName": "<color=#D67F26>机巧",
+        "Desc": "<color=#D67F26>强化飞弹火力</color=#D67F26>",
+        "TalentDesc": "<color=#D67F26>强化飞弹火力</color=#D67F26>"
+      },
+      "3": {
+        "IconID": 46036,
+        "TypeName": "<color=#5B9EF6>精密",
+        "Desc": "<color=#5B9EF6>强化武器技艺</color=#5B9EF6>",
+        "TalentDesc": "<color=#5B9EF6>强化武器技艺</color=#5B9EF6>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3010,
+    "AdditionIconID": 3110,
+    "BenedictionIconID": 3217,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "218": {
+    "Name": "凛",
+    "ID": 0,
+    "Career": 116,
+    "Shape": 1016,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6906,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6907,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6908,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6909,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6910,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1324,
+      "Throw": 1429,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 8000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 250.0,
+      "MoveSpeed": 600.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "风华绝代，雪域主宰\n凛，自雪域而来的强者，司职冰雪权柄。她御霜雪之力迟缓敌人步伐、以明眸昭示敌人破绽、注极寒之力于枪械之中来击碎冰创，使敌人寒气入体，失温失衡。当敌人因被寒气侵袭而彰显疲态时，凛将为他们执行一场极致的霜葬。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3072,
+        "TypeName": "<color=#df761e>碎琼",
+        "Desc": "<color=#df761e>强化破绽射击</color=#df761e>",
+        "TalentDesc": "<color=#df761e>强化破绽射击</color=#df761e>"
+      },
+      "2": {
+        "IconID": 3071,
+        "TypeName": "<color=#06bcdc>凝霜",
+        "Desc": "<color=#06bcdc>强化霜冻手雷</color=#06bcdc>",
+        "TalentDesc": "<color=#06bcdc>强化霜冻手雷</color=#06bcdc>"
+      },
+      "3": {
+        "IconID": 3070,
+        "TypeName": "<color=#0049b6>寒寂",
+        "Desc": "<color=#0049b6>强化霜葬之力</color=#0049b6>",
+        "TalentDesc": "<color=#0049b6>强化霜葬之力</color=#0049b6>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3014,
+    "AdditionIconID": 3111,
+    "BenedictionIconID": 3220,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "219": {
+    "Name": "墨咻",
+    "ID": 0,
+    "Career": 117,
+    "Shape": 1017,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6911,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6912,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6913,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6914,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6915,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1325,
+      "Throw": 1431,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 5000.0,
+      "Shield": 5000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 550.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "赤心作墨，落笔成真\n墨咻是一位灵感无限的少年。幻想之力具象为他周身的墨域，任其着墨以绘。面对汹涌的攻势，他可挥墨成卷将眼前的威胁悉数化解；或化身墨灵，以自身为笔，挥斥方遒。此外，具有特殊技能的枪械，在思维敏捷的他手中能释放出更强大的威力。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3073,
+        "TypeName": "<color=#428dff>化灵",
+        "Desc": "<color=#428dff>强化灵墨之力</color=#428dff>",
+        "TalentDesc": "<color=#428dff>强化灵墨之力</color=#428dff>"
+      },
+      "2": {
+        "IconID": 3074,
+        "TypeName": "<color=#9b684d>绘卷",
+        "Desc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
+        "TalentDesc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>"
+      },
+      "3": {
+        "IconID": 3075,
+        "TypeName": "<color=#a97b1a>墨染",
+        "Desc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
+        "TalentDesc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3015,
+    "AdditionIconID": 3112,
+    "BenedictionIconID": 3221,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "208": {
+    "Name": "狂狼",
+    "ID": 0,
+    "Career": 105,
+    "Shape": 1005,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6051,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6052,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6053,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6054,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6055,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1306,
+      "Throw": 1414,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 14500.0,
+      "Shield": 0.0,
+      "ShieldRate": 0.0,
+      "ShieldInterval": 0.0,
+      "MoveSpeed": 550.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 0,
+    "BigIconPath": "",
+    "HeroBrief": "通过获取和消耗生命值进行战斗循环",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3011,
+        "TypeName": "<color=#e14e0d>枪火",
+        "Desc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3013,
+        "TypeName": "<color=#11ad16>老兵",
+        "Desc": "<color=#11ad16>强化防御属性</color=#11ad16>",
+        "TalentDesc": "<color=#11ad16>强化防御属性</color=#11ad16>"
+      },
+      "3": {
+        "IconID": 3012,
+        "TypeName": "<color=#e78b00>爆破",
+        "Desc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>",
+        "TalentDesc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3001,
+    "AdditionIconID": 3101,
+    "BenedictionIconID": 3211,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "209": {
+    "Name": "卫士(旧版)",
+    "ID": 0,
+    "Career": 106,
+    "Shape": 1006,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6056,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6057,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6058,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6059,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6060,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1307,
+      "Throw": 1415,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 6000.0,
+      "Shield": 7000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 300.0,
+      "MoveSpeed": 500.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "坚壁清野，化守围攻\n创造屏障阻隔怪物攻击进行输出",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3011,
+        "TypeName": "<color=#e14e0d>枪火",
+        "Desc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3013,
+        "TypeName": "<color=#11ad16>老兵",
+        "Desc": "<color=#11ad16>强化防御属性</color=#11ad16>",
+        "TalentDesc": "<color=#11ad16>强化防御属性</color=#11ad16>"
+      },
+      "3": {
+        "IconID": 3012,
+        "TypeName": "<color=#e78b00>爆破",
+        "Desc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>",
+        "TalentDesc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3002,
+    "AdditionIconID": 3101,
+    "BenedictionIconID": 3207,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "211": {
+    "Name": "妖星",
+    "ID": 0,
+    "Career": 108,
+    "Shape": 1008,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6066,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6067,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6068,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6069,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6070,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1311,
+      "Throw": 1417,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 8000.0,
+      "Shield": 5000.0,
+      "ShieldRate": 15.0,
+      "ShieldInterval": 400.0,
+      "MoveSpeed": 500.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3011,
+        "TypeName": "<color=#e14e0d>枪火",
+        "Desc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化武器伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3013,
+        "TypeName": "<color=#11ad16>老兵",
+        "Desc": "<color=#11ad16>强化防御属性</color=#11ad16>",
+        "TalentDesc": "<color=#11ad16>强化防御属性</color=#11ad16>"
+      },
+      "3": {
+        "IconID": 3012,
+        "TypeName": "<color=#e78b00>爆破",
+        "Desc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>",
+        "TalentDesc": "<color=#e78b00>强化爆炸伤害</color=#e78b00>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3004,
+    "AdditionIconID": 3101,
+    "BenedictionIconID": 3209,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "220": {
+    "Name": "#NT#狮子",
+    "ID": 0,
+    "Career": 118,
+    "Shape": 1018,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6916,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6917,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6918,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6920,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6920,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "": 1334,
+      "Career": 1329,
+      "Throw": 1434,
+      "Left": 1330,
+      "Right": 1331,
+      "Space": 1332
+    },
+    "BaseAttr": {
+      "Hp": 80000.0,
+      "Shield": 3000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 600.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "#NT#狮子描述",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3073,
+        "TypeName": "<color=#428dff>化灵",
+        "Desc": "<color=#428dff>强化灵墨之力</color=#428dff>",
+        "TalentDesc": "<color=#428dff>强化灵墨之力</color=#428dff>"
+      },
+      "2": {
+        "IconID": 3074,
+        "TypeName": "<color=#9b684d>绘卷",
+        "Desc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
+        "TalentDesc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>"
+      },
+      "3": {
+        "IconID": 3075,
+        "TypeName": "<color=#a97b1a>墨染",
+        "Desc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
+        "TalentDesc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3015,
+    "AdditionIconID": 3112,
+    "BenedictionIconID": 3221,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "221": {
+    "Name": "#NT#园丁",
+    "ID": 0,
+    "Career": 119,
+    "Shape": 1019,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6921,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6922,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6923,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6924,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6925,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1333,
+      "Throw": 1436,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 8000.0,
+      "Shield": 3000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 350.0,
+      "MoveSpeed": 600.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "#NT#园丁描述",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3073,
+        "TypeName": "<color=#428dff>化灵",
+        "Desc": "<color=#428dff>强化灵墨之力</color=#428dff>",
+        "TalentDesc": "<color=#428dff>强化灵墨之力</color=#428dff>"
+      },
+      "2": {
+        "IconID": 3074,
+        "TypeName": "<color=#9b684d>绘卷",
+        "Desc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
+        "TalentDesc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>"
+      },
+      "3": {
+        "IconID": 3075,
+        "TypeName": "<color=#a97b1a>墨染",
+        "Desc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
+        "TalentDesc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3015,
+    "AdditionIconID": 3112,
+    "BenedictionIconID": 3221,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  }
+}

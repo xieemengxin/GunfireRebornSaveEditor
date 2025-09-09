@@ -1,0 +1,46 @@
+﻿{
+  "1001": {
+    "Type": 0,
+    "PetType": "PET_TYPE_WIZARD",
+    "PetAbilityLst": [
+      50532,
+      50533,
+      50534,
+      50535,
+      50536
+    ]
+  },
+  "1002": {
+    "Type": 1,
+    "PetType": "PET_TYPE_SNIPER",
+    "PetAbilityLst": [
+      50542,
+      50543,
+      50544,
+      50546,
+      50547
+    ]
+  },
+  "1003": {
+    "Type": 2,
+    "PetType": "PET_TYPE_WARRIOR",
+    "PetAbilityLst": [
+      50608,
+      50610,
+      50613,
+      50609,
+      50615
+    ]
+  },
+  "1004": {
+    "Type": 3,
+    "PetType": "PET_TYPE_SHIELD",
+    "PetAbilityLst": [
+      50617,
+      50618,
+      50621,
+      50622,
+      50564
+    ]
+  }
+}

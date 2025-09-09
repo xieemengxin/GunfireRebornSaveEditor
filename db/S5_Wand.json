@@ -1,0 +1,1191 @@
+﻿{
+  "1001": {
+    "SID": 1001,
+    "Name": "初始令牌",
+    "IconID": 50207,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 200,
+        "Desc": "平平无奇的初始令牌",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [],
+    "EvolutionResult": 0,
+    "SortPriority": 1,
+    "Approach": [
+      "WANDPUT_INITIAL"
+    ],
+    "CanDiscard": 0,
+    "CanRecycle": 0,
+    "IsAvailable": 1
+  },
+  "1002": {
+    "SID": 1002,
+    "Name": "钱龙令牌",
+    "IconID": 50155,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "每消耗100铜币，所有伤害增加1%",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2012,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          },
+          "1": {
+            "Sid": 2013,
+            "ModuleLevel": 1,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "每消耗100铜币，所有伤害增加1.5%",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2012,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          },
+          "1": {
+            "Sid": 2013,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "每消耗100铜币，所有伤害增加2%",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2012,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          },
+          "1": {
+            "Sid": 2013,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 15,
+    "Approach": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1003": {
+    "SID": 1003,
+    "Name": "生机令牌",
+    "IconID": 50156,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发一次条件，生命上限增加5%（该令牌的加成每秒降低5%）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2117,
+            "ModuleLevel": 1,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发一次条件，生命上限增加10%（该令牌的加成每秒降低5%）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2117,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发一次条件，生命上限增加15%（该令牌的加成每秒降低5%）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 6,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2117,
+            "ModuleLevel": 3,
+            "CanUninstall": 1
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 17,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1005": {
+    "SID": 1005,
+    "Name": "电弧令牌",
+    "IconID": 50158,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "每消耗1发弹药，补充1层【电弧】层数（最高200层）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1010,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2022,
+            "ModuleLevel": 1,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "每消耗1发弹药，补充1层【电弧】层数（最高200层）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1010,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2022,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "每消耗1发弹药，补充1层【电弧】层数（最高200层）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1010,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2022,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON",
+      "WANDTAG_DAMAGE"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 9,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1006": {
+    "SID": 1006,
+    "Name": "星轨令牌",
+    "IconID": 50159,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "以玩家为中心生成2条逆时针旋转的【星轨】，【星轨】可对敌人造成（800+觉醒等级*300）点技能伤害",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2023,
+            "ModuleLevel": 1,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "以玩家为中心生成3条逆时针旋转的【星轨】，【星轨】可对敌人造成（1500+觉醒等级*400）点技能伤害",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2023,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "以玩家为中心生成4条逆时针旋转的【星轨】，【星轨】可对敌人造成（3500+觉醒等级*600）点技能伤害",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2023,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_DAMAGE"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 8,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1007": {
+    "SID": 1007,
+    "Name": "裂空令牌",
+    "IconID": 50160,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "次要技能的储存上限+2",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2024,
+            "ModuleLevel": 1,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "次要技能的储存上限+4",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2024,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "次要技能的储存上限+6",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2024,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_PERFORM"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 2,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1008": {
+    "SID": 1008,
+    "Name": "钱尤令牌",
+    "IconID": 50161,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "累计消耗2000铜币以进化为【钱龙令牌】",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "累计消耗2000铜币以进化为【钱龙令牌】",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "累计消耗2000铜币以进化为【钱龙令牌】",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1009,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 1002,
+    "SortPriority": 14,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1009": {
+    "SID": 1009,
+    "Name": "印记令牌",
+    "IconID": 50214,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 200,
+        "Desc": "自动为场上随机1个敌人添加印记，击败带有印记的敌人可积累层数。每有一层印记，武器和技能伤害增加3%，主要技能冷却时间减少0.5%，生命和护盾/护甲上限各增加1点，移动速度增加0.5%。获得60层标记以进化为【超载令牌】",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1011,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 200,
+        "Desc": "自动为场上随机1个敌人添加印记，击败带有印记的敌人可积累层数。每有一层印记，武器和技能伤害增加3%，主要技能冷却时间减少0.5%，生命和护盾/护甲上限各增加1点，移动速度增加0.5%。获得60层标记以进化为【超载令牌】",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1011,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 200,
+        "Desc": "自动为场上随机1个敌人添加印记，击败带有印记的敌人可积累层数。每有一层印记，武器和技能伤害增加3%，主要技能冷却时间减少0.5%，生命和护盾/护甲上限各增加1点，移动速度增加0.5%。获得60层标记以进化为【超载令牌】",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1011,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 1010,
+    "SortPriority": 12,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1010": {
+    "SID": 1010,
+    "Name": "超载令牌",
+    "IconID": 50215,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "溢出伤害的60%会被储存到令牌中。继承【印记令牌】的加成：武器和技能伤害增加180%，主要技能冷却时间减少30%，生命和护盾/护甲上限各增加60点，移动速度增加30%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2026,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "溢出伤害的80%会被储存到令牌中。继承【印记令牌】的加成：武器和技能伤害增加180%，主要技能冷却时间减少30%，生命和护盾/护甲上限各增加60点，移动速度增加30%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2026,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "溢出伤害的100%会被储存到令牌中。继承【印记令牌】的加成：武器和技能伤害增加180%，主要技能冷却时间减少30%，生命和护盾/护甲上限各增加60点，移动速度增加30%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 6,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2026,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 13,
+    "Approach": [],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1011": {
+    "SID": 1011,
+    "Name": "流星令牌",
+    "IconID": 50202,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "冲刺技能储存上限+1。使用冲刺技能后，增幅玉【流星】释放的流星数量+1（单个增幅玉最多释放5颗）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2027,
+            "ModuleLevel": 1,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "冲刺技能储存上限+2。使用冲刺技能后，增幅玉【流星】释放的流星数量+1（单个增幅玉最多释放10颗）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2027,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "冲刺技能储存上限+3。使用冲刺技能后，增幅玉【流星】释放的流星数量+1（单个增幅玉最多释放15颗）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 6,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2027,
+            "ModuleLevel": 3,
+            "CanUninstall": 1
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_DAMAGE"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 10,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1012": {
+    "SID": 1012,
+    "Name": "隐身令牌",
+    "IconID": 50203,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "退出隐身状态后，最终伤害提高40%+(20%*条件的触发次数)，持续2秒（最多提高300%）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2028,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "退出隐身状态后，最终伤害提高60%+(30%*条件的触发次数)，持续2秒（最多提高300%）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2028,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "退出隐身状态后，最终伤害提高90%+(45%*条件的触发次数)，持续2秒（最多提高300%）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 6,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2028,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 7,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1013": {
+    "SID": 1013,
+    "Name": "爆射令牌",
+    "IconID": 50204,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "主武器弹夹被替换为特殊弹夹，该弹夹只能装填4发弹药（蓄力武器、近战武器、喷射器和法杖等除外）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1012,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2029,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "主武器弹夹被替换为特殊弹夹，该弹夹只能装填6发弹药（蓄力武器、近战武器、喷射器和法杖等除外）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1012,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2029,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "主武器弹夹被替换为特殊弹夹，该弹夹只能装填8发弹药（蓄力武器、近战武器、喷射器和法杖等除外）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1012,
+            "ModuleLevel": 2,
+            "CanUninstall": 1
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2029,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 6,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1015": {
+    "SID": 1015,
+    "Name": "万古令牌",
+    "IconID": 50205,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 1800,
+        "Desc": "每触发1次条件，令牌剩余冷却时间-1秒（最低降低到2秒）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 1500,
+        "Desc": "每触发1次条件，令牌剩余冷却时间-1秒（最低降低到2秒）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 6,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 1200,
+        "Desc": "每触发1次条件，令牌剩余冷却时间-1秒（最低降低到2秒）",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 7,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 11,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1016": {
+    "SID": 1016,
+    "Name": "节奏令牌",
+    "IconID": 50208,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 150,
+        "Desc": "每镶嵌1个增幅玉，令牌冷却时间+1.5秒",
+        "ConditionCnt": 0,
+        "BehaviorCnt": 2,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "每镶嵌1个增幅玉，令牌冷却时间+1秒",
+        "ConditionCnt": 0,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 10,
+        "Desc": "每镶嵌1个增幅玉，令牌冷却时间+1秒",
+        "ConditionCnt": 0,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 4,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1018": {
+    "SID": 1018,
+    "Name": "速射令牌",
+    "IconID": 50206,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "射击命中敌人会积攒热力值，热力值每提升25点，令牌冷却时间-1秒",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1013,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2044,
+            "ModuleLevel": 1,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "射击命中敌人会积攒热力值，热力值每提升25点，令牌冷却时间-1秒",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1013,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2044,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 500,
+        "Desc": "射击命中敌人会积攒热力值，热力值每提升25点，令牌冷却时间-1秒",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1013,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2044,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_WEAPON"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 3,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1019": {
+    "SID": 1019,
+    "Name": "蓄力令牌",
+    "IconID": 50212,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "武器或技能蓄力时，移动速度和伤害抗性增加30%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1020,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2050,
+            "ModuleLevel": 1,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "武器或技能蓄力时，移动速度和伤害抗性增加40%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 2,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1020,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2050,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 100,
+        "Desc": "武器或技能蓄力时，移动速度和伤害抗性增加50%",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {
+          "0": {
+            "Sid": 1020,
+            "ModuleLevel": 2,
+            "CanUninstall": 0
+          }
+        },
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2050,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 5,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1020": {
+    "SID": 1020,
+    "Name": "响尾令牌",
+    "IconID": 50213,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发2次条件，最后一格槽位上的增幅玉可触发1次（每0.7秒最多触发1次）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发2次条件，最后一格槽位上的增幅玉可触发1次（每0.7秒最多触发1次）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "每触发2次条件，最后一格槽位上的增幅玉可触发1次（每0.7秒最多触发1次）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 5,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 16,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1021": {
+    "SID": 1021,
+    "Name": "共鸣令牌",
+    "IconID": 50224,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 400,
+        "Desc": "增幅玉左侧每有一个相同的增幅玉，自身触发次数+1（次数最多+2）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2047,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "2": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "增幅玉左侧每有一个相同的增幅玉，自身触发次数+1（次数最多+2）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2047,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      },
+      "3": {
+        "Level": 0,
+        "CD": 300,
+        "Desc": "增幅玉左侧每有一个相同的增幅玉，自身触发次数+1（次数最多+2）",
+        "ConditionCnt": 1,
+        "BehaviorCnt": 4,
+        "InitialCondition": {},
+        "InitialBehavior": {
+          "0": {
+            "Sid": 2109,
+            "ModuleLevel": 3,
+            "CanUninstall": 0
+          }
+        }
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 19,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  },
+  "1022": {
+    "SID": 1022,
+    "Name": "拼装令牌",
+    "IconID": 50225,
+    "WandLevelDict": {
+      "1": {
+        "Level": 0,
+        "CD": 550,
+        "Desc": "只装配1个条件，仍能正常生效。每装配1个条件，令牌的冷却时间-1秒；装配的条件种类每有1种（以图标区分），增幅玉槽位+1",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "2": {
+        "Level": 0,
+        "CD": 450,
+        "Desc": "只装配1个条件，仍能正常生效。每装配1个条件，令牌的冷却时间-1秒；装配的条件种类每有1种（以图标区分），增幅玉槽位+1",
+        "ConditionCnt": 2,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      },
+      "3": {
+        "Level": 0,
+        "CD": 450,
+        "Desc": "只装配1个条件，仍能正常生效。每装配1个条件，令牌的冷却时间-1秒；装配的条件种类每有1种（以图标区分），增幅玉槽位+1",
+        "ConditionCnt": 3,
+        "BehaviorCnt": 3,
+        "InitialCondition": {},
+        "InitialBehavior": {}
+      }
+    },
+    "TagLst": [
+      "WANDTAG_FUNCTION"
+    ],
+    "EvolutionResult": 0,
+    "SortPriority": 18,
+    "Approach": [
+      "WANDPUT_SHOPBUY"
+    ],
+    "CanDiscard": 1,
+    "CanRecycle": 1,
+    "IsAvailable": 1
+  }
+}

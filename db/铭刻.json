@@ -1,0 +1,6005 @@
+﻿{
+  "4800": {
+    "Name": "猛攻（不投放）",
+    "Desc": "#NT#武器基础伤害增加15%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1002
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Att": {
+        "AttrName": "Att",
+        "MulValue": 1500,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4801": {
+    "Name": "神射手",
+    "Desc": "暴击倍率+0.4x",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {
+      "CrazyEff": {
+        "AttrName": "CrazyEff",
+        "MulValue": 0,
+        "AddValue": 4000
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4802": {
+    "Name": "扩容弹夹",
+    "Desc": "弹夹容量增加60%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": 6000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4803": {
+    "Name": "灵敏扳机",
+    "Desc": "射击速度增加25%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1504,
+      1401,
+      1406,
+      1407,
+      1408,
+      1409,
+      1404,
+      1801
+    ],
+    "ExcludeWeaponType": [
+      9,
+      15,
+      18,
+      19,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 2500,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4804": {
+    "Name": "精准射击",
+    "Desc": "精准度+80%，稳定性+80%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1505,
+      1510,
+      1213,
+      1214,
+      1415,
+      1401,
+      1404,
+      1406,
+      1407,
+      1408,
+      1409,
+      1801,
+      1211,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      12,
+      20,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Accuracy": {
+        "AttrName": "Accuracy",
+        "MulValue": 0,
+        "AddValue": 80
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": 80
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4806": {
+    "Name": "熟练枪手",
+    "Desc": "换弹时间减少40%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1101,
+      1214,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "FillTime": {
+        "AttrName": "FillTime",
+        "MulValue": -4000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4852,
+      4857,
+      4859
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4807": {
+    "Name": "烈焰强化",
+    "Desc": "射击处于燃烧异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1005
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4808": {
+    "Name": "腐蚀强化",
+    "Desc": "射击处于腐化异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1006
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4809": {
+    "Name": "闪电强化",
+    "Desc": "射击处于电击异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1004
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4812": {
+    "Name": "弹药回收",
+    "Desc": "击败敌人时，有30%的几率回复一半的弹夹弹药",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10,
+      14,
+      17,
+      18
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4813": {
+    "Name": "生命吸取",
+    "Desc": "#NT#击杀敌人后，有几率回复生命值，数额为最大生命值的10%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4814": {
+    "Name": "死灵召唤",
+    "Desc": "#NT#通过暴击击杀敌人，会召唤出一只自曝灯笼鬼",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4815": {
+    "Name": "一击而溃",
+    "Desc": "暴击时，有25%的几率直接击败普通怪",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1505,
+      1504,
+      1503,
+      1502,
+      1501,
+      1507,
+      1508,
+      1510,
+      1513,
+      1215
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4816": {
+    "Name": "穿甲弹药",
+    "Desc": "子弹穿透+1，弹道速度增加100%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1008,
+      1205,
+      1002,
+      1003,
+      1010,
+      1004,
+      1006,
+      1209,
+      1303,
+      1304,
+      1212,
+      1201,
+      1213,
+      1509,
+      1007,
+      1016
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1011
+    ],
+    "WeaponAddAttrInfo": {
+      "Pierce": {
+        "AttrName": "Pierce",
+        "MulValue": 0,
+        "AddValue": 1
+      },
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4894
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4817": {
+    "Name": "不可思议",
+    "Desc": "射击时有几率额外发射一枚火箭弹",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1402
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4818": {
+    "Name": "蓄势待发",
+    "Desc": "换弹后的两次射击，武器基础伤害增加80%",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      6,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      20,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4819": {
+    "Name": "巨型弹夹",
+    "Desc": "弹夹容量增加100%，换弹时间增加30%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": 10000,
+        "AddValue": 0
+      },
+      "FillTime": {
+        "AttrName": "FillTime",
+        "MulValue": 3000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4820": {
+    "Name": "元素亲和",
+    "Desc": "射击处于元素异常的敌人时，武器最终伤害提高65%",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4821": {
+    "Name": "元素大师",
+    "Desc": "武器的元素异常几率增加100%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      5,
+      20
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {
+      "DebuffProb": {
+        "AttrName": "DebuffProb",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4822": {
+    "Name": "腐蚀爆破",
+    "Desc": "击败敌人时，有50%的几率使其产生腐蚀爆炸",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1002
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4823": {
+    "Name": "异常扩散",
+    "Desc": "#NT#通过暴击击杀敌人，会将其身上的元素异常转移到离其最近的敌人身上",
+    "ItemType": 2,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      5,
+      12,
+      15,
+      16,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4824": {
+    "Name": "重型口径",
+    "Desc": "武器基础伤害增加40%，精准度-50%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1501,
+      1502,
+      1503,
+      1505,
+      1507,
+      1508,
+      1510,
+      1513,
+      1215
+    ],
+    "ExcludeWeaponType": [
+      12,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Att": {
+        "AttrName": "Att",
+        "MulValue": 4000,
+        "AddValue": 0
+      },
+      "Accuracy": {
+        "AttrName": "Accuracy",
+        "MulValue": 0,
+        "AddValue": -50
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4825": {
+    "Name": "关键延迟",
+    "Desc": "暴击倍率+1.2x，射击速度降低10%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      17,
+      18,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": -1000,
+        "AddValue": 0
+      },
+      "CrazyEff": {
+        "AttrName": "CrazyEff",
+        "MulValue": 0,
+        "AddValue": 12000
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4826": {
+    "Name": "抵近攻击",
+    "Desc": "攻击8米范围内的敌人时，武器最终伤害提高35%，有效射程降低50%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      19
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": -5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4827": {
+    "Name": "遇强则强",
+    "Desc": "射击精英/首领时，武器最终伤害提高40%",
+    "ItemType": 2,
+    "Weight": 6,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4828": {
+    "Name": "元素猎人",
+    "Desc": "暴击时，有50%的几率触发元素异常",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      5,
+      12,
+      15,
+      16,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4829": {
+    "Name": "以战养战",
+    "Desc": "击败敌人后，有50%的几率立即填满弹夹",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10,
+      14,
+      17,
+      18,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4830": {
+    "Name": "蓄力一击",
+    "Desc": "换弹后的首次射击，暴击倍率+3.0x",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      6,
+      12,
+      15,
+      16,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4831": {
+    "Name": "女巫之力",
+    "Desc": "#NT#有几率将命中敌人的变为小猪",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4832": {
+    "Name": "烈焰附加",
+    "Desc": "武器的伤害类型转变为火焰伤害",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "DAM_TYPE_FIRE",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      4
+    ],
+    "DetailLabel": [
+      1001
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4833,
+      4834
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4833": {
+    "Name": "腐蚀附加",
+    "Desc": "武器的伤害类型转变为腐蚀伤害",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "DAM_TYPE_CORRISION",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      4
+    ],
+    "DetailLabel": [
+      1002
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4832,
+      4834
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4834": {
+    "Name": "闪电附加",
+    "Desc": "武器的伤害类型转变为雷电伤害",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "DAM_TYPE_THUNDER",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      4
+    ],
+    "DetailLabel": [
+      1003
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4833,
+      4832
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4835": {
+    "Name": "连续命中",
+    "Desc": "每命中一个敌人，武器伤害增加10%（最高200%，未命中时重置）",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      18
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4836": {
+    "Name": "秘法弹药",
+    "Desc": "武器被收起时自动填满弹夹",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      6,
+      10,
+      14
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4837": {
+    "Name": "玻璃大炮",
+    "Desc": "#NT#基础伤害增加50%，移动速度减少25%",
+    "ItemType": 2,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Att": {
+        "AttrName": "Att",
+        "MulValue": 5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4838": {
+    "Name": "暴击大师",
+    "Desc": "（双子）两把武器共享暴击倍率加成，但稳定性-50%",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4839": {
+    "Name": "元素连结",
+    "Desc": "（双子）两把武器共享元素克制且有概率附加另一把武器的元素异常",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4840": {
+    "Name": "弹道复制",
+    "Desc": "#NT#（双子）1、2号位武器的弹道数等于两者弹道数之和",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      7,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4841": {
+    "Name": "二相孢子",
+    "Desc": "（双子）命中敌人时会留下孢子，数量等于命中的弹道数加上另一把武器的弹道数。当孢子层数达到30时会对目标造成武器伤害",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1021
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4842": {
+    "Name": "弹夹连结",
+    "Desc": "（双子）两把武器的弹夹容量等于两者弹夹容量之和，且射击速度增加25%",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4843": {
+    "Name": "精准重击",
+    "Desc": "连续3次暴击后，下两次射击时，幸运一击几率+150%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      7,
+      12,
+      14,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4844": {
+    "Name": "精巧弹夹",
+    "Desc": "#NT#射击时有30%概率额外增加 1 条弹道，弹夹容量减少50%",
+    "ItemType": 2,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      7,
+      10,
+      12,
+      18,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 3000,
+        "AddValue": 0
+      },
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": -5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4845": {
+    "Name": "强化爆炸",
+    "Desc": "爆炸范围+2米，幸运一击几率+15%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      2
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "Radius": {
+        "AttrName": "Radius",
+        "MulValue": 0,
+        "AddValue": 2
+      },
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 15
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4846": {
+    "Name": "幸运",
+    "Desc": "幸运一击几率+20%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 20
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4847": {
+    "Name": "幸运稳定",
+    "Desc": "幸运一击几率+50%，稳定性-50%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 50
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": -50
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4848": {
+    "Name": "弹道数",
+    "Desc": "额外增加1条弹道的几率+20%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1215,
+      1501,
+      1502,
+      1503,
+      1505,
+      1507,
+      1510,
+      1513,
+      1211,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      7,
+      12,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 2000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4849": {
+    "Name": "融合弹药",
+    "Desc": "弹道数+1，弹药消耗增加100%",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1211,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      7,
+      12,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4850
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4850": {
+    "Name": "群峰弹头",
+    "Desc": "#NT#射击时额外增加 2 条弹道，弹药消耗增加200%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      7,
+      12,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 20000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4849
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4851": {
+    "Name": "前倾弹夹",
+    "Desc": "弹夹弹药大于50%时，射击速度增加50%，额外增加1条弹道的几率+20%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1704
+    ],
+    "ExcludeWeaponType": [
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4852": {
+    "Name": "空载弹夹",
+    "Desc": "弹夹中弹药少于50%时换弹，换弹时间减少55%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1101,
+      1214,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4857,
+      4859
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4853": {
+    "Name": "狙击精通",
+    "Desc": "未开镜时，精准度+60%；开镜时，稳定性+150%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4854": {
+    "Name": "不动如山",
+    "Desc": "#NT#开镜后受到的伤害降低50%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4855": {
+    "Name": "无情切枪",
+    "Desc": "#NT#切枪速度极快，且切换武器后，短时间内武器基础伤害增加50%，精准度增加50%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "WieldTime": {
+        "AttrName": "WieldTime",
+        "MulValue": -5000,
+        "AddValue": 0
+      },
+      "UnwieldTime": {
+        "AttrName": "UnwieldTime",
+        "MulValue": -5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4856": {
+    "Name": "急速追击",
+    "Desc": "击败敌人后，5秒内射击速度增加50%",
+    "ItemType": 1,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      9,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4857": {
+    "Name": "精准爆破",
+    "Desc": "爆炸范围降低20%，射击速度增加40%，换弹时间减少40%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      2
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      9
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Radius": {
+        "AttrName": "Radius",
+        "MulValue": -2000,
+        "AddValue": 0
+      },
+      "FillTime": {
+        "AttrName": "FillTime",
+        "MulValue": -4000,
+        "AddValue": 0
+      },
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 4000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4859
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4858": {
+    "Name": "幸运弹夹",
+    "Desc": "每消耗10%的弹夹弹药，幸运一击几率+10% （最高100%，换弹后重置）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10,
+      14
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4859": {
+    "Name": "战斗弹夹",
+    "Desc": "如果击败敌人后立即进行手动换弹，换弹时间减少50%，并保留剩余弹药作为额外弹夹容量。且剩余弹药越多换弹后的武器基础伤害越高",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      10,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4860": {
+    "Name": "开镜瞄准",
+    "Desc": "开镜等待1秒后，首次射击时暴击倍率+2.0x",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [
+      1016
+    ],
+    "ExcludeWeaponType": [
+      17,
+      1
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4869
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4861": {
+    "Name": "公开处刑",
+    "Desc": "通过暴击击败敌人时，会对其10米范围内的敌人造成武器的伤害",
+    "ItemType": 2,
+    "Weight": 6,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      18
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4862": {
+    "Name": "弹药搜刮",
+    "Desc": "通过暴击击败敌人时，会掉落当前武器的弹药，且下一次射击暴击倍率+1.0x",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      12,
+      15,
+      16,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4863": {
+    "Name": "乘胜追击",
+    "Desc": "#NT#击破敌人的护盾或护甲后，使敌人受到的伤害增加100%，持续6秒",
+    "ItemType": 2,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4864": {
+    "Name": "物尽其用",
+    "Desc": "子弹未命中时，会返还消耗的弹药",
+    "ItemType": 1,
+    "Weight": 6,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1409,
+      1408,
+      1407,
+      1406,
+      1404,
+      1401,
+      1415,
+      1801,
+      1701
+    ],
+    "ExcludeWeaponType": [
+      7,
+      12,
+      19,
+      20
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4865": {
+    "Name": "弹药升级",
+    "Desc": "每击败一个敌人，额外增加1条弹道的几率+20%（换弹后重置）",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1211,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      7,
+      10,
+      12,
+      14,
+      19,
+      20
+    ],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4866": {
+    "Name": "异常扩散",
+    "Desc": "触发元素异常时，会将元素异常扩散到其8米范围内的敌人",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1703
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      4,
+      23
+    ]
+  },
+  "4867": {
+    "Name": "稳固收束",
+    "Desc": "有效射程增加100%，精准度及稳定性+100%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      2,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": 10000,
+        "AddValue": 0
+      },
+      "Accuracy": {
+        "AttrName": "Accuracy",
+        "MulValue": 0,
+        "AddValue": 100
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": 100
+      }
+    },
+    "ExcludeInscription": [
+      4868
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4868": {
+    "Name": "稳固枪托",
+    "Desc": "有效射程增加100%，稳定性+100%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      2,
+      12,
+      13,
+      15,
+      17,
+      18,
+      20,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": 10000,
+        "AddValue": 0
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": 100
+      }
+    },
+    "ExcludeInscription": [
+      4867
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4869": {
+    "Name": "瞬狙",
+    "Desc": "开镜后，1.5秒内暴击倍率+0.8x",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [
+      1016
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4860
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4870": {
+    "Name": "效率至上",
+    "Desc": "单次射击命中3个敌人后，下次射击时弹道数翻倍",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      2
+    ],
+    "ExcludeWeapon": [
+      1211,
+      1416
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4872
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4871": {
+    "Name": "效率至上",
+    "Desc": "单次射击命中3个敌人后，回复一发基础伤害增加30%的弹夹弹药",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      2
+    ],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4872": {
+    "Name": "效率至上",
+    "Desc": "单次射击命中2个敌人后，下次射击时弹道数翻倍",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      2
+    ],
+    "ExcludeWeapon": [
+      1211,
+      1416,
+      1107
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4870
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4873": {
+    "Name": "渐入佳境",
+    "Desc": "若2秒内触发4次暴击，暴击倍率+0.4x，持续4秒（可叠加）",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      16,
+      17,
+      18,
+      19,
+      1,
+      20,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4874": {
+    "Name": "元素增强",
+    "Desc": "每命中一个敌人，武器的元素异常几率增加其自带元素异常几率的50%（最高为其自带元素异常几率的500%，武器造成元素异常后重置）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1703
+    ],
+    "ExcludeWeaponType": [
+      17,
+      18,
+      20
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      4,
+      23
+    ]
+  },
+  "4875": {
+    "Name": "死亡标记",
+    "Desc": "开镜后，可通过瞄准标记2个敌人，造成伤害时被标记的敌人会额外受到一次暴击伤害",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4876": {
+    "Name": "透视瞄准",
+    "Desc": "开镜0.5秒后，必定触发暴击",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [
+      1016
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4877": {
+    "Name": "触发奖励",
+    "Desc": "触发元素异常时，回复10%弹夹弹药",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      12
+    ],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      5,
+      10,
+      20
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4878": {
+    "Name": "迷你弹夹",
+    "Desc": "弹夹容量变为2，若首发子弹击败敌人，则回复一发弹夹弹药；若只剩一发子弹，则该枚子弹的幸运一击几率+200%",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [
+      1304,
+      1305,
+      1306,
+      1401,
+      1404,
+      1406,
+      1407,
+      1501,
+      1503,
+      1507,
+      1310,
+      1302,
+      1513,
+      1804,
+      1205
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": 0,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4842,
+      4851,
+      4802,
+      4819,
+      4849,
+      4850,
+      4859
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4879": {
+    "Name": "浸血弹药",
+    "Desc": "#NT#每次换弹时会消耗一定的生命值，但子弹命中敌人时可以汲取生命值",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4880": {
+    "Name": "辅助瞄准",
+    "Desc": "击败5个敌人后，子弹会自动飞向敌人的弱点且暴击倍率+1.0x，持续10秒",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1303,
+      1107
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      15,
+      16
+    ]
+  },
+  "4881": {
+    "Name": "无脑射击",
+    "Desc": "每击败一个敌人，短时间内幸运一击几率+10%，精准度-10%（最高10层）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      19
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4882": {
+    "Name": "额外奖励-电球",
+    "Desc": "暴击时，有80%的几率生成一颗电球",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1303
+    ],
+    "ExcludeWeaponType": [
+      23
+    ],
+    "DetailLabel": [
+      1003
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      16,
+      17
+    ]
+  },
+  "4883": {
+    "Name": "额外奖励-火球",
+    "Desc": "暴击时，有80%的几率生成一颗火球",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1303
+    ],
+    "ExcludeWeaponType": [
+      23
+    ],
+    "DetailLabel": [
+      1001
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      16,
+      17
+    ]
+  },
+  "4884": {
+    "Name": "额外奖励-毒球",
+    "Desc": "暴击时，有80%的几率生成一颗毒球",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1303
+    ],
+    "ExcludeWeaponType": [
+      23
+    ],
+    "DetailLabel": [
+      1002
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      16,
+      17
+    ]
+  },
+  "4885": {
+    "Name": "单发跳弹",
+    "Desc": "触发暴击时，会产生一枚飞弹攻击最近的敌人",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      19
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4886": {
+    "Name": "三发跳弹（废弃）",
+    "Desc": "#NT#触发暴击时会产生3颗跳弹攻击最近的敌人",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4887": {
+    "Name": "爆炸弓箭",
+    "Desc": "箭矢命中后，会额外造成一次范围伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1505
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4888": {
+    "Name": "暴击叠加",
+    "Desc": "每暴击一次，暴击倍率+0.2x（最高+4.0x，未暴击时重置）",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      1,
+      23
+    ],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4889": {
+    "Name": "异常加攻",
+    "Desc": "每触发一次元素异常，6秒内武器最终伤害提高15%（最高150%）",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1703
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      4,
+      23
+    ]
+  },
+  "4890": {
+    "Name": "暴击狂欢",
+    "Desc": "每暴击一次，2秒内射击速度增加10%（最高100%）",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1504,
+      1306
+    ],
+    "ExcludeWeaponType": [
+      9,
+      1,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4891": {
+    "Name": "幸运叠加",
+    "Desc": "每命中一个敌人，3秒内幸运一击几率+10%（最高150%）",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1303
+    ],
+    "ExcludeWeaponType": [
+      19
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4892": {
+    "Name": "龟速幸运",
+    "Desc": "幸运一击几率+40%，射击速度降低10%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1214
+    ],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 40
+      },
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": -1000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4893": {
+    "Name": "奖励幸运",
+    "Desc": "击败敌人后，下次射击的幸运一击几率+50%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      20
+    ],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4894": {
+    "Name": "幸运快速",
+    "Desc": "弹道速度增加100%，幸运一击几率+15%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1008,
+      1205,
+      1002,
+      1003,
+      1010,
+      1004,
+      1006,
+      1209,
+      1201,
+      1303,
+      1304,
+      1212,
+      1213,
+      1509,
+      1512,
+      1514,
+      1007,
+      1016,
+      1401,
+      1406,
+      1407
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 10000,
+        "AddValue": 0
+      },
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 15
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4895": {
+    "Name": "开镜加攻",
+    "Desc": "开镜时，持续增加武器基础伤害（最高100%）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4896": {
+    "Name": "追踪子弹",
+    "Desc": "子弹会自动飞向附近敌人的弱点",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1503
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4897": {
+    "Name": "精准凿击",
+    "Desc": "每连续触发2次暴击，下一次射击命中敌人时武器基础伤害增加100%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      12,
+      19,
+      1,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4898": {
+    "Name": "诅咒精灵",
+    "Desc": "#NT#开镜时，每3秒获得一层庇佑状态（最多保留1层）。 庇佑可以为你抵挡一次伤害，并诅咒伤害来源。你对被诅咒的敌人造成双倍伤害。",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      11
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4899": {
+    "Name": "等级叠加",
+    "Desc": "（双子）两把武器共享等级加成",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4900": {
+    "Name": "铁骑",
+    "Desc": "三连发全部暴击时，短时间内暴击倍率+0.5x，且必定暴击",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1002
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4901": {
+    "Name": "穹虹",
+    "Desc": "武器技能每多消耗一发子弹，造成的最终伤害提高15%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1003
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4902": {
+    "Name": "玉追龙",
+    "Desc": "每击败一个有标记的敌人，暴击倍率+0.2x，最多+4x。当标记未命中怪物时，增益的暴击倍率-0.2x",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1006
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4903": {
+    "Name": "电鸣丸",
+    "Desc": "增加力场半径。穿过力场的子弹，幸运一击几率+50%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1008
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4904": {
+    "Name": "大河马",
+    "Desc": "射击速度增加50%，精准度和稳定性+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1010
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 5000,
+        "AddValue": 0
+      },
+      "Accuracy": {
+        "AttrName": "Accuracy",
+        "MulValue": 0,
+        "AddValue": 100
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": 100
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4905": {
+    "Name": "噬星者",
+    "Desc": "每拥有1发弹夹弹药，武器最终伤害提高2%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1101
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4906": {
+    "Name": "紫翎之光",
+    "Desc": "#NT#当武器的五连发全部命中后，射击不消耗子弹，持续3秒",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1102
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4907": {
+    "Name": "炎魔传说-不清零",
+    "Desc": "换弹后，武器基础伤害加成只损失一半层数",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1104
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4959
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4908": {
+    "Name": "炎魔传说-效果强化",
+    "Desc": "每拥有1层武器基础伤害加成，幸运一击几率+1%，稳定性+5%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1104
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4909": {
+    "Name": "手术刀",
+    "Desc": "额外增加1条弹道的几率+55%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1105
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 5500,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4910": {
+    "Name": "隐弹魔王",
+    "Desc": "武器技能命中敌人后，回收一半消耗的弹药到备弹且下一次武器技能伤害增加30%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1107
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4911": {
+    "Name": "双菱裂",
+    "Desc": "子弹首次分裂时会分裂为5发",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1201
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4912": {
+    "Name": "双菱裂",
+    "Desc": "子弹每分裂一次，武器最终伤害提高30%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1201
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4913": {
+    "Name": "烈焰弹丸",
+    "Desc": "#NT#武器触发的燃烧异常，伤害增加200%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1205
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1005
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4914": {
+    "Name": "烈焰弹丸",
+    "Desc": "暴击时有33%的几率产生大范围爆炸（暴击击败敌人后必定触发），对其周围的敌人造成伤害和燃烧异常",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1205
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1005
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4915": {
+    "Name": "极光之蛊",
+    "Desc": "#NT#射击速度增加50%，稳定性增加100%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1209
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 5000,
+        "AddValue": 0
+      },
+      "Stability": {
+        "AttrName": "Stability",
+        "MulValue": 0,
+        "AddValue": 100
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4916": {
+    "Name": "极光之蛊",
+    "Desc": "每命中一个敌人，2秒内武器基础伤害增加10%（最高150%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1209
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4917": {
+    "Name": "夺命幻道",
+    "Desc": "弹道数+4，有效射程增加80%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1303
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 0,
+        "AddValue": 400
+      },
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": 8000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4918": {
+    "Name": "青鸾",
+    "Desc": "有效射程增加200%，子弹穿透+1，弹道速度+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1304
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1011
+    ],
+    "WeaponAddAttrInfo": {
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": 20000,
+        "AddValue": 0
+      },
+      "Pierce": {
+        "AttrName": "Pierce",
+        "MulValue": 0,
+        "AddValue": 1
+      },
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4919": {
+    "Name": "瞳",
+    "Desc": "幸运一击几率+20%。蓄力完成后，暴击倍率+1.0x，幸运一击几率+30%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1305
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008,
+      1007
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 20
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4920": {
+    "Name": "狂猎",
+    "Desc": "射击5米范围内的敌人时，幸运一击几率+80%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1306
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4921": {
+    "Name": "青铜虎炮",
+    "Desc": "直接命中敌人后本次射击造成的最终伤害提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1401
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4922": {
+    "Name": "镭射手套",
+    "Desc": "武器的伤害递增效果翻倍",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1402
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4923": {
+    "Name": "狂鲨",
+    "Desc": "榴弹每反弹一次，造成的最终伤害提高50%（最高100%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1404
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4924": {
+    "Name": "锐鸣炮",
+    "Desc": "每命中一个敌人，本次造成的最终伤害提高25%（最高200%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1406
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4925": {
+    "Name": "狱裂骨龙",
+    "Desc": "对牵引到重力球中心的敌人，造成的最终伤害提高100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1407
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4926": {
+    "Name": "正义",
+    "Desc": "每引爆1个爆弹，都会使本次爆炸的幸运一击几率+25%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1408
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      13024
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4927": {
+    "Name": "雷霆手套",
+    "Desc": "电流扩散范围+3米，且额外扩散一次（伤害为50%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1410
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Radius": {
+        "AttrName": "Radius",
+        "MulValue": 0,
+        "AddValue": 3
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4928": {
+    "Name": "彩虹",
+    "Desc": "额外增加一条自动追踪其他敌人的弹道（伤害为50%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1411
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4929": {
+    "Name": "火焰狂龙",
+    "Desc": "武器的元素异常几率增加100%，射击处于燃烧异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1412
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010,
+      1005
+    ],
+    "WeaponAddAttrInfo": {
+      "DebuffProb": {
+        "AttrName": "DebuffProb",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4930": {
+    "Name": "贯日者",
+    "Desc": "子弹每穿过一个敌人，造成的伤害会翻倍一次，并对已穿过的敌人再造成一次伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1501
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4931": {
+    "Name": "爆裂双星",
+    "Desc": "若2发子弹命中同一个敌人，则下次射击时，暴击倍率+1.5x",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1502
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4932": {
+    "Name": "苍鹰",
+    "Desc": "武器基础伤害和射击速度增加30%，开镜时蓄力时间降低50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1503
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "Att": {
+        "AttrName": "Att",
+        "MulValue": 3000,
+        "AddValue": 0
+      },
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 3000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4933": {
+    "Name": "啄木鸟",
+    "Desc": "开镜后，2秒内武器伤害增加30%，暴击倍率+1.0x且射击不消耗弹药",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1504
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4934": {
+    "Name": "金陵长弓",
+    "Desc": "每蓄力0.5秒，幸运一击几率+75%，最大150%",
+    "ItemType": 4,
+    "Weight": 15,
+    "HurtType": "",
+    "LimitWeapon": [
+      1505
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4935": {
+    "Name": "金陵长弓",
+    "Desc": "射击速度增加50%，弹道速度增加50%，幸运一击几率+50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1505
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 5000,
+        "AddValue": 0
+      },
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 5000,
+        "AddValue": 0
+      },
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 50
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4936": {
+    "Name": "棱镜",
+    "Desc": "飞镖每反弹一次，幸运一击几率+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1509
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4937": {
+    "Name": "棱镜",
+    "Desc": "飞镖穿过敌人时，额外造成一次伤害。射击速度降低30%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1509
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": -3000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4938": {
+    "Name": "萤火",
+    "Desc": "萤火会额外产生一次爆炸",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1512
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4939": {
+    "Name": "隐弹魔王",
+    "Desc": "武器基础伤害增加30%。使用武器技能时，每6发弹夹弹药会额外产生一次爆炸伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1107
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Att": {
+        "AttrName": "Att",
+        "MulValue": 3000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4940": {
+    "Name": "赤目火鳞",
+    "Desc": "武器技能仅消耗3发火鳞爆弹，同时释放更多火球",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1004
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4941": {
+    "Name": "如律令",
+    "Desc": "同种元素的符咒3次命中同一敌人时会产生一次范围伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1212
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4942": {
+    "Name": "惊蛰",
+    "Desc": "射击普通怪时无视护甲；射击首领/精英时，额外对其护甲造成50%的真实伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1508
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4943": {
+    "Name": "地狱",
+    "Desc": "每次装填2发弹药，弹道数增加30%，换弹后1秒内幸运一击几率+20%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1302
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1009
+    ],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 3000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4944": {
+    "Name": "青晞",
+    "Desc": "开始射击后，每秒元素异常几率增加40%（最高400%），每秒武器基础伤害增加4%（最高40%）。充能清零后，效果重置",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1103
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4945": {
+    "Name": "巨弩",
+    "Desc": "命中流血效果的敌人时，造成的最终伤害提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1507
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4946": {
+    "Name": "巨弩",
+    "Desc": "命中的敌人越远，流血效果造成的伤害越高",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1507
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4947": {
+    "Name": "特斯拉",
+    "Desc": "电球在攻击范围内存在多名敌人时会自动引爆，并触发两次爆炸。",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1211
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4948": {
+    "Name": "分裂弓",
+    "Desc": "分裂出的箭矢会飞向同一敌人",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1510
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4949": {
+    "Name": "哀嚎回响-近战",
+    "Desc": "3米范围内只存在1个敌人时，攻击有30%的几率造成2次伤害，20%几率造成3次伤害",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4957
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4950": {
+    "Name": "电剑",
+    "Desc": "武器技能的最终伤害随刺击命中次数的增加而提高",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1602,
+      1607
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4951": {
+    "Name": "锐鸣炮",
+    "Desc": "子弹穿透+1，穿透弱点后的爆炸能造成暴击伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1406
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Pierce": {
+        "AttrName": "Pierce",
+        "MulValue": 0,
+        "AddValue": 1
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4952": {
+    "Name": "迫击炮",
+    "Desc": "有30%的几率射击不消耗弹药。如果未消耗弹药，则下一次射击的最终伤害提高100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1409
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4953": {
+    "Name": "啄木鸟",
+    "Desc": "开镜后，2秒内每暴击一次，暴击倍率+0.5x（最高+10.0x）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1504
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4954": {
+    "Name": "寒霜",
+    "Desc": "每穿过一个敌人，武器最终伤害提高10%，返回中的冰刺，武器最终伤害额外提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1213
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4955": {
+    "Name": "寒霜",
+    "Desc": "每收回一把冰刺，下次射击时，武器伤害增加50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1213
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4956": {
+    "Name": "夺灵狂欢-近战",
+    "Desc": "击败敌人后，5秒内移动速度增加30%，下次命中敌人时的幸运一击几率+100%",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4957": {
+    "Name": "临敌自若-近战",
+    "Desc": "5米范围内每存在1个敌人，武器最终伤害提高25%（最高100%）",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4949
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4958": {
+    "Name": "烈焰弹丸",
+    "Desc": "爆炸范围+3米，命中阻挡所产生的爆炸可以受到爆炸加成效果",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1205
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Radius": {
+        "AttrName": "Radius",
+        "MulValue": 0,
+        "AddValue": 3
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4959": {
+    "Name": "炎魔传说",
+    "Desc": "弹夹容量增加50%，且换弹后获得等同于弹夹容量的武器基础伤害加成层数，每次射击层数-1",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1104
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": 5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [
+      4907
+    ],
+    "AnyOfWeaponType": []
+  },
+  "4960": {
+    "Name": "穹虹",
+    "Desc": "武器技能可消耗所有的弹夹弹药，造成更高的伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1003
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4961": {
+    "Name": "飞斧",
+    "Desc": "星辉在地面的持续时间+5秒，拾取时每剩余1秒，下次武器攻击的基础伤害增加15%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1215
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4962": {
+    "Name": "飞斧",
+    "Desc": "拾取星辉后获得的强化效果不再随时间消失，每拾取1个星辉，暴击倍率+0.1x（最多+2x)",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1215
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4963": {
+    "Name": "自动追踪",
+    "Desc": "#NT#（双子）射击时子弹会自动飞向敌人弱点，通用武器伤害+100%",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1002,
+      1003,
+      1004,
+      1008,
+      1010,
+      1101,
+      1102,
+      1104,
+      1105,
+      1107,
+      1007,
+      1103,
+      1006
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4964": {
+    "Name": "磁暴线圈专属1",
+    "Desc": "每命中一个敌人，下次武器技能最终伤害提高20%（最高100%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1415
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4965": {
+    "Name": "电鸣丸02",
+    "Desc": "穿过力场的子弹在命中敌人后会弹向10m范围内的其他敌人，造成50%武器基础伤害，至多弹射两次",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1008
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4966": {
+    "Name": "凤鸣专属1",
+    "Desc": "灵域内，敌人每被引爆1次自身的标记，受到的标记伤害提高25%，最高300%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1701
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4967": {
+    "Name": "凤鸣专属2",
+    "Desc": "命中敌人时会对其周围8米范围内的另一个敌人进行额外标记。子弹最多可在5个标记敌人间穿梭",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1701
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4968": {
+    "Name": "骤雨专属1",
+    "Desc": "武器技能开火时敌人身上每有1层标记，对该名敌人每次伤害幸运一击几率+40%，3层标记时额外+30%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1417
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4969": {
+    "Name": "骤雨专属2",
+    "Desc": "标记时间-70%。武器技能开火时，每有1个敌人被标记，能量返还7%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1417
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "4970": {
+    "Name": "狱裂骨龙2",
+    "Desc": "每造成3次伤害，可额外造成1次爆炸。该次爆炸的最终伤害提高100%，范围增加4米",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1407
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13000": {
+    "Name": "灵敏扳机-近战（排斥火锏）",
+    "Desc": "攻击速度增加25%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1601
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 2500,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13001": {
+    "Name": "效率至上-近战（排斥火锏）",
+    "Desc": "攻击命中2个以上敌人后，回复一发伤害增加30%的弹夹弹药",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13002": {
+    "Name": "触发奖励-近战（排斥火锏）",
+    "Desc": "触发元素异常时，回复一发弹夹弹药",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1416
+    ],
+    "ExcludeWeaponType": [
+      5,
+      10
+    ],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13003": {
+    "Name": "蓄势待发-近战（排斥火锏）",
+    "Desc": "换弹后的首次攻击，武器基础伤害增加80%",
+    "ItemType": 1,
+    "Weight": 6,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1606
+    ],
+    "ExcludeWeaponType": [
+      6,
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13005": {
+    "Name": "急速追击-近战",
+    "Desc": "击败敌人后，5秒内攻击速度增加50%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13006": {
+    "Name": "烈焰强化-近战",
+    "Desc": "攻击处于燃烧异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1005
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13007": {
+    "Name": "腐蚀强化-近战",
+    "Desc": "攻击处于腐化异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1006
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13008": {
+    "Name": "闪电强化-近战",
+    "Desc": "攻击处于电击异常的敌人时，武器最终伤害提高50%",
+    "ItemType": 2,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1004
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13009": {
+    "Name": "遇强则强-近战",
+    "Desc": "攻击精英/首领时，武器最终伤害提高40%",
+    "ItemType": 2,
+    "Weight": 6,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13010": {
+    "Name": "奖励幸运-近战",
+    "Desc": "击败敌人后，下次命中敌人时，幸运一击几率+50%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1606
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13011": {
+    "Name": "元素亲和-近战",
+    "Desc": "攻击处于元素异常的敌人时，武器最终伤害提高65%",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13012": {
+    "Name": "物尽其用-火锏",
+    "Desc": "普通攻击未命中时，返还消耗的弹药至备弹",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1601
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13013": {
+    "Name": "美中不足-近战",
+    "Desc": "幸运一击几率+30%，元素异常几率降低25%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008,
+      1010
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 30
+      },
+      "DebuffProb": {
+        "AttrName": "DebuffProb",
+        "MulValue": -2500,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13014": {
+    "Name": "弹药搜刮-火锏",
+    "Desc": "击败处于燃烧异常的敌人时，会掉落当前武器的弹药",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1601
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1005
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13015": {
+    "Name": "火焰净化-近战",
+    "Desc": "击败敌人后，下次命中敌人时，元素异常几率增加100%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      20
+    ],
+    "ExcludeWeapon": [
+      1606
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1010
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13016": {
+    "Name": "火锏",
+    "Desc": "第二段攻击命中生命值高于50%的敌人时，幸运一击几率+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1601
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13017": {
+    "Name": "鸩鬼-普攻",
+    "Desc": "命中敌人两次后，下次命中敌人时，幸运一击几率+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1603
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13018": {
+    "Name": "鸩鬼-技能",
+    "Desc": "武器技能每穿过一个敌人，造成的伤害增加",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1603
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13019": {
+    "Name": "紫翎之光",
+    "Desc": "若1秒内命中敌人10次，幸运一击几率+100%，持续6秒（效果持续期间不累计次数）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1102
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13020": {
+    "Name": "战术换弹",
+    "Desc": "当前弹夹的命中率每有10%，下一个弹夹的武器基础伤害增加3%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1002,
+      1003,
+      1004,
+      1006,
+      1008,
+      1010,
+      1102,
+      1103,
+      1104,
+      1105,
+      1107,
+      1007,
+      1016,
+      1108
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13021": {
+    "Name": "打靶训练",
+    "Desc": "每命中一个敌人，武器伤害增加3%，持续5秒（最高15层，未命中时层数-1）",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1002,
+      1003,
+      1004,
+      1006,
+      1008,
+      1010,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1107,
+      1411,
+      1402,
+      1007,
+      1016,
+      1108
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13022": {
+    "Name": "不洁之力",
+    "Desc": "#NT#（双子）使用当前武器击败敌人时，会使另一把武器下一发的基础伤害增加50%（最高6发，加成效果可以叠加）",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1302,
+      1303,
+      1304,
+      1305,
+      1306,
+      1309,
+      1401,
+      1404,
+      1406,
+      1407,
+      1408,
+      1409,
+      1501,
+      1502,
+      1503,
+      1507,
+      1508,
+      1510,
+      1505,
+      1601,
+      1602,
+      1603
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13023": {
+    "Name": "纷飞",
+    "Desc": "分裂出的箭矢命中敌人后会留下标记，命中被标记的敌人所分裂出的箭矢，幸运一击几率+100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1510
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13024": {
+    "Name": "蜥燚",
+    "Desc": "爆弹落地后会生成一个熔岩区，持续对其中的敌人造成伤害",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1408
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4926
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13025": {
+    "Name": "狂鲨",
+    "Desc": "榴弹在爆炸范围内存在敌人时会引爆，且榴弹不会随时间而引爆",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1404
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13026": {
+    "Name": "棱镜",
+    "Desc": "第一次反弹后会分裂出3把飞镖",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1509
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13027": {
+    "Name": "寒霜",
+    "Desc": "范围伤害随时间逐渐提高",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1213
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13028": {
+    "Name": "彩虹",
+    "Desc": "信标距离越远，锁定信标的射线伤害越高",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1411
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13029": {
+    "Name": "震山镈",
+    "Desc": "武器技能可消耗所有的弹夹弹药，发射更多的炮弹",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1409
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13030": {
+    "Name": "雷嗔（废弃）",
+    "Desc": "电球的弹道速度减少90%，所发出电弧的最终伤害提高300%。每次射击电球都会提高电弧的最终伤害和伤害范围（最高4层）",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1211
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Pierce": {
+        "AttrName": "Pierce",
+        "MulValue": 0,
+        "AddValue": 1
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13031": {
+    "Name": "啄木鸟",
+    "Desc": "命中普通敌人的弱点后会生成一个标记，命中标记会直接击败敌人",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1504
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13032": {
+    "Name": "青鸾",
+    "Desc": "首次命中敌人时生成一个灵体，再次命中任意敌人时灵体会对其和路径上的其他敌人造成伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1304
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13033": {
+    "Name": "如律令",
+    "Desc": "可同时持有不同元素的符咒",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1212
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13034": {
+    "Name": "雷嗔铭刻1",
+    "Desc": "右键技能释放后会停留在空中，左键射击电球，电球会向射击方向前进。",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1211
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13035": {
+    "Name": "玉追龙",
+    "Desc": "可发射3个信标，子弹会依次飞向所有信标",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1006
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13036": {
+    "Name": "上古蚀刻-3级幸运",
+    "Desc": "幸运一击几率+80%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 80
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13037": {
+    "Name": "上古蚀刻-3级暴击",
+    "Desc": "暴击倍率+1.5x",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      18
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1007
+    ],
+    "WeaponAddAttrInfo": {
+      "CrazyEff": {
+        "AttrName": "CrazyEff",
+        "MulValue": 0,
+        "AddValue": 15000
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13038": {
+    "Name": "上古蚀刻-1级幸运",
+    "Desc": "幸运一击几率+20%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 20
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13039": {
+    "Name": "上古蚀刻-2级幸运",
+    "Desc": "幸运一击几率+40%",
+    "ItemType": 2,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {
+      "LuckyHit": {
+        "AttrName": "LuckyHit",
+        "MulValue": 0,
+        "AddValue": 40
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13040": {
+    "Name": "弧光",
+    "Desc": "普通攻击命中敌人时，可额外触发1道闪电",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1514
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13041": {
+    "Name": "六方",
+    "Desc": "屏障关闭时发射三枚强力子弹但不再追踪敌人",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1007
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13042": {
+    "Name": "织云",
+    "Desc": "一次可唤出满层飞剑，且飞行距离增伤效果翻倍",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1214
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13043": {
+    "Name": "织云",
+    "Desc": "对被织云攻击过的敌人造成伤害时，暴击倍率+1.0x并额外触发一次30%的伤害，换弹后效果重置",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1214
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      13044
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13044": {
+    "Name": "织云",
+    "Desc": "灵针对同一目标造成伤害时，伤害逐次增加20%（最高100%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1214
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      13043
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13045": {
+    "Name": "电弧狙",
+    "Desc": "2次强化攻击暴击后，自身获得免伤护盾，护盾存在期间武器最终伤害提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1513
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13046": {
+    "Name": "却邪",
+    "Desc": "#NT#屏障持续期间可以开火并获得增伤状态（与所阻挡的攻击次数相关），但屏障结束时不再发出强力射击",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1007
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13047": {
+    "Name": "手喷",
+    "Desc": "武器技能可以击碎普通敌人的护盾/护甲并造成伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1310
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13048": {
+    "Name": "辐射手套",
+    "Desc": "每次激活强化射线，幸运一击几率增加20%，最高100%。强化射线结束后重置",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1414
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13049": {
+    "Name": "机瞄步枪",
+    "Desc": "命中敌人弱点的次数越多，其缺陷状态的效果越强",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1016
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13050": {
+    "Name": "机瞄步枪",
+    "Desc": "命中缺陷状态下的敌人时，此次射击的幸运一击几率+80%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1016
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13051": {
+    "Name": "弹夹连结1",
+    "Desc": "（双子）两把武器共享弹夹容量。每持续射击1秒获得10层状态，命中敌人时获得5层状态，每层状态持续10秒。层数上限为共享弹夹容量，每有1层状态，武器最终伤害提高0.75%",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4878
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13052": {
+    "Name": "弹夹连结2",
+    "Desc": "#NT#（双子）两把武器的弹夹容量等于两者弹夹容量之和，射击时几率最终伤害提高【最终伤害提高=1%*弹夹容量】【触发概率=弹夹容量之和/250】",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13053": {
+    "Name": "爆炸连袭（废弃）",
+    "Desc": "（双子）主武器产生爆炸后，积累能量，若能量足够，消耗能量额外造成一次副武器的爆炸，武器爆炸伤害提高200%。",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1401,
+      1404,
+      1408,
+      1407,
+      1406,
+      1409,
+      1107,
+      1205,
+      1512
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13054": {
+    "Name": "共享铭刻",
+    "Desc": "#NT#（双子）两把武器共享通用铭刻",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13055": {
+    "Name": "拔枪射击",
+    "Desc": "（双子）弹夹容量固定为1。每次换弹会使武器最终武器伤害提高50%（最高150%），持续5秒。当主武器基础伤害大于等于副武器时，换弹时间-50%；当主武器基础伤害小于等于副武器时，幸运一击+70%",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1415,
+      1416
+    ],
+    "ExcludeWeaponType": [
+      6,
+      12,
+      15,
+      16,
+      20,
+      23
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "MaxBullet": {
+        "AttrName": "MaxBullet",
+        "MulValue": 0,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13056": {
+    "Name": "狼顾-连环死亡",
+    "Desc": "击败敌人后，额外触发1次散射，被该散射命中的敌人还会额外受到1次高额伤害",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1108
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13057": {
+    "Name": "霰弹专属新",
+    "Desc": "每有一发弹道命中敌人，都会使3秒内的武器基础伤害增加1.2%（最高120%）",
+    "ItemType": 4,
+    "Weight": 8,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [
+      1214
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": [
+      7
+    ]
+  },
+  "13058": {
+    "Name": "霰弹专属试",
+    "Desc": "#NT#有效射程降低50%，每有一发弹道命中敌人弱点，都会试3s内武器精准度和暴击倍率提升。",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      19
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "ReduceDis": {
+        "AttrName": "ReduceDis",
+        "MulValue": -5000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13059": {
+    "Name": "八爪鱼",
+    "Desc": "水柱命中弱点时，有60%的几率回复一点能量",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1312
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13060": {
+    "Name": "八爪鱼",
+    "Desc": "被水柱命中的敌人减少50%的移动速度，且受到的暴击伤害增加100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1312,
+      1418
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13061": {
+    "Name": "刺猬",
+    "Desc": "武器技能每造成一次伤害，接下来2秒内的幸运一击几率都会增加10%（最高200%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1309
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13062": {
+    "Name": "刺猬",
+    "Desc": "弹道命中敌人时会累积层数，层数到达25层时会生成一定数量的弹道攻击该目标",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1309
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13063": {
+    "Name": "蜥燚-黏弹礼物",
+    "Desc": "#NT#熔岩中会产生三颗黏弹，黏弹在一定时间后会爆炸",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1801
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13064": {
+    "Name": "蜥燚-分裂子弹",
+    "Desc": "武器基础伤害减少40%，每次射击会发射三颗范围较小的爆弹",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1408
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13065": {
+    "Name": "雷嗔1",
+    "Desc": "电球可穿透敌人，电弧的最终伤害提高50%，索敌范围增加20%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1211
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Pierce": {
+        "AttrName": "Pierce",
+        "MulValue": 0,
+        "AddValue": 99
+      },
+      "SnipeFov": {
+        "AttrName": "SnipeFov",
+        "MulValue": 0,
+        "AddValue": 8
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13066": {
+    "Name": "雷嗔2",
+    "Desc": "电球可击碎普通敌人的护盾，且爆炸的最终伤害提高100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1211
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "SnipeTime": {
+        "AttrName": "SnipeTime",
+        "MulValue": 0,
+        "AddValue": 100
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13067": {
+    "Name": "瞳（测试1）",
+    "Desc": "每造成三次元素异常，产生一次雷电爆炸",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1804
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13068": {
+    "Name": "瞳（测试2）",
+    "Desc": "每有一发弹道暴击，5秒内，元素异常概率增加10%。",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1804
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [
+      1008,
+      1007
+    ],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13069": {
+    "Name": "激光炮（测试1）",
+    "Desc": "每激活1次武器，层数+1（最高3层，激活失败则层数清零）。满层时，武器爆炸次数+1",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1416
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13070": {
+    "Name": "追踪步枪1",
+    "Desc": "发射额外弹道时，将有几率发射1、2、3、6条额外弹道",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1017
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13071": {
+    "Name": "逐风",
+    "Desc": "保持“加速”状态可逐渐提高武器的最终伤害，最高70%。退出“加速”状态时重置",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1606
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13072": {
+    "Name": "浓缩炸药",
+    "Desc": "（双子）主手武器的爆炸范围随弹夹内剩余子弹数等比例缩小，最低不小于0.8米。主手武器的爆炸范围每低于副手武器1倍，子弹爆炸时将额外爆炸一次",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1004,
+      1107,
+      1205,
+      1404,
+      1407,
+      1409,
+      1406,
+      1401,
+      1416,
+      1211,
+      1408,
+      1512,
+      1508,
+      1601,
+      1417,
+      1418
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13073": {
+    "Name": "弹夹连结（独立计数）",
+    "Desc": "（双子）两把武器共享弹夹容量。每持续射击1秒获得1层状态，命中敌人时获得2层状态，每层状态持续10s。层数上限为共享弹夹容量，换弹后层数减半，每有1层状态，武器最终伤害提高0.75%",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4878
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13074": {
+    "Name": "弹夹连结（层数）",
+    "Desc": "（双子）两把武器共享弹夹容量，最大为200，每超出1发子弹武器最终伤害提高0.75%。每次命中敌人时获得4层状态，未命中时减少1层。层数上限为共享弹夹容量，每有1层状态，武器最终伤害提高0.75%，武器精准度增加0.5%",
+    "ItemType": 3,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [
+      10
+    ],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [
+      4878
+    ],
+    "AnyOfWeaponType": []
+  },
+  "13075": {
+    "Name": "璇玑1",
+    "Desc": "武器技能期间可获得能量，能量的消耗速度随时间增加",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1703
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13076": {
+    "Name": "璇玑2",
+    "Desc": "武器技能期间能量消耗越多射击速度越快（最高150%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1703
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13077": {
+    "Name": "法杖专属词条1",
+    "Desc": "武器能量上限增加30%，额外增加1条弹道的几率+20%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [
+      1704
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 2000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13078": {
+    "Name": "法杖专属词条2",
+    "Desc": "非武器技能期间，英雄技能每造成5次技能伤害，武器技能额外回复30%能量上限的能量",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [
+      1704
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13079": {
+    "Name": "法杖专属词条3",
+    "Desc": "每次造成伤害时有25%几率在敌人身上生成一个法球，法球每0.5秒造成1次伤害，持续3秒（冷却时间0.5秒）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13080": {
+    "Name": "法杖专属词条4",
+    "Desc": "未使用武器技能时，幸运一击几率+50%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13081": {
+    "Name": "第一批法杖专属词条1",
+    "Desc": "武器技能激活期间，对敌人造成的英雄技能伤害增加30%",
+    "ItemType": 1,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [
+      1704
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13082": {
+    "Name": "第一批法杖专属词条2",
+    "Desc": "使用武器技能后的15秒内，每击败/助攻1个敌人，幸运一击几率+20%，最高+100%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13083": {
+    "Name": "第一批法杖专属词条3",
+    "Desc": "使用主要技能或次要技能后，幸运一击几率+30%，持续6秒（最多5层）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13084": {
+    "Name": "第一批法杖专属词条4",
+    "Desc": "对5秒内受到过英雄技能伤害的敌人造成的最终伤害提高50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13085": {
+    "Name": "追踪步枪2",
+    "Desc": "命中10次弱点后，发射额外弹道所需的射击次数减少1次，持续4秒",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1017
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13086": {
+    "Name": "连续命中",
+    "Desc": "英雄技能每命中一个敌人，武器伤害增加20%（最高100%，英雄技能未命中时重置）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13087": {
+    "Name": "能量基伤",
+    "Desc": "武器技能期间，持续增加武器的基础伤害（每秒10%，最高100%）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23,
+      24
+    ],
+    "ExcludeWeapon": [
+      1704
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13088": {
+    "Name": "幸运基伤",
+    "Desc": "每连续触发2次幸运一击，下一次命中时武器的基础伤害增加80%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13089": {
+    "Name": "弹速伤害",
+    "Desc": "弹道速度增加100%，武器伤害增加30%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [
+      1703
+    ],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 10000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13090": {
+    "Name": "远近攻击",
+    "Desc": "攻击10米范围内的敌人，武器最终伤害提高35%；攻击10米范围外的敌人，幸运一击几率+30%",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13091": {
+    "Name": "近战法师",
+    "Desc": "8米范围内每存在1个敌人，武器最终伤害提高25%（最高100%）",
+    "ItemType": 2,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13092": {
+    "Name": "奖励幸运",
+    "Desc": "击败敌人后，下次命中敌人时，幸运一击几率+50%",
+    "ItemType": 1,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      23
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13093": {
+    "Name": "聚能法杖",
+    "Desc": "鹤影每命中1个敌人，最终伤害提高25%，伤害范围提高10%，最多提高4次",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1704
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13094": {
+    "Name": "法杖双子",
+    "Desc": "（双子）武器技能的资源上限变为两把武器上限之和的一半。每消耗5%武器技能资源获得1层状态。每层状态可使武器的最终伤害提高6%（最高150%），持续15秒",
+    "ItemType": 3,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [
+      24
+    ],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13095": {
+    "Name": "#聚能法杖2",
+    "Desc": " 射击时武器资源恢复额外+1，且发射4枚50%基础伤害的梅花",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1704
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "Trajectory": {
+        "AttrName": "Trajectory",
+        "MulValue": 30000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13096": {
+    "Name": "水枪专属铭刻一",
+    "Desc": "水泡的膨胀速度和爆炸的最终伤害提高100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1418
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13097": {
+    "Name": "#NT#幸运加速",
+    "Desc": "每获得1%移速加成，武器幸运一击几率+1%（最高120%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1606
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13098": {
+    "Name": "#NT#金陵长弓专属一",
+    "Desc": "箭矢命中敌人弱点后，会生成额外箭矢再次攻击敌人弱点",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1505
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13099": {
+    "Name": "#NT狂鲨专属一",
+    "Desc": "榴弹弹射后会对一定范围内敌人进行追踪，且命中敌人后，下次弹跳爆炸伤害不再降低",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1404
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13100": {
+    "Name": "#NT狂鲨专属二",
+    "Desc": "弹射后，弹丸会对一定角度内敌人进行追踪弹射",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1404
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13101": {
+    "Name": "六方专属一",
+    "Desc": "屏障阻挡敌人攻击后会标记该名敌人，对其造成武器伤害时幸运一击几率增加100%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1007
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13102": {
+    "Name": "水枪专属铭刻二",
+    "Desc": "发射高压水柱，射速+60%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1418
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {
+      "AttDis": {
+        "AttrName": "AttDis",
+        "MulValue": 6000,
+        "AddValue": 0
+      },
+      "AttSpeed": {
+        "AttrName": "AttSpeed",
+        "MulValue": 6000,
+        "AddValue": 0
+      },
+      "ThumpProb": {
+        "AttrName": "ThumpProb",
+        "MulValue": 0,
+        "AddValue": 2000
+      },
+      "BulletSpeed": {
+        "AttrName": "BulletSpeed",
+        "MulValue": 6000,
+        "AddValue": 0
+      }
+    },
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13103": {
+    "Name": "六方专属二",
+    "Desc": "屏障展开期间能量消耗速度减少50%",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1007
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13104": {
+    "Name": "双发步枪专属一",
+    "Desc": "暴击时，当次存储伤害增加25%",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1020
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13105": {
+    "Name": "双发步枪专属二",
+    "Desc": "强化射击击杀敌人时，若存储伤害大于敌人血量，则多余的存储伤害弹射至场上的一名随机敌人",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1020
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13106": {
+    "Name": "双发步枪专属三",
+    "Desc": "强化射击门槛降低至四次射击",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1020
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13107": {
+    "Name": "老虎机专属一",
+    "Desc": "抽奖时将至少抽中两种奖项",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1314
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13108": {
+    "Name": "老虎机专属二",
+    "Desc": "各奖项效果增强：弹道数增加25%，最终伤害增加50%，爆炸半径+2m",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1314
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13109": {
+    "Name": "老虎机专属三",
+    "Desc": "抽奖后进入持续3s的狂暴状态，期间射速增加75%（不可叠加）",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1314
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13110": {
+    "Name": "速射弓专属一",
+    "Desc": "武器技能每额外蓄力0.2s时，母箭会额外分裂1枚追踪箭矢（最多额外分裂5枚）",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1516
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13111": {
+    "Name": "速射弓专属二",
+    "Desc": "每次射击有15%概率额外发射1枚追踪箭矢",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1516
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13112": {
+    "Name": "引爆法杖专属一",
+    "Desc": "武器造成的元素伤害不会被克制，每层标记被引爆都有50%概率多造成1次伤害",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1709
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13113": {
+    "Name": "引爆法杖专属二",
+    "Desc": "射击3次后，下一次射击传导数+3，且必定造成元素异常",
+    "ItemType": 4,
+    "Weight": 20,
+    "HurtType": "",
+    "LimitWeapon": [
+      1709
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13114": {
+    "Name": "机瞄手枪专属一",
+    "Desc": "散射弹道数+3，散射范围增加100%",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1217
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13115": {
+    "Name": "机瞄手枪专属二",
+    "Desc": "未开镜时也会显示敌人弱点，射击命中敌人后暴击倍率+0.6x（最高3.0x）持续5秒",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1217
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  }
+}
