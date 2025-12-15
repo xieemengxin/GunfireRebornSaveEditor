@@ -118,5 +118,25 @@
       "PickUpRTipsId": 4508
     },
     "AIAvatarID": 2001
+  },
+  "221": {
+    "ID": 221,
+    "Skill": {
+      "ShopRelID": 1024,
+      "AntGrenOverTipsID": 2504,
+      "AntGrenDefiTipsID": 2505,
+      "PickUpRTipsId": 4520
+    },
+    "AIAvatarID": 2033
+  },
+  "220": {
+    "ID": 220,
+    "Skill": {
+      "ShopRelID": 1025,
+      "AntGrenOverTipsID": 2508,
+      "AntGrenDefiTipsID": 2509,
+      "PickUpRTipsId": 4519
+    },
+    "AIAvatarID": 2032
   }
 }

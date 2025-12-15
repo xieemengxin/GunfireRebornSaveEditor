@@ -11,6 +11,8 @@ class GameDataService {
     this.wands = []
     this.wandComps = []
     this.wandAbilities = []
+    this.diceAbilities = [] // 骰子能力数据
+    this.seasonTasks = {} // 存储各赛季任务数据
     this.loaded = false
   }
 
@@ -30,7 +32,9 @@ class GameDataService {
         this.loadHeroes(),
         this.loadWands(),
         this.loadWandComps(),
-        this.loadWandAbilities()
+        this.loadWandAbilities(),
+        this.loadDiceAbilities(),
+        this.loadSeasonTasks()
       ])
       
       this.loaded = true
@@ -172,6 +176,43 @@ class GameDataService {
     }
   }
 
+  // 加载骰子能力数据
+  async loadDiceAbilities() {
+    try {
+      const response = await fetch('/db/S6_DiceAbilityData.json')
+      if (response.ok) {
+        const data = await response.json()
+        this.diceAbilities = this.processDiceAbilities(data)
+      }
+    } catch (error) {
+      console.warn('无法加载骰子数据:', error)
+    }
+  }
+
+  // 加载赛季任务数据
+  async loadSeasonTasks() {
+    try {
+      // 加载各赛季任务数据
+      const seasons = [1, 2, 3, 4, 5, 6]
+
+      for (const seasonId of seasons) {
+        try {
+          const response = await fetch(`/db/Season${seasonId}_Task.json`)
+          if (response.ok) {
+            const data = await response.json()
+            this.seasonTasks[seasonId] = this.processSeasonTasks(data, seasonId)
+            console.log(`第${seasonId}赛季任务数据加载完成: ${Object.keys(data).length} 个任务`)
+          }
+        } catch (error) {
+          console.warn(`无法加载第${seasonId}赛季任务数据:`, error)
+          this.seasonTasks[seasonId] = {}
+        }
+      }
+    } catch (error) {
+      console.warn('加载赛季任务数据失败:', error)
+    }
+  }
+
   // 处理武器数据
   processWeapons(rawData) {
     const processed = []
@@ -183,7 +224,9 @@ class GameDataService {
         shape: item.Shape,
         iconID: item.IconID,
         itemType: item.ItemType,
-        maxCnt: item.MaxCnt
+        maxCnt: item.MaxCnt,
+        weaponType: item.WeaponType, // 添加武器类型字段
+        categoryLabel: item.CategoryLabel || [] // 添加武器分类标签用于铭刻过滤
       })
     }
     return processed
@@ -220,7 +263,9 @@ class GameDataService {
         itemType: item.ItemType || 1,
         hurtType: item.HurtType || '',
         limitWeapon: item.LimitWeapon || [],
-        excludeWeapon: item.ExcludeWeapon || []
+        excludeWeapon: item.ExcludeWeapon || [],
+        limitWeaponType: item.LimitWeaponType || [],
+        excludeWeaponType: item.ExcludeWeaponType || []
       })
     }
     return processed
@@ -384,6 +429,87 @@ class GameDataService {
       })
     }
     return processed
+  }
+
+  // 处理骰子能力数据
+  processDiceAbilities(rawData) {
+    const processed = []
+    for (const [id, item] of Object.entries(rawData)) {
+      // 提取各等级描述
+      const entryDescriptions = {}
+      if (item.EntryInfoDict) {
+        for (const [level, info] of Object.entries(item.EntryInfoDict)) {
+          entryDescriptions[level] = info.Desc || '无描述'
+        }
+      }
+
+      // 提取品质信息
+      const qualities = []
+      const pointRanges = {} // 存储每个品质下的点数范围信息
+
+      if (item.QualityInfo) {
+        for (const [qualityLevel, qualityData] of Object.entries(item.QualityInfo)) {
+          const quality = parseInt(qualityLevel)
+          qualities.push(quality)
+
+          // 提取该品质下的点数范围
+          if (qualityData.PointInfo) {
+            pointRanges[quality] = {}
+            for (const [entryLevel, points] of Object.entries(qualityData.PointInfo)) {
+              if (Array.isArray(points) && points.length > 0) {
+                const min = Math.min(...points)
+                const max = Math.max(...points)
+                pointRanges[quality][entryLevel] = { min, max, points }
+              }
+            }
+          }
+        }
+      }
+
+      processed.push({
+        id,
+        name: item.Name || '未知骰子',
+        entryDescriptions,
+        tagLst: item.TagLst || [],
+        qualities: qualities.sort((a, b) => a - b),
+        qualityInfo: item.QualityInfo || {},
+        pointRanges // 添加点数范围信息
+      })
+    }
+    return processed
+  }
+
+  // 处理赛季任务数据
+  processSeasonTasks(rawData, seasonId) {
+    const processed = {}
+    for (const [id, item] of Object.entries(rawData)) {
+      processed[id] = {
+        id: parseInt(id),
+        seasonId: seasonId,
+        desc: item.Desc || '无描述',
+        difficulty: item.Difficulty || 1,
+        trip: item.Trip || 0,
+        award: item.Award || {},
+        isFinishOnSite: item.IsFinishOnSite || 0,
+        serialNumber: item.SerialNumber || 0,
+        onSitePrecision: item.OnSitePrecision || {},
+        offSitePrecision: item.OffSitePrecision || {}
+      }
+    }
+    return processed
+  }
+
+  // 根据任务ID和赛季ID获取任务描述
+  getTaskDescription(taskId, seasonId) {
+    const seasonTasks = this.seasonTasks[seasonId] || {}
+    const task = seasonTasks[taskId.toString()]
+    return task ? task.desc : `任务${taskId}`
+  }
+
+  // 根据任务ID和赛季ID获取任务详情
+  getTaskInfo(taskId, seasonId) {
+    const seasonTasks = this.seasonTasks[seasonId] || {}
+    return seasonTasks[taskId.toString()] || null
   }
 
   // 分页搜索武器
@@ -603,6 +729,7 @@ class GameDataService {
       wands: this.wands.length,
       wandComps: this.wandComps.length,
       wandAbilities: this.wandAbilities.length,
+      diceAbilities: this.diceAbilities.length,
       loaded: this.loaded
     }
   }

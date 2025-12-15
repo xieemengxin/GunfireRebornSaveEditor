@@ -31,6 +31,7 @@
         <!-- 天赋选择 -->
         <el-form-item label="选择天赋">
           <PaginatedTable
+            ref="talentTableRef"
             :data="talents"
             :table-height="350"
             search-placeholder="搜索天赋名称、ID或描述"
@@ -148,9 +149,9 @@
             
             <!-- 一键清空按钮 -->
             <div v-if="selectedTalents.length > 0" class="clear-all-section">
-              <el-button 
-                @click="clearAllTalents" 
-                type="warning" 
+              <el-button
+                @click="clearAllTalents"
+                type="warning"
                 size="small"
                 plain
               >
@@ -159,7 +160,19 @@
             </div>
           </div>
         </el-form-item>
-        
+
+        <!-- 快速操作 -->
+        <el-form-item label="快速操作">
+          <el-button-group>
+            <el-button @click="addAllTalents" type="success">一键添加全部</el-button>
+            <el-button @click="addCurrentPageTalents" type="primary">一键添加当前页</el-button>
+            <el-button @click="clearAllTalents" type="warning">清空所有</el-button>
+          </el-button-group>
+          <div class="form-tip">
+            一键添加全部：将当前筛选的所有天赋添加到已选列表（跳过已添加的）
+          </div>
+        </el-form-item>
+
         <!-- 英雄筛选 -->
         <!-- <el-form-item label="英雄筛选">
           <el-select v-model="careerFilter" placeholder="选择英雄" @change="filterByCareer" clearable>
@@ -231,7 +244,8 @@ export default {
     
     const generatedCode = ref('')
     const careerFilter = ref('')
-    
+    const talentTableRef = ref(null)
+
     // 天赋数据
     const allTalents = ref([])
     const selectedTalents = ref([])
@@ -366,7 +380,84 @@ export default {
       selectedTalents.value = []
       ElMessage.success(`已清空 ${count} 个天赋`)
     }
-    
+
+    // 一键添加全部天赋
+    const addAllTalents = () => {
+      if (!talents.value || talents.value.length === 0) {
+        ElMessage.warning('当前筛选条件下没有可添加的天赋')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      talents.value.forEach(talent => {
+        // 检查是否已经添加过
+        const exists = selectedTalents.value.find(t => t.id === talent.id)
+        if (!exists) {
+          selectedTalents.value.push({
+            id: talent.id,
+            career: talent.career,
+            name: talent.name,
+            desc: talent.desc,
+            upLevel: talent.upLevel || 1,
+            level: talentForm.grade,
+            talentDescDic: talent.talentDescDic
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个天赋${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的天赋` : ''}`)
+      } else {
+        ElMessage.info('所有天赋都已经添加过了')
+      }
+    }
+
+    // 一键添加当前页天赋
+    const addCurrentPageTalents = () => {
+      if (!talentTableRef.value) {
+        ElMessage.warning('表格未初始化')
+        return
+      }
+
+      const currentPageData = talentTableRef.value.getCurrentPageData()
+      if (!currentPageData || currentPageData.length === 0) {
+        ElMessage.warning('当前页没有可添加的天赋')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      currentPageData.forEach(talent => {
+        const exists = selectedTalents.value.find(t => t.id === talent.id)
+        if (!exists) {
+          selectedTalents.value.push({
+            id: talent.id,
+            career: talent.career,
+            name: talent.name,
+            desc: talent.desc,
+            upLevel: talent.upLevel || 1,
+            level: talentForm.grade,
+            talentDescDic: talent.talentDescDic
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个天赋${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的天赋` : ''}`)
+      } else {
+        ElMessage.info('当前页天赋都已经添加过了')
+      }
+    }
+
     // 生成代码
     const generateCode = () => {
       if (selectedTalents.value.length === 0) {
@@ -448,6 +539,9 @@ export default {
       addTalent,
       removeTalent,
       clearAllTalents,
+      addAllTalents,
+      addCurrentPageTalents,
+      talentTableRef,
       generateCode,
       copyCode,
       downloadCode,
@@ -497,6 +591,14 @@ export default {
 
 .talent-form {
   margin-top: 20px;
+}
+
+/* 表单提示文字 */
+.form-tip {
+  font-size: 12px;
+  color: #909399;
+  margin-top: 4px;
+  line-height: 1.3;
 }
 
 /* 一键清空按钮区域 */

@@ -124,7 +124,10 @@
     "ExtendBag": 113,
     "DisableTalent": 114,
     "ComAtt": 115,
-    "DebuffFactor": 116
+    "DebuffFactor": 116,
+    "BurstCount": 117,
+    "ChargeSpeed": 118,
+    "JumpHeight": 119
   },
   "STR_ENUM.INFO_PROP_LIST": {
     "SID": 1,
@@ -201,7 +204,8 @@
     "MaxTarget": 77,
     "ShareInscription": 78,
     "PointRange": 79,
-    "RollPoint": 80
+    "RollPoint": 80,
+    "MinUseEnergy": 81
   },
   "STR_ENUM.BEFORE_INFO_PROP_LIST": {
     "AttSpeed": 0,

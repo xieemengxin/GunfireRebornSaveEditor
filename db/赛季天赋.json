@@ -273,5 +273,75 @@
     "Describe": "解锁令牌随机词条玩法，开启词条带入与带出功能",
     "IconID": 20263,
     "SeasonReward": {}
+  },
+  "1030": {
+    "Grade": 0,
+    "BelongSeason": 1006,
+    "Describe": "第六赛季0级天赋",
+    "IconID": 20255,
+    "SeasonReward": {}
+  },
+  "1031": {
+    "Grade": 2,
+    "BelongSeason": 1006,
+    "Describe": "鸿运商人将出现得更加频繁，所有鸿运商人都会出售已投掷过的随机骰子",
+    "IconID": 20264,
+    "SeasonReward": {}
+  },
+  "1032": {
+    "Grade": 5,
+    "BelongSeason": 1006,
+    "Describe": "完成赛季房间挑战以及击败首领后，获得的鸿运砂翻倍",
+    "IconID": 20265,
+    "SeasonReward": {}
+  },
+  "1033": {
+    "Grade": 10,
+    "BelongSeason": 1006,
+    "Describe": "解锁改运灵宝【合成】【数字黑洞】【强化分解】",
+    "IconID": 20266,
+    "SeasonReward": {}
+  },
+  "1034": {
+    "Grade": 15,
+    "BelongSeason": 1006,
+    "Describe": "鸿运商人将出售更多种类的骰子，商品刷新次数+1，商品售价降低",
+    "IconID": 20267,
+    "SeasonReward": {}
+  },
+  "1035": {
+    "Grade": 20,
+    "BelongSeason": 1006,
+    "Describe": "解锁灵佑【骰运亨通】【运涨骰高】，解锁改运灵宝【数三】【转换】",
+    "IconID": 20268,
+    "SeasonReward": {}
+  },
+  "1036": {
+    "Grade": 25,
+    "BelongSeason": 1006,
+    "Describe": "解锁改运灵宝【拆分】【加工】，鸿运商人商品售价降低",
+    "IconID": 20269,
+    "SeasonReward": {}
+  },
+  "1037": {
+    "Grade": 30,
+    "BelongSeason": 1006,
+    "Describe": "解锁灵佑【鸿运威能】，解锁改运灵宝【充能增幅】【储存利息】，鸿运商人将出售更多种类的骰子",
+    "IconID": 20270,
+    "SeasonReward": {}
+  },
+  "1038": {
+    "Grade": 35,
+    "BelongSeason": 1006,
+    "Describe": "鸿运商人商品刷新次数+1",
+    "IconID": 20271,
+    "SeasonReward": {}
+  },
+  "1039": {
+    "Grade": 40,
+    "BelongSeason": 1006,
+    "Describe": "解锁改运灵宝【观星】【复制】",
+    "IconID": 20272,
+    "SeasonReward": {}
   }
 }

@@ -2292,5 +2292,155 @@
     "SortWeight": 0,
     "Type": "DEVICECOMP_TYPE_HERO",
     "Attribute": {}
+  },
+  "50235": {
+    "ID": 50235,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      221
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "森源法球爆炸时释放岚烟烟雾，持续4秒（冷却时间7秒）。岚烟影响下的敌人受到【森源法球】添加的【寄生】层数+1。岚烟层数上限每增加1层，【寄生】层数上限+2",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "森源法球爆炸时释放岚烟烟雾，持续4秒（冷却时间7秒）。岚烟影响下的敌人受到【森源法球】添加的【寄生】层数+1。岚烟层数上限每增加1层，【寄生】层数上限+2",
+        "BriefDesc": "森源法球爆炸时释放岚烟烟雾，持续4秒（冷却时间7秒）。岚烟影响下的敌人受到【森源法球】添加的【寄生】层数+1。岚烟层数上限每增加1层，【寄生】层数上限+2"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50236": {
+    "ID": 50236,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      221
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄每攻击4次，下一次攻击将回复当前手持武器25%武器技能资源；释放武器技能时回复10%碧霄能量",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄每攻击4次，下1次攻击回复主武器25%的武器技能资源。释放武器技能时回复碧霄10%的能量",
+        "BriefDesc": "碧霄每攻击4次，下一次攻击将回复当前手持武器25%武器技能资源；释放武器技能时回复10%碧霄能量"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50237": {
+    "ID": 50237,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      221
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "屏障接触敌人后的10秒内，植物对该敌人造成的伤害提高25%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "屏障接触敌人后的10秒内，【木灵】对该敌人造成的伤害提高25%",
+        "BriefDesc": "屏障接触敌人后的10秒内，植物对该敌人造成的伤害提高25%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50238": {
+    "ID": 50238,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1001
+    ],
+    "ExclusiveHero": [
+      220
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "苍玦处于岚烟中且每次造成技能伤害时，技能伤害增加20%，持续5秒（最多20层），并对命中的敌人施加一层“岚”",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "苍玦处于岚烟中且每次造成技能伤害时，技能伤害增加20%，持续5秒（最多20层），并对命中的敌人施加一层“岚”",
+        "BriefDesc": "苍玦处于岚烟中且每次造成技能伤害时，技能伤害增加20%，持续5秒（最多20层），并对命中的敌人施加一层“岚”"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50239": {
+    "ID": 50239,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1002
+    ],
+    "ExclusiveHero": [
+      220
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "碧霄优先攻击带有【缚影印】的敌人。碧霄每次造成伤害时，额外造成1次范围0.8米的50%爆炸伤害",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "碧霄优先攻击带有【缚影印】的敌人。碧霄每次造成伤害时，额外造成1次范围0.8米的50%爆炸伤害",
+        "BriefDesc": "碧霄优先攻击带有【缚影印】的敌人。碧霄每次造成伤害时，额外造成1次范围0.8米的50%爆炸伤害"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
+  },
+  "50240": {
+    "ID": 50240,
+    "Name": "英雄核心",
+    "ExclusiveDevice": [
+      1003
+    ],
+    "ExclusiveHero": [
+      220
+    ],
+    "ExclusiveComp": [],
+    "MaxLevel": 1,
+    "Desc": "苍玦消耗气元时，守矩获得消耗量50%的能量。守矩每有10点能量，屏障对友方投射物的最终伤害提升效果提高4%",
+    "DetailsDesc": {
+      "1": {
+        "Level": 1,
+        "Desc": "苍玦消耗气元时，守矩获得消耗量50%的能量。守矩每有10点能量，屏障对友方投射物的最终伤害提升效果提高4%",
+        "BriefDesc": "苍玦消耗气元时，守矩获得消耗量50%的能量。守矩每有10点能量，屏障对友方投射物的最终伤害提升效果提高4%"
+      }
+    },
+    "IconID": 50111,
+    "TypeIconID": 0,
+    "SortWeight": 0,
+    "Type": "DEVICECOMP_TYPE_HERO",
+    "Attribute": {}
   }
 }

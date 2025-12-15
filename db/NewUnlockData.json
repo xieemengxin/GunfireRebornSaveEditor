@@ -1,0 +1,392 @@
+﻿{
+  "16015": {
+    "SID": 16015,
+    "Target": 300,
+    "UnlockSID": 16015,
+    "UnlockDesc": "在【灵界狂潮】累计击败300只灯笼鬼"
+  },
+  "16020": {
+    "SID": 16020,
+    "Target": 500,
+    "UnlockSID": 16020,
+    "UnlockDesc": "在【灵界狂潮】累计造成500次暴击伤害"
+  },
+  "16021": {
+    "SID": 16021,
+    "Target": 50,
+    "UnlockSID": 16021,
+    "UnlockDesc": "在【灵界狂潮】累计击败50只强化怪"
+  },
+  "16025": {
+    "SID": 16025,
+    "Target": 200,
+    "UnlockSID": 16025,
+    "UnlockDesc": "在【灵界狂潮】累计使用200次次要技能"
+  },
+  "16028": {
+    "SID": 16028,
+    "Target": 1,
+    "UnlockSID": 16028,
+    "UnlockDesc": "使用任意英雄通关一次【灵界狂潮】"
+  },
+  "16030": {
+    "SID": 16030,
+    "Target": 100,
+    "UnlockSID": 16030,
+    "UnlockDesc": "在【灵界狂潮】累计冲刺100次"
+  },
+  "16032": {
+    "SID": 16032,
+    "Target": 5,
+    "UnlockSID": 16032,
+    "UnlockDesc": "在【灵界狂潮】累计被救助5次"
+  },
+  "16033": {
+    "SID": 16033,
+    "Target": 10,
+    "UnlockSID": 16033,
+    "UnlockDesc": "在【灵界狂潮】累计救助10次队友"
+  },
+  "16039": {
+    "SID": 16039,
+    "Target": 3,
+    "UnlockSID": 16039,
+    "UnlockDesc": "在【灵界狂潮】累计使用精魄复活3次"
+  },
+  "16041": {
+    "SID": 16041,
+    "Target": 100,
+    "UnlockSID": 16041,
+    "UnlockDesc": "在【灵界狂潮】累计拾取100个包子"
+  },
+  "16046": {
+    "SID": 16046,
+    "Target": 30,
+    "UnlockSID": 16046,
+    "UnlockDesc": "在【灵界狂潮】的行脚商处累计购买30次武器"
+  },
+  "16048": {
+    "SID": 16048,
+    "Target": 30,
+    "UnlockSID": 16048,
+    "UnlockDesc": "在【灵界狂潮】的工匠处累计强化30次武器"
+  },
+  "16049": {
+    "SID": 16049,
+    "Target": 30,
+    "UnlockSID": 16049,
+    "UnlockDesc": "在【灵界狂潮】的工匠处累计重铸30次武器"
+  },
+  "16054": {
+    "SID": 16054,
+    "Target": 10000,
+    "UnlockSID": 16054,
+    "UnlockDesc": "在【灵界狂潮】的工匠处累计消耗10000铜币"
+  },
+  "16055": {
+    "SID": 16055,
+    "Target": 100,
+    "UnlockSID": 16055,
+    "UnlockDesc": "使用【太子】在【灵界狂潮】中累计施放100次源力法球或烟雾手雷"
+  },
+  "16056": {
+    "SID": 16056,
+    "Target": 1,
+    "UnlockSID": 16056,
+    "UnlockDesc": "使用【太子】通关一次【灵界狂潮】"
+  },
+  "16057": {
+    "SID": 16057,
+    "Target": 1,
+    "UnlockSID": 16057,
+    "UnlockDesc": "使用【敖乌】通关一次【灵界狂潮】"
+  },
+  "16058": {
+    "SID": 16058,
+    "Target": 10,
+    "UnlockSID": 16058,
+    "UnlockDesc": "使用【敖乌】在【灵界狂潮】中累计施放10次精英双持"
+  },
+  "16059": {
+    "SID": 16059,
+    "Target": 1,
+    "UnlockSID": 16059,
+    "UnlockDesc": "使用【青燕】通关一次【灵界狂潮】"
+  },
+  "16060": {
+    "SID": 16060,
+    "Target": 100,
+    "UnlockSID": 16060,
+    "UnlockDesc": "使用【青燕】在【灵界狂潮】中累计施放100次跃击或挥砍"
+  },
+  "16061": {
+    "SID": 16061,
+    "Target": 100,
+    "UnlockSID": 16061,
+    "UnlockDesc": "使用【雷落】在【灵界狂潮】中累计使用暴击击败100个敌人"
+  },
+  "16062": {
+    "SID": 16062,
+    "Target": 1,
+    "UnlockSID": 16062,
+    "UnlockDesc": "使用【雷落】通关一次【灵界狂潮】"
+  },
+  "16063": {
+    "SID": 16063,
+    "Target": 100,
+    "UnlockSID": 16063,
+    "UnlockDesc": "使用【桃】在【灵界狂潮】中累计施放100次出鞘"
+  },
+  "16064": {
+    "SID": 16064,
+    "Target": 1,
+    "UnlockSID": 16064,
+    "UnlockDesc": "使用【桃】通关一次【灵界狂潮】"
+  },
+  "16065": {
+    "SID": 16065,
+    "Target": 100,
+    "UnlockSID": 16065,
+    "UnlockDesc": "使用【千岁】在【灵界狂潮】中累计施放100次冲拳"
+  },
+  "16066": {
+    "SID": 16066,
+    "Target": 1,
+    "UnlockSID": 16066,
+    "UnlockDesc": "使用【千岁】通关一次【灵界狂潮】"
+  },
+  "16067": {
+    "SID": 16067,
+    "Target": 1,
+    "UnlockSID": 16067,
+    "UnlockDesc": "使用【行者】通关一次【灵界狂潮】"
+  },
+  "16068": {
+    "SID": 16068,
+    "Target": 100,
+    "UnlockSID": 16068,
+    "UnlockDesc": "使用【行者】在【灵界狂潮】中累计施放100次破魂或镇妖"
+  },
+  "16069": {
+    "SID": 16069,
+    "Target": 1,
+    "UnlockSID": 16069,
+    "UnlockDesc": "使用【璃】通关一次【灵界狂潮】"
+  },
+  "16070": {
+    "SID": 16070,
+    "Target": 100,
+    "UnlockSID": 16070,
+    "UnlockDesc": "使用【璃】在【灵界狂潮】中累计击败100个处于燃烧异常的敌人"
+  },
+  "16071": {
+    "SID": 16071,
+    "Target": 1,
+    "UnlockSID": 16087,
+    "UnlockDesc": "使用【小玖】通关一次【灵界狂潮】"
+  },
+  "16072": {
+    "SID": 16072,
+    "Target": 1,
+    "UnlockSID": 16088,
+    "UnlockDesc": "使用【紫鸮】通关一次【灵界狂潮】"
+  },
+  "16073": {
+    "SID": 16073,
+    "Target": 50,
+    "UnlockSID": 16086,
+    "UnlockDesc": "使用【小玖】在【灵界狂潮】中累计释放50次天降神兵或重新部署"
+  },
+  "16074": {
+    "SID": 16074,
+    "Target": 100,
+    "UnlockSID": 16089,
+    "UnlockDesc": "使用【紫鸮】在【灵界狂潮】中累计释放100次占星或星落"
+  },
+  "16075": {
+    "SID": 16075,
+    "Target": 1,
+    "UnlockSID": 16099,
+    "UnlockDesc": "使用【墨咻】通关一次【灵界狂潮】"
+  },
+  "16076": {
+    "SID": 16076,
+    "Target": 100,
+    "UnlockSID": 16100,
+    "UnlockDesc": "使用【墨咻】在【灵界狂潮】中累计释放100次【墨锋四散】或挥墨成卷"
+  },
+  "16077": {
+    "SID": 16077,
+    "Target": 1,
+    "UnlockSID": 1019,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16078": {
+    "SID": 16078,
+    "Target": 1,
+    "UnlockSID": 1020,
+    "UnlockDesc": "第一次倒地"
+  },
+  "16079": {
+    "SID": 16079,
+    "Target": 1,
+    "UnlockSID": 1021,
+    "UnlockDesc": "第一次进入藏宝室"
+  },
+  "16080": {
+    "SID": 16080,
+    "Target": 1,
+    "UnlockSID": 1022,
+    "UnlockDesc": "组队通关任意难度"
+  },
+  "16081": {
+    "SID": 16081,
+    "Target": 3,
+    "UnlockSID": 1023,
+    "UnlockDesc": "救助队友3次"
+  },
+  "16082": {
+    "SID": 16082,
+    "Target": 1000,
+    "UnlockSID": 1024,
+    "UnlockDesc": "击败1000个敌人"
+  },
+  "16083": {
+    "SID": 16083,
+    "Target": 1,
+    "UnlockSID": 1025,
+    "UnlockDesc": "解锁雷落"
+  },
+  "16084": {
+    "SID": 16084,
+    "Target": 1,
+    "UnlockSID": 1026,
+    "UnlockDesc": "解锁桃"
+  },
+  "16085": {
+    "SID": 16085,
+    "Target": 1,
+    "UnlockSID": 1027,
+    "UnlockDesc": "解锁千岁"
+  },
+  "16086": {
+    "SID": 16086,
+    "Target": 1,
+    "UnlockSID": 1028,
+    "UnlockDesc": "解锁行者"
+  },
+  "16087": {
+    "SID": 16087,
+    "Target": 1,
+    "UnlockSID": 1029,
+    "UnlockDesc": "解锁璃"
+  },
+  "16088": {
+    "SID": 16088,
+    "Target": 1,
+    "UnlockSID": 1039,
+    "UnlockDesc": "解锁小玖"
+  },
+  "16089": {
+    "SID": 16089,
+    "Target": 1,
+    "UnlockSID": 1043,
+    "UnlockDesc": "解锁紫鸮"
+  },
+  "16090": {
+    "SID": 16090,
+    "Target": 1,
+    "UnlockSID": 1052,
+    "UnlockDesc": "解锁凛"
+  },
+  "16091": {
+    "SID": 16091,
+    "Target": 1,
+    "UnlockSID": 1057,
+    "UnlockDesc": "解锁墨咻"
+  },
+  "16092": {
+    "SID": 16092,
+    "Target": 1,
+    "UnlockSID": 1056,
+    "UnlockDesc": "解锁凛"
+  },
+  "16093": {
+    "SID": 16093,
+    "Target": 1,
+    "UnlockSID": 1058,
+    "UnlockDesc": "解锁墨咻"
+  },
+  "16094": {
+    "SID": 16094,
+    "Target": 1,
+    "UnlockSID": 16090,
+    "UnlockDesc": "使用【凛】通关一次【灵界狂潮】"
+  },
+  "16095": {
+    "SID": 16095,
+    "Target": 100,
+    "UnlockSID": 16091,
+    "UnlockDesc": "使用【凛】在【灵界狂潮】中累计释放100次霜冻手雷或霜葬"
+  },
+  "16096": {
+    "SID": 16096,
+    "Target": 1,
+    "UnlockSID": 16102,
+    "UnlockDesc": "解锁1把法杖"
+  },
+  "16097": {
+    "SID": 16097,
+    "Target": 1,
+    "UnlockSID": 16101,
+    "UnlockDesc": "解锁1把法杖"
+  },
+  "16098": {
+    "SID": 16098,
+    "Target": 1,
+    "UnlockSID": 1073,
+    "UnlockDesc": "解锁苍玦"
+  },
+  "16099": {
+    "SID": 16099,
+    "Target": 1,
+    "UnlockSID": 1074,
+    "UnlockDesc": "解锁苍玦"
+  },
+  "16100": {
+    "SID": 16100,
+    "Target": 1,
+    "UnlockSID": 1075,
+    "UnlockDesc": "解锁呦呦"
+  },
+  "16101": {
+    "SID": 16101,
+    "Target": 1,
+    "UnlockSID": 1076,
+    "UnlockDesc": "解锁呦呦"
+  },
+  "16102": {
+    "SID": 16102,
+    "Target": 1,
+    "UnlockSID": 16107,
+    "UnlockDesc": "使用苍玦通关一次【灵界狂潮】"
+  },
+  "16103": {
+    "SID": 16103,
+    "Target": 100,
+    "UnlockSID": 16106,
+    "UnlockDesc": "使用苍玦在【灵界狂潮】中累计释放100次【锁云诀】或【进阶式】"
+  },
+  "16104": {
+    "SID": 16104,
+    "Target": 1,
+    "UnlockSID": 16104,
+    "UnlockDesc": "使用呦呦通关一次【灵界狂潮】"
+  },
+  "16105": {
+    "SID": 16105,
+    "Target": 100,
+    "UnlockSID": 16105,
+    "UnlockDesc": "使用呦呦在【灵界狂潮】中累计释放100次森源法球或木灵召唤"
+  }
+}

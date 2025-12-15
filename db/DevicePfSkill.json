@@ -446,5 +446,37 @@
     "CanHitFlaw": 0,
     "MaxPFBullet": 0,
     "UsePFBullet": 0
+  },
+  "7214": {
+    "ID": 0,
+    "Name": "炮台英雄专属爆炸-狮子",
+    "Desc": "",
+    "SimpleDesc": null,
+    "VideoPath": null,
+    "DamageType": null,
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 0.8,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
   }
 }

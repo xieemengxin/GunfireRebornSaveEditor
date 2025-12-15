@@ -30,6 +30,7 @@
         <!-- 秘券选择 -->
         <el-form-item label="选择秘券">
           <PaginatedTable
+            ref="relicTableRef"
             :data="relics"
             :table-height="350"
             search-placeholder="搜索秘券名称、ID或描述"
@@ -173,10 +174,18 @@
           </div>
         </el-form-item>
         
-        
+
         <!-- 快速操作 -->
         <el-form-item label="快速操作">
-          <el-button @click="addRandomRelics" type="info">随机添加5个</el-button>
+          <el-button-group>
+            <el-button @click="addAllRelics" type="success">一键添加全部</el-button>
+            <el-button @click="addCurrentPageRelics" type="primary">一键添加当前页</el-button>
+            <el-button @click="clearAllRelics" type="warning">清空所有</el-button>
+            <el-button @click="addRandomRelics" type="info">随机添加5个</el-button>
+          </el-button-group>
+          <div class="form-tip">
+            一键添加全部：将当前筛选的所有秘券添加到已选列表（跳过已添加的）
+          </div>
         </el-form-item>
       </el-form>
     </el-card>
@@ -236,7 +245,8 @@ export default {
     
     const generatedCode = ref('')
     const qualityFilter = ref('')
-    
+    const relicTableRef = ref(null)
+
     // 秘券数据
     const allRelics = ref([])
     const selectedRelics = ref([])
@@ -349,7 +359,116 @@ export default {
       selectedRelics.value = []
       ElMessage.success('已清空所有秘券')
     }
-    
+
+    // 一键添加全部秘券
+    const addAllRelics = () => {
+      if (!relics.value || relics.value.length === 0) {
+        ElMessage.warning('当前筛选条件下没有可添加的秘券')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      relics.value.forEach(relic => {
+        // 检查是否已经添加过
+        const exists = selectedRelics.value.find(r => r.id === relic.id)
+        if (!exists) {
+          // 计算可用等级
+          const availableLevels = []
+          if (relic.relicDescInfo) {
+            Object.keys(relic.relicDescInfo).forEach(level => {
+              const levelNum = parseInt(level)
+              if (levelNum && levelNum >= 1 && levelNum <= 2) {
+                availableLevels.push(levelNum)
+              }
+            })
+          }
+          availableLevels.sort((a, b) => a - b)
+
+          // 默认选择最高等级，如果没有可用等级则使用设置的默认等级
+          const defaultLevel = availableLevels.length > 0 ?
+            Math.max(...availableLevels) :
+            relicForm.defaultLevel
+
+          selectedRelics.value.push({
+            id: relic.id,
+            name: relic.name,
+            desc: relic.desc,
+            quality: relic.quality,
+            relicDescInfo: relic.relicDescInfo,
+            availableLevels: availableLevels.length > 0 ? availableLevels : [1, 2],
+            level: defaultLevel
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个秘券${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的秘券` : ''}`)
+      } else {
+        ElMessage.info('所有秘券都已经添加过了')
+      }
+    }
+
+    // 一键添加当前页秘券
+    const addCurrentPageRelics = () => {
+      if (!relicTableRef.value) {
+        ElMessage.warning('表格未初始化')
+        return
+      }
+
+      const currentPageData = relicTableRef.value.getCurrentPageData()
+      if (!currentPageData || currentPageData.length === 0) {
+        ElMessage.warning('当前页没有可添加的秘券')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      currentPageData.forEach(relic => {
+        const exists = selectedRelics.value.find(r => r.id === relic.id)
+        if (!exists) {
+          const availableLevels = []
+          if (relic.relicDescInfo) {
+            Object.keys(relic.relicDescInfo).forEach(level => {
+              const levelNum = parseInt(level)
+              if (levelNum && levelNum >= 1 && levelNum <= 2) {
+                availableLevels.push(levelNum)
+              }
+            })
+          }
+          availableLevels.sort((a, b) => a - b)
+
+          const defaultLevel = availableLevels.length > 0 ?
+            Math.max(...availableLevels) :
+            relicForm.defaultLevel
+
+          selectedRelics.value.push({
+            id: relic.id,
+            name: relic.name,
+            desc: relic.desc,
+            quality: relic.quality,
+            relicDescInfo: relic.relicDescInfo,
+            availableLevels: availableLevels.length > 0 ? availableLevels : [1, 2],
+            level: defaultLevel
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个秘券${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的秘券` : ''}`)
+      } else {
+        ElMessage.info('当前页秘券都已经添加过了')
+      }
+    }
+
     // 随机添加秘券
     const addRandomRelics = () => {
       selectedRelics.value = []
@@ -468,7 +587,10 @@ export default {
       addRelic,
       removeRelic,
       clearAllRelics,
+      addAllRelics,
+      addCurrentPageRelics,
       addRandomRelics,
+      relicTableRef,
       generateCode,
       copyCode,
       downloadCode,

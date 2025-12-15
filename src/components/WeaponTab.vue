@@ -49,7 +49,11 @@
             <template #columns>
               <el-table-column prop="id" label="SID" width="100" />
               <el-table-column prop="name" label="武器名称" width="200" />
-              <el-table-column prop="desc" label="描述" show-overflow-tooltip />
+              <el-table-column prop="desc" label="描述" min-width="300">
+                <template #default="{ row }">
+                  <div class="desc-cell">{{ row.desc }}</div>
+                </template>
+              </el-table-column>
               <el-table-column prop="shape" label="形状ID" width="100" />
             </template>
           </PaginatedTable>
@@ -59,13 +63,13 @@
         <el-form-item label="铭刻配置">
           <div class="inscription-config">
             <div class="selected-inscriptions">
-              <el-tag 
-                v-for="(inscription, index) in selectedInscriptions" 
+              <el-tag
+                v-for="(inscription, index) in selectedInscriptions"
                 :key="index"
                 closable
                 @close="removeInscription(index)"
                 class="inscription-tag"
-                type="warning"
+                :type="getInscriptionType(inscription)"
               >
                 {{ inscription.name }} (ID: {{ inscription.id }})
               </el-tag>
@@ -78,9 +82,21 @@
               </el-button>
             </div>
             
+            <!-- 品质筛选 -->
+            <div style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+              <label style="font-weight: 500; color: #606266;">品质筛选：</label>
+              <el-select v-model="inscriptionQualityFilter" placeholder="选择品质筛选" style="width: 200px;">
+                <el-option label="全部品质" :value="0" />
+                <el-option label="白色品质 (1)" :value="1" />
+                <el-option label="绿色品质 (2)" :value="2" />
+                <el-option label="蓝色品质 (3)" :value="3" />
+                <el-option label="金色品质 (4)" :value="4" />
+              </el-select>
+            </div>
+
             <!-- 铭刻选择表格 -->
             <PaginatedTable
-              :data="inscriptions"
+              :data="filteredInscriptions"
               :table-height="300"
               search-placeholder="搜索铭刻名称、ID或效果"
               :search-fields="['name', 'id', 'desc']"
@@ -89,8 +105,18 @@
             >
               <template #columns>
                 <el-table-column prop="id" label="ID" width="100" />
-                <el-table-column prop="name" label="铭刻名称" width="150" />
-                <el-table-column prop="desc" label="效果" show-overflow-tooltip />
+                <el-table-column label="铭刻名称" width="180">
+                  <template #default="{ row }">
+                    <el-tag :type="getInscriptionType(row)" size="small">
+                      {{ row.name }}
+                    </el-tag>
+                  </template>
+                </el-table-column>
+                <el-table-column prop="desc" label="效果" min-width="300">
+                  <template #default="{ row }">
+                    <div class="desc-cell">{{ row.desc }}</div>
+                  </template>
+                </el-table-column>
                 <el-table-column prop="weight" label="权重" width="80" />
               </template>
             </PaginatedTable>
@@ -190,7 +216,7 @@
 </template>
 
 <script>
-import { ref, reactive, onMounted, inject, watch } from 'vue'
+import { ref, reactive, onMounted, inject, watch, computed } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Document, CopyDocument, Download } from '@element-plus/icons-vue'
 import gameDataService from '@/services/gameData'
@@ -229,7 +255,8 @@ export default {
     const selectedWeapon = ref(null)
     const selectedInscriptions = ref([])
     const selectedEnhanceId = ref('13804')
-    
+    const inscriptionQualityFilter = ref(0) // 铭刻品质筛选：0=全部, 1-4=对应品质
+
     // 武器和铭刻数据
     const weapons = ref([])
     const inscriptions = ref([])
@@ -360,7 +387,36 @@ export default {
     const getEnhanceRowClass = ({ row }) => {
       return selectedEnhanceId.value === row.id ? 'selected-enhance-row' : ''
     }
-    
+
+    // 根据铭刻的 ItemType 和 desc 返回颜色类型
+    const getInscriptionType = (inscription) => {
+      if (!inscription) return ''
+
+      // ItemType 3 且 desc 包含"双子"时显示紫色
+      if (inscription.itemType === 3 && inscription.desc && inscription.desc.includes('双子')) {
+        return 'danger' // 使用 danger 类型表示紫色（Element Plus 的紫色）
+      }
+
+      // 根据 ItemType 返回对应颜色
+      switch (inscription.itemType) {
+        case 1: return 'info'    // 灰色
+        case 2: return 'success' // 绿色
+        case 3: return 'primary' // 蓝色
+        case 4: return 'warning' // 金色
+        default: return 'info'
+      }
+    }
+
+    // 根据品质过滤铭刻
+    const filteredInscriptions = computed(() => {
+      if (inscriptionQualityFilter.value === 0) {
+        return inscriptions.value
+      }
+      return inscriptions.value.filter(inscription =>
+        inscription.itemType === inscriptionQualityFilter.value
+      )
+    })
+
     // 生成代码
     const generateCode = () => {
       if (!selectedWeapon.value) {
@@ -433,8 +489,10 @@ ${selectedInscriptions.value.map(item => `-- ${item.name} (ID: ${item.id}): ${it
       selectedWeapon,
       selectedInscriptions,
       selectedEnhanceId,
+      inscriptionQualityFilter,
       weapons,
       inscriptions,
+      filteredInscriptions,
       enhanceOptions,
       selectWeapon,
       clearSelectedWeapon,
@@ -443,6 +501,7 @@ ${selectedInscriptions.value.map(item => `-- ${item.name} (ID: ${item.id}): ${it
       selectEnhance,
       handleEnhanceRowClick,
       getEnhanceRowClass,
+      getInscriptionType,
       generateCode,
       copyCode,
       downloadCode
@@ -454,6 +513,14 @@ ${selectedInscriptions.value.map(item => `-- ${item.name} (ID: ${item.id}): ${it
 <style scoped>
 .weapon-tab {
   padding: 20px;
+}
+
+/* 描述单元格样式 - 允许换行完整显示 */
+.desc-cell {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.5;
+  padding: 5px 0;
 }
 
 .form-card, .code-card {

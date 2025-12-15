@@ -220,6 +220,11 @@ export default {
       handleSearch()
     }
 
+    // 获取当前页数据
+    const getCurrentPageData = () => {
+      return paginatedData.value
+    }
+
     return {
       currentPage,
       pageSize,
@@ -235,7 +240,8 @@ export default {
       handleRowClick,
       handleSelectionChange,
       resetSearch,
-      setSearchQuery
+      setSearchQuery,
+      getCurrentPageData
     }
   }
 }

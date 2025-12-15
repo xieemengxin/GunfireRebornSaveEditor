@@ -589,7 +589,7 @@
   "51293": {
     "Sid": 51293,
     "Name": "节奏令牌专属词条",
-    "Desc": "【专属词条】每装配一个增幅玉，令牌的冷却时间减少0.1秒",
+    "Desc": "【专属词条】每镶嵌一个增幅玉，令牌的冷却时间减少0.1秒",
     "AbilityType": "ABILITY_TYPE_EXCLUSIVE",
     "BaseVal": 0.0,
     "EffectType": "",

@@ -27,6 +27,7 @@
         <!-- 灵佑选择 -->
         <el-form-item label="选择灵佑">
           <PaginatedTable
+            ref="benedictionTableRef"
             :data="benedictions"
             :table-height="350"
             search-placeholder="搜索灵佑名称、ID或描述"
@@ -88,9 +89,14 @@
         <!-- 快速操作 -->
         <el-form-item label="快速操作">
           <el-button-group>
+            <el-button @click="addAllBenedictions" type="success">一键添加全部</el-button>
+            <el-button @click="addCurrentPageBenedictions" type="primary">一键添加当前页</el-button>
             <el-button @click="clearAllBenedictions" type="warning">清空所有</el-button>
             <el-button @click="addRandomBenedictions" type="info">随机添加3个</el-button>
           </el-button-group>
+          <div class="form-tip">
+            一键添加全部：将当前筛选的所有灵佑添加到已选列表（跳过已添加的）
+          </div>
         </el-form-item>
       </el-form>
     </el-card>
@@ -149,7 +155,8 @@ export default {
     
     const generatedCode = ref('')
     const heroFilter = ref('')
-    
+    const benedictionTableRef = ref(null)
+
     // 灵佑数据
     const allBenedictions = ref([])
     const selectedBenedictions = ref([])
@@ -247,7 +254,78 @@ export default {
       selectedBenedictions.value = []
       ElMessage.success('已清空所有灵佑')
     }
-    
+
+    // 一键添加全部灵佑
+    const addAllBenedictions = () => {
+      if (!benedictions.value || benedictions.value.length === 0) {
+        ElMessage.warning('当前筛选条件下没有可添加的灵佑')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      benedictions.value.forEach(benediction => {
+        // 检查是否已经添加过
+        const exists = selectedBenedictions.value.find(b => b.id === benediction.id)
+        if (!exists) {
+          selectedBenedictions.value.push({
+            id: benediction.id,
+            name: benediction.name,
+            desc: benediction.desc,
+            useHero: benediction.useHero
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个灵佑${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的灵佑` : ''}`)
+      } else {
+        ElMessage.info('所有灵佑都已经添加过了')
+      }
+    }
+
+    // 一键添加当前页灵佑
+    const addCurrentPageBenedictions = () => {
+      if (!benedictionTableRef.value) {
+        ElMessage.warning('表格未初始化')
+        return
+      }
+
+      const currentPageData = benedictionTableRef.value.getCurrentPageData()
+      if (!currentPageData || currentPageData.length === 0) {
+        ElMessage.warning('当前页没有可添加的灵佑')
+        return
+      }
+
+      let addedCount = 0
+      let skippedCount = 0
+
+      currentPageData.forEach(benediction => {
+        const exists = selectedBenedictions.value.find(b => b.id === benediction.id)
+        if (!exists) {
+          selectedBenedictions.value.push({
+            id: benediction.id,
+            name: benediction.name,
+            desc: benediction.desc,
+            useHero: benediction.useHero
+          })
+          addedCount++
+        } else {
+          skippedCount++
+        }
+      })
+
+      if (addedCount > 0) {
+        ElMessage.success(`成功添加 ${addedCount} 个灵佑${skippedCount > 0 ? `，跳过 ${skippedCount} 个已添加的灵佑` : ''}`)
+      } else {
+        ElMessage.info('当前页灵佑都已经添加过了')
+      }
+    }
+
     // 随机添加灵佑
     const addRandomBenedictions = () => {
       selectedBenedictions.value = []
@@ -323,7 +401,10 @@ ${selectedBenedictions.value.map(b => `-- ${b.name} (ID: ${b.id}): ${b.desc}`).j
       addBenediction,
       removeBenediction,
       clearAllBenedictions,
+      addAllBenedictions,
+      addCurrentPageBenedictions,
       addRandomBenedictions,
+      benedictionTableRef,
       generateCode,
       copyCode,
       downloadCode,

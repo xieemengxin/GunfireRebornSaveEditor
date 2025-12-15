@@ -1,0 +1,281 @@
+﻿{
+  "1004": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1004,
+    "CustomData": {},
+    "AttType": 1004,
+    "WeaponID": 1004,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1104": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1104,
+    "CustomData": {},
+    "AttType": 1104,
+    "WeaponID": 1104,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1107": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1107,
+    "CustomData": {},
+    "AttType": 1107,
+    "WeaponID": 1107,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1205": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1205,
+    "CustomData": {},
+    "AttType": 1205,
+    "WeaponID": 1205,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1211": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1211,
+    "CustomData": {},
+    "AttType": 1211,
+    "WeaponID": 1211,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1303": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1303,
+    "CustomData": {},
+    "AttType": 1303,
+    "WeaponID": 1303,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1409": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1409,
+    "CustomData": {},
+    "AttType": 1409,
+    "WeaponID": 1409,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1411": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1411,
+    "CustomData": {},
+    "AttType": 1411,
+    "WeaponID": 1411,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1504": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1504,
+    "CustomData": {},
+    "AttType": 1504,
+    "WeaponID": 1504,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1505": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1505,
+    "CustomData": {},
+    "AttType": 1505,
+    "WeaponID": 1505,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1603": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1603,
+    "CustomData": {},
+    "AttType": 1603,
+    "WeaponID": 1603,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "10001": {
+    "SkinName": "梦影",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第一赛季奖励。赛季商店购买",
+    "IconID": 12001,
+    "CustomData": {},
+    "AttType": 10001,
+    "WeaponID": 1303,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10002": {
+    "SkinName": "繁花",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第二赛季奖励。赛季商店购买",
+    "IconID": 12002,
+    "CustomData": {
+      "Inscript4958": {
+        "FirstData": "1300",
+        "ThirdData": "1300"
+      }
+    },
+    "AttType": 10002,
+    "WeaponID": 1205,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10003": {
+    "SkinName": "梦幻之星",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第二赛季奖励。赛季商店购买",
+    "IconID": 12003,
+    "CustomData": {
+      "BeaconShape": {
+        "FirstData": "4264",
+        "ThirdData": "4264"
+      }
+    },
+    "AttType": 10003,
+    "WeaponID": 1411,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10004": {
+    "SkinName": "锦鲤",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第三赛季奖励。赛季商店购买",
+    "IconID": 12004,
+    "CustomData": {},
+    "AttType": 10004,
+    "WeaponID": 1004,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10005": {
+    "SkinName": "珍宝",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第三赛季奖励。赛季商店购买",
+    "IconID": 12005,
+    "CustomData": {},
+    "AttType": 10005,
+    "WeaponID": 1409,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10006": {
+    "SkinName": "晶弓之鸟",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第四赛季奖励",
+    "IconID": 12006,
+    "CustomData": {},
+    "AttType": 10006,
+    "WeaponID": 1504,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10007": {
+    "SkinName": "傲雪寒梅",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第四赛季奖励",
+    "IconID": 12007,
+    "CustomData": {},
+    "AttType": 10007,
+    "WeaponID": 1603,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10008": {
+    "SkinName": "电磁风暴",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第五赛季奖励",
+    "IconID": 12008,
+    "CustomData": {
+      "SummonShape": {
+        "FirstData": "7016",
+        "ThirdData": "7016"
+      }
+    },
+    "AttType": 10008,
+    "WeaponID": 1211,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10009": {
+    "SkinName": "碳酸劲饮",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第五赛季奖励",
+    "IconID": 12009,
+    "CustomData": {},
+    "AttType": 10009,
+    "WeaponID": 1107,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10010": {
+    "SkinName": "熔岩之心",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第六赛季奖励",
+    "IconID": 12010,
+    "CustomData": {},
+    "AttType": 10010,
+    "WeaponID": 1104,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10011": {
+    "SkinName": "海洋之心",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第六赛季奖励",
+    "IconID": 12011,
+    "CustomData": {},
+    "AttType": 10011,
+    "WeaponID": 1505,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 1
+  }
+}

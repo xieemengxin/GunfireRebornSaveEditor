@@ -1,0 +1,1252 @@
+﻿{
+  "1002": {
+    "ID": 1002,
+    "Difficulty": 2,
+    "Desc": "累计击败1000只强化怪",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 16
+  },
+  "1003": {
+    "ID": 1003,
+    "Difficulty": 3,
+    "Desc": "累计击败200个精英怪",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 50
+  },
+  "1004": {
+    "ID": 1004,
+    "Difficulty": 2,
+    "Desc": "累计击败10个首领",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 17
+  },
+  "1005": {
+    "ID": 1005,
+    "Difficulty": 2,
+    "Desc": "累计触发2000次元素异常",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 18
+  },
+  "1008": {
+    "ID": 1008,
+    "Difficulty": 3,
+    "Desc": "在陆吾未跳回过高台的情况下击败陆吾",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 35
+  },
+  "1009": {
+    "ID": 1009,
+    "Difficulty": 3,
+    "Desc": "在未受到激光伤害的情况下击败连城",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 36
+  },
+  "1010": {
+    "ID": 1010,
+    "Difficulty": 3,
+    "Desc": "在未受到冲击波伤害的情况下击败鱼龙后裔",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 37
+  },
+  "1011": {
+    "ID": 1011,
+    "Difficulty": 3,
+    "Desc": "在未受到龙卷风伤害的情况下击败风神",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 38
+  },
+  "1012": {
+    "ID": 1012,
+    "Difficulty": 3,
+    "Desc": "在未受到炮弹轰炸伤害的情况下击败夜姬丸",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 39
+  },
+  "1013": {
+    "ID": 1013,
+    "Difficulty": 3,
+    "Desc": "在未受到冲撞伤害的情况下击败虬蛇",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 40
+  },
+  "1014": {
+    "ID": 1014,
+    "Difficulty": 3,
+    "Desc": "在极地妖王的能量充满的情况下击败极地妖王",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 41
+  },
+  "1015": {
+    "ID": 1015,
+    "Difficulty": 3,
+    "Desc": "在未受到吞天吞噬攻击的伤害的情况下击败吞天",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 42
+  },
+  "1016": {
+    "ID": 1016,
+    "Difficulty": 1,
+    "Desc": "累计回收20个秘卷",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 1
+  },
+  "1017": {
+    "ID": 1017,
+    "Difficulty": 2,
+    "Desc": "累计回收150把武器",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 19
+  },
+  "1018": {
+    "ID": 1018,
+    "Difficulty": 1,
+    "Desc": "累计消耗30000铜币",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 2
+  },
+  "1019": {
+    "ID": 1019,
+    "Difficulty": 1,
+    "Desc": "累计消耗3000精魄",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 3
+  },
+  "1021": {
+    "ID": 1021,
+    "Difficulty": 1,
+    "Desc": "累计开启10个神秘宝箱",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 4
+  },
+  "1022": {
+    "ID": 1022,
+    "Difficulty": 1,
+    "Desc": "累计强化武器60次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 5
+  },
+  "1023": {
+    "ID": 1023,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，消耗1500发弹药",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 6
+  },
+  "1024": {
+    "ID": 1024,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，消耗100次次要技能使用次数",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 20
+  },
+  "1025": {
+    "ID": 1025,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，结束时携带超过25000铜币",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 0,
+    "SerialNumber": 21
+  },
+  "1026": {
+    "ID": 1026,
+    "Difficulty": 3,
+    "Desc": "单局游戏中，持有一把不低于50级的武器",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 43
+  },
+  "1027": {
+    "ID": 1027,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，结束时携带超过50个秘卷",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 0,
+    "SerialNumber": 22
+  },
+  "1028": {
+    "ID": 1028,
+    "Difficulty": 3,
+    "Desc": "单局游戏中，获得4个3级觉醒",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 44
+  },
+  "1029": {
+    "ID": 1029,
+    "Difficulty": 2,
+    "Desc": "累计造成100亿伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": "亿"
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": "亿"
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 23
+  },
+  "1030": {
+    "ID": 1030,
+    "Difficulty": 1,
+    "Desc": "使用5个不同的英雄通关任意难度",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 7
+  },
+  "1031": {
+    "ID": 1031,
+    "Difficulty": 3,
+    "Desc": "累计携带25个不同的灵佑通关轮回第9层",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 0,
+    "SerialNumber": 45
+  },
+  "1032": {
+    "ID": 1032,
+    "Difficulty": 1,
+    "Desc": "累计参与救助30次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 8
+  },
+  "1033": {
+    "ID": 1033,
+    "Difficulty": 2,
+    "Desc": "倒地次数为0的情况下通关游戏",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 24
+  },
+  "1034": {
+    "ID": 1034,
+    "Difficulty": 1,
+    "Desc": "累计分享100个掉落物",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 9
+  },
+  "1035": {
+    "ID": 1035,
+    "Difficulty": 2,
+    "Desc": "游戏通关时，总伤害高于任意一个队友",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 25
+  },
+  "1036": {
+    "ID": 1036,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，暴击击败100个敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 10
+  },
+  "1037": {
+    "ID": 1037,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，通过技能伤害击败150个敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 11
+  },
+  "1039": {
+    "ID": 1039,
+    "Difficulty": 3,
+    "Desc": "单局游戏中，伤害抗性达到80%，累计持续100秒",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 46
+  },
+  "1041": {
+    "ID": 1041,
+    "Difficulty": 2,
+    "Desc": "使用活化武器击败/助攻50个敌人。活化武器包括：青晞、蜥燚、火焰狂龙、望潮、地狱",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 26
+  },
+  "1042": {
+    "ID": 1042,
+    "Difficulty": 3,
+    "Desc": "组队通关时，队伍里至少有2个戴有眼镜的英雄",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 47
+  },
+  "1043": {
+    "ID": 1043,
+    "Difficulty": 2,
+    "Desc": "勾选不多于3个怪奇梦境选项的情况下通关一次轮回难度",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 27
+  },
+  "1044": {
+    "ID": 1044,
+    "Difficulty": 1,
+    "Desc": "轮回难度中，将通过他山之石获得的觉醒升至3级",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 12
+  },
+  "1045": {
+    "ID": 1045,
+    "Difficulty": 1,
+    "Desc": "发送一次表情",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 13
+  },
+  "1046": {
+    "ID": 1046,
+    "Difficulty": 1,
+    "Desc": "轮回难度，单局游戏中通过福祸相依获得至少3个诅咒秘卷",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 14
+  },
+  "1047": {
+    "ID": 1047,
+    "Difficulty": 2,
+    "Desc": "轮回难度，单局游戏中通过灵气链接激活4个套装",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 28
+  },
+  "1048": {
+    "ID": 1048,
+    "Difficulty": 2,
+    "Desc": "轮回难度，累计通过天降大任接取8次任务",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 29
+  },
+  "1049": {
+    "ID": 1049,
+    "Difficulty": 3,
+    "Desc": "轮回难度，将一把拥有3条专属铭刻的武器存入神兵宝库中并通关",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 48
+  },
+  "1051": {
+    "ID": 1051,
+    "Difficulty": 2,
+    "Desc": "累计获得30个秘能玉",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 30
+  },
+  "1052": {
+    "ID": 1052,
+    "Difficulty": 3,
+    "Desc": "单局游戏中，获得150%的速度加成",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 150
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 49
+  },
+  "1053": {
+    "ID": 1053,
+    "Difficulty": 2,
+    "Desc": "在无尽旅途单局游戏中分别击败极地妖王和吞天",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 31
+  },
+  "1054": {
+    "ID": 1054,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，拥有30个或以上的觉醒",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 32
+  },
+  "1055": {
+    "ID": 1055,
+    "Difficulty": 1,
+    "Desc": "累计禁锢敌人300次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 50
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 15
+  },
+  "1056": {
+    "ID": 1056,
+    "Difficulty": 2,
+    "Desc": "累计发射500枚荆棘针刺",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 33
+  },
+  "1057": {
+    "ID": 1057,
+    "Difficulty": 2,
+    "Desc": "累计释放100次元素之环",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {
+      "0": {
+        "Type": "REWARD_GSCASH",
+        "SID": 0,
+        "Num": 100
+      }
+    },
+    "Trip": 1,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 34
+  }
+}

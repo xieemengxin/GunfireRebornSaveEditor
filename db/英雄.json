@@ -947,6 +947,168 @@
     "CanGSCashUnlock": 0,
     "GSCashConsume": 0
   },
+  "220": {
+    "Name": "苍玦",
+    "ID": 0,
+    "Career": 118,
+    "Shape": 1018,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6916,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6917,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6918,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6919,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6920,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "": 1334,
+      "Career": 1329,
+      "Throw": 1434,
+      "Left": 1330,
+      "Right": 1336,
+      "Space": 1332,
+      "Reload": 1331
+    },
+    "BaseAttr": {
+      "Hp": 9000.0,
+      "Shield": 5000.0,
+      "ShieldRate": 12.0,
+      "ShieldInterval": 280.0,
+      "MoveSpeed": 550.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "拳破天门，问道绝巅\n苍玦以武道筑基，藉一体双魂之便，淬炼武魄，蜕凡登仙。面对来犯，他凝气元于掌中，化术诀锢缚群敌，配枪械连锁击溃之。危劫临身之际，他亦能尽释真我，以武道沛然气血，一力降十会。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3076,
+        "TypeName": "<color=#a28d45>化极",
+        "Desc": "<color=#a28d45>强化拳法之威</color=#a28d45>",
+        "TalentDesc": "<color=#a28d45>强化拳法之威</color=#a28d45>"
+      },
+      "2": {
+        "IconID": 3077,
+        "TypeName": "<color=#b3812c>封玄",
+        "Desc": "<color=#b3812c>强化法诀之能</color=#b3812c>",
+        "TalentDesc": "<color=#b3812c>强化法诀之能</color=#b3812c>"
+      },
+      "3": {
+        "IconID": 3078,
+        "TypeName": "<color=#718ec5>绝影",
+        "Desc": "<color=#718ec5>强化枪法技艺</color=#718ec5>",
+        "TalentDesc": "<color=#718ec5>强化枪法技艺</color=#718ec5>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3016,
+    "AdditionIconID": 3113,
+    "BenedictionIconID": 3224,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
+  "221": {
+    "Name": "呦呦",
+    "ID": 0,
+    "Career": 119,
+    "Shape": 1019,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6921,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6922,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6923,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6924,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6925,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1333,
+      "Throw": 1436,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 6500.0,
+      "Shield": 6500.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 300.0,
+      "MoveSpeed": 600.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "灵芽叩岁，代行森谕\n呦呦身负自然精魄，是森林钦定的代行者。她可释放蕴含森林源力的法球，蚕食敌之生机。通过与木灵的羁绊，她亦可展开自然领域，召遣木灵。自幼伴森之权杖成长的她，对世间法杖，亦灵犀相通，隐有共鸣之意。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3080,
+        "TypeName": "<color=#12d471>蛊脉",
+        "Desc": "<color=#12d471>强化森源腐术</color=#12d471>",
+        "TalentDesc": "<color=#12d471>强化森源腐术</color=#12d471>"
+      },
+      "2": {
+        "IconID": 3079,
+        "TypeName": "<color=#e0da96>森谕",
+        "Desc": "<color=#e0da96>强化木灵威能</color=#e0da96>",
+        "TalentDesc": "<color=#e0da96>强化木灵威能</color=#e0da96>"
+      },
+      "3": {
+        "IconID": 3081,
+        "TypeName": "<color=#2dd7ce>灵枢",
+        "Desc": "<color=#2dd7ce>强化法杖威能</color=#2dd7ce>",
+        "TalentDesc": "<color=#2dd7ce>强化法杖威能</color=#2dd7ce>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3017,
+    "AdditionIconID": 3114,
+    "BenedictionIconID": 3225,
+    "Showable": 1,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
+  },
   "208": {
     "Name": "狂狼",
     "ID": 0,
@@ -1180,167 +1342,6 @@
     "IconID": 3004,
     "AdditionIconID": 3101,
     "BenedictionIconID": 3209,
-    "Showable": 0,
-    "CanGSCashUnlock": 0,
-    "GSCashConsume": 0
-  },
-  "220": {
-    "Name": "#NT#狮子",
-    "ID": 0,
-    "Career": 118,
-    "Shape": 1018,
-    "HeroGradeInfo": {
-      "1": {
-        "HeroGradepfID": 6916,
-        "CostNeed": 700,
-        "LevelNeed": 2
-      },
-      "2": {
-        "HeroGradepfID": 6917,
-        "CostNeed": 1300,
-        "LevelNeed": 6
-      },
-      "3": {
-        "HeroGradepfID": 6918,
-        "CostNeed": 1900,
-        "LevelNeed": 10
-      },
-      "4": {
-        "HeroGradepfID": 6920,
-        "CostNeed": 2500,
-        "LevelNeed": 14
-      },
-      "5": {
-        "HeroGradepfID": 6920,
-        "CostNeed": 3100,
-        "LevelNeed": 18
-      }
-    },
-    "Skill": {
-      "": 1334,
-      "Career": 1329,
-      "Throw": 1434,
-      "Left": 1330,
-      "Right": 1331,
-      "Space": 1332
-    },
-    "BaseAttr": {
-      "Hp": 80000.0,
-      "Shield": 3000.0,
-      "ShieldRate": 10.0,
-      "ShieldInterval": 350.0,
-      "MoveSpeed": 600.0,
-      "Armor": 0.0
-    },
-    "DefendTrend": 1,
-    "BigIconPath": "",
-    "HeroBrief": "#NT#狮子描述",
-    "TalentIconInfo": {
-      "1": {
-        "IconID": 3073,
-        "TypeName": "<color=#428dff>化灵",
-        "Desc": "<color=#428dff>强化灵墨之力</color=#428dff>",
-        "TalentDesc": "<color=#428dff>强化灵墨之力</color=#428dff>"
-      },
-      "2": {
-        "IconID": 3074,
-        "TypeName": "<color=#9b684d>绘卷",
-        "Desc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
-        "TalentDesc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>"
-      },
-      "3": {
-        "IconID": 3075,
-        "TypeName": "<color=#a97b1a>墨染",
-        "Desc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
-        "TalentDesc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>"
-      }
-    },
-    "DefaultLock": 0,
-    "CanGold": 0,
-    "Gold": 0,
-    "StartGun": 1202,
-    "IconID": 3015,
-    "AdditionIconID": 3112,
-    "BenedictionIconID": 3221,
-    "Showable": 0,
-    "CanGSCashUnlock": 0,
-    "GSCashConsume": 0
-  },
-  "221": {
-    "Name": "#NT#园丁",
-    "ID": 0,
-    "Career": 119,
-    "Shape": 1019,
-    "HeroGradeInfo": {
-      "1": {
-        "HeroGradepfID": 6921,
-        "CostNeed": 700,
-        "LevelNeed": 2
-      },
-      "2": {
-        "HeroGradepfID": 6922,
-        "CostNeed": 1300,
-        "LevelNeed": 6
-      },
-      "3": {
-        "HeroGradepfID": 6923,
-        "CostNeed": 1900,
-        "LevelNeed": 10
-      },
-      "4": {
-        "HeroGradepfID": 6924,
-        "CostNeed": 2500,
-        "LevelNeed": 14
-      },
-      "5": {
-        "HeroGradepfID": 6925,
-        "CostNeed": 3100,
-        "LevelNeed": 18
-      }
-    },
-    "Skill": {
-      "Career": 1333,
-      "Throw": 1436,
-      "": 1310
-    },
-    "BaseAttr": {
-      "Hp": 8000.0,
-      "Shield": 3000.0,
-      "ShieldRate": 10.0,
-      "ShieldInterval": 350.0,
-      "MoveSpeed": 600.0,
-      "Armor": 0.0
-    },
-    "DefendTrend": 1,
-    "BigIconPath": "",
-    "HeroBrief": "#NT#园丁描述",
-    "TalentIconInfo": {
-      "1": {
-        "IconID": 3073,
-        "TypeName": "<color=#428dff>化灵",
-        "Desc": "<color=#428dff>强化灵墨之力</color=#428dff>",
-        "TalentDesc": "<color=#428dff>强化灵墨之力</color=#428dff>"
-      },
-      "2": {
-        "IconID": 3074,
-        "TypeName": "<color=#9b684d>绘卷",
-        "Desc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>",
-        "TalentDesc": "<color=#9b684d>强化墨绘之迹</color=#9b684d>"
-      },
-      "3": {
-        "IconID": 3075,
-        "TypeName": "<color=#a97b1a>墨染",
-        "Desc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>",
-        "TalentDesc": "<color=#a97b1a>强化墨武之威</color=#a97b1a>"
-      }
-    },
-    "DefaultLock": 0,
-    "CanGold": 0,
-    "Gold": 0,
-    "StartGun": 1202,
-    "IconID": 3015,
-    "AdditionIconID": 3112,
-    "BenedictionIconID": 3221,
     "Showable": 0,
     "CanGSCashUnlock": 0,
     "GSCashConsume": 0

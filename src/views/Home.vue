@@ -26,6 +26,7 @@
             <li>🎴 秘券管理 - 稀有度筛选和效果预览</li>
             <li>✨ 灵佑管理 - 英雄专属分类</li>
             <li>🎭 令牌管理 - 三步式令牌配置</li>
+            <li>🎲 骰子管理 - S6赛季骰子配置</li>
             <li>⚙️ 属性修改 - 角色和武器属性</li>
             <li>🤖 NPC管理 - 生成和管理游戏NPC</li>
           </ul>
@@ -98,7 +99,11 @@
           <el-tab-pane label="令牌管理" name="wand">
             <WandTab />
           </el-tab-pane>
-          
+
+          <el-tab-pane label="骰子管理" name="dice">
+            <DiceTab />
+          </el-tab-pane>
+
           <el-tab-pane label="属性修改" name="attribute">
             <AttributeTab />
           </el-tab-pane>
@@ -110,8 +115,13 @@
           <el-tab-pane label="其他工具" name="tools">
             <ToolsTab />
           </el-tab-pane>
-          
-       
+
+  
+
+          <el-tab-pane label="存档编辑器" name="saveEditor">
+            <SaveEditorCoreTab />
+          </el-tab-pane>
+
         </el-tabs>
       </el-main>
     </el-container>
@@ -127,10 +137,11 @@ import TalentTab from '@/components/TalentTab.vue'
 import RelicTab from '@/components/RelicTab.vue'
 import BenedictionTab from '@/components/BenedictionTab.vue'
 import WandTab from '@/components/WandTab.vue'
+import DiceTab from '@/components/DiceTab.vue'
 import AttributeTab from '@/components/AttributeTab.vue'
 import NpcTab from '@/components/NpcTab.vue'
 import ToolsTab from '@/components/ToolsTab.vue'
-
+import SaveEditorCoreTab from '@/components/SaveEditorCoreTab.vue'
 export default {
   name: 'Home',
   components: {
@@ -139,9 +150,11 @@ export default {
     RelicTab,
     BenedictionTab,
     WandTab,
+    DiceTab,
     AttributeTab,
     NpcTab,
-    ToolsTab
+    ToolsTab,
+    SaveEditorCoreTab
   },
   setup() {
     const route = useRoute()

@@ -390,7 +390,7 @@
       "Name": "寄居蟹",
       "ModelID": 2006,
       "DirectionAccelerateRatio": 0,
-      "SprintAccelerateRatio": 10000,
+      "SprintAccelerateRatio": 110000,
       "FightType": 134221825,
       "CombatForce": 0.25,
       "IconID": 6002,
@@ -400,7 +400,7 @@
       "Prop": {
         "0": {
           "HitActCD": 600,
-          "MoveSpeed": 300
+          "MoveSpeed": 50
         }
       },
       "SkillLst": [
@@ -412,19 +412,19 @@
     },
     "20071": {
       "Name": "寄居蟹",
-      "ModelID": 2006,
+      "ModelID": 2007,
       "DirectionAccelerateRatio": 0,
-      "SprintAccelerateRatio": 10000,
+      "SprintAccelerateRatio": 110000,
       "FightType": 134221825,
       "CombatForce": 0.25,
       "IconID": 6002,
       "DataSID": 2007,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
           "HitActCD": 600,
-          "MoveSpeed": 300
+          "MoveSpeed": 50
         }
       },
       "SkillLst": [
@@ -1724,7 +1724,7 @@
       "CombatForce": 0.75,
       "IconID": 6005,
       "DataSID": 2112,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -2116,7 +2116,7 @@
       "CombatForce": 1.5,
       "IconID": 6007,
       "DataSID": 2133,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -2337,7 +2337,7 @@
       "CombatForce": 1.25,
       "IconID": 6003,
       "DataSID": 2145,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -2351,7 +2351,8 @@
         38033,
         38034,
         21453,
-        21454
+        21454,
+        21455
       ],
       "PhaseInfo": {}
     },
@@ -2748,10 +2749,10 @@
       "PhaseInfo": {}
     },
     "22061": {
-      "Name": "激光乌龟",
+      "Name": "鳌灼",
       "ModelID": 2206,
-      "DirectionAccelerateRatio": 0,
-      "SprintAccelerateRatio": 3333,
+      "DirectionAccelerateRatio": 6666,
+      "SprintAccelerateRatio": 6666,
       "FightType": 134221831,
       "CombatForce": 1.5,
       "IconID": 6007,
@@ -4915,7 +4916,7 @@
       "CombatForce": 1.5,
       "IconID": 6007,
       "DataSID": 3183,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -4928,9 +4929,79 @@
         31832,
         31833,
         31834,
-        31835
+        31835,
+        31836,
+        31837,
+        31838,
+        31839,
+        31840
       ],
-      "PhaseInfo": {}
+      "PhaseInfo": {
+        "1": {
+          "ID": 1,
+          "PhaseIcon": 0
+        },
+        "2": {
+          "ID": 2,
+          "PhaseIcon": 0
+        },
+        "3": {
+          "ID": 3,
+          "PhaseIcon": 0
+        },
+        "4": {
+          "ID": 4,
+          "PhaseIcon": 0
+        }
+      }
+    },
+    "31832": {
+      "Name": "精英蟹先锋",
+      "ModelID": 3183,
+      "DirectionAccelerateRatio": 0,
+      "SprintAccelerateRatio": 50000,
+      "FightType": 134225926,
+      "CombatForce": 1.5,
+      "IconID": 6007,
+      "DataSID": 3183,
+      "KillLineUpLimit": 10000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 80
+        }
+      },
+      "SkillLst": [
+        31831,
+        31832,
+        31833,
+        31834,
+        31835,
+        31836,
+        31837,
+        31838,
+        31839,
+        31840
+      ],
+      "PhaseInfo": {
+        "1": {
+          "ID": 1,
+          "PhaseIcon": 0
+        },
+        "2": {
+          "ID": 2,
+          "PhaseIcon": 0
+        },
+        "3": {
+          "ID": 3,
+          "PhaseIcon": 0
+        },
+        "4": {
+          "ID": 4,
+          "PhaseIcon": 0
+        }
+      }
     },
     "32011": {
       "Name": "精英流寇纵毒者",
@@ -7447,7 +7518,7 @@
       "CombatForce": 0.75,
       "IconID": 6005,
       "DataSID": 2112,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -7681,7 +7752,7 @@
       "CombatForce": 1.5,
       "IconID": 6007,
       "DataSID": 2133,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {
@@ -7805,7 +7876,7 @@
       "CombatForce": 1.25,
       "IconID": 6003,
       "DataSID": 2145,
-      "KillLineUpLimit": 0,
+      "KillLineUpLimit": 10000,
       "ImmuneKill": 0,
       "Prop": {
         "0": {

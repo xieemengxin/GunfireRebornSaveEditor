@@ -645,6 +645,102 @@
     "MaxPFBullet": 0,
     "UsePFBullet": 0
   },
+  "1434": {
+    "ID": 0,
+    "Name": "锁云诀",
+    "Desc": "施放一道术诀，命中敌人时对周围3米范围内的敌人造成600点伤害，<color=#E0C480>并对命中的首位敌人施加【缚影印】</color>，持续4秒。气元不低于120时，【锁云诀】得到强化",
+    "SimpleDesc": "施放术诀，造成范围伤害，<color=#E0C480>对命中的首位敌人施加【缚影印】。</color>气元不低于120时得到强化",
+    "VideoPath": "Res/Video/1433",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1010,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2066,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 4508,
+        "Duration": 400,
+        "Atk": 60000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1435": {
+    "ID": 0,
+    "Name": "御势",
+    "Desc": "消耗30点气元，回复生命上限5%的生命值、使自身3秒内受到敌人的伤害降低80%，同时对周围7米的敌人造成攻击力*25%和75%的减速效果，持续1.5秒",
+    "SimpleDesc": "消耗30点气元，回复生命上限5%的生命值、使自身3秒内受到敌人的伤害降低80%，同时对周围7米的敌人造成攻击力*25%和75%的减速效果，持续1.5秒",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1010,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2067,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 5.0,
+        "BulletType": 4508,
+        "Duration": 200,
+        "Atk": 30000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1436": {
+    "ID": 0,
+    "Name": "森源法球",
+    "Desc": "催动法杖掷出森源法球，触碰敌人时立即爆炸，对5米范围内的敌人<color=#E0C480>施加3层【寄生】并结算一次150%伤害的【寄生】效果</color>，并留下一枚种子",
+    "SimpleDesc": "投掷森源法球，触碰敌人时爆炸并留下一枚种子，对范围内敌人<color=#E0C480>施加【寄生】并造成伤害。</color>被【寄生】的敌人受到持续伤害",
+    "VideoPath": "Res/Video/1432",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2064,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 5.0,
+        "BulletType": 4508,
+        "Duration": 600,
+        "Atk": 15000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
   "1437": {
     "ID": 0,
     "Name": "#NT#藤蔓冲击触发",
@@ -665,6 +761,38 @@
         "CoolingTime": 0,
         "Radius": 2.0,
         "BulletType": 0,
+        "Duration": 600,
+        "Atk": 60000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1439": {
+    "ID": 0,
+    "Name": "#NT#强化锁云诀",
+    "Desc": "#NT#选取目标召唤持续跟随的【掌印】对3米范围内的敌人每0.5秒造成50点伤害，1.5秒后对范围内敌人造成400点伤害和1秒禁锢效果\n（长按释放）怒气≥100时可长按消耗20点怒气生成【巨手】，将选取的敌人禁锢并浮空，同时命中判定范围扩大，造成1200点技能伤害，且每秒消耗20点怒气则使【巨手】持续时间延长1秒并造成1200点伤害（对精英/首领释放消耗的怒气提升50/100%）",
+    "SimpleDesc": "#NT#选取目标召唤持续跟随的【掌印】，对小范围内的敌人造成持续伤害，短暂延迟后再次造成伤害和禁锢效果\n\n（长按释放）怒气≥100时可消耗怒气生成【巨手】，将选取的敌人禁锢并浮空，同时命中判定范围扩大，造成1200点技能伤害。之后持续消耗怒气维持【巨手】存在（对精英/首领释放消耗的怒气提升50/100%）",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1010,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2066,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 4508,
         "Duration": 600,
         "Atk": 60000,
         "ErrorRate": 0.0
@@ -1133,11 +1261,11 @@
   },
   "8015": {
     "ID": 0,
-    "Name": "#NT#13552灵佑时空手雷重复伤害(废弃)",
+    "Name": "#NT#园丁单次Q技能伤害",
     "Desc": "",
     "SimpleDesc": "",
     "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
+    "DamageType": "DAM_TYPE_CORRISION",
     "EatBullet": 0,
     "FobidType": 0,
     "SecondaryPerformCD": 0,
@@ -1152,7 +1280,7 @@
         "Radius": 5.0,
         "BulletType": 0,
         "Duration": 300,
-        "Atk": 45000,
+        "Atk": 25000,
         "ErrorRate": 1500.0
       }
     },
@@ -1217,6 +1345,168 @@
         "BulletType": 0,
         "Duration": 600,
         "Atk": 60000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8018": {
+    "ID": 0,
+    "Name": "#NT#被动锁云诀转移",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2066,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 70000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8019": {
+    "ID": 0,
+    "Name": "被动藤蔓冲击",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2024,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 4.0,
+        "BulletType": 0,
+        "Duration": 600,
+        "Atk": 40000,
+        "ErrorRate": 1500.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8020": {
+    "ID": 0,
+    "Name": "#NT#被动强化锁云诀转移",
+    "Desc": "",
+    "SimpleDesc": "#NT#选取目标召唤持续跟随的【掌印】，对小范围内的敌人造成持续伤害，短暂延迟后再次造成伤害和禁锢效果\n\n（长按释放）怒气≥100时可消耗怒气生成【巨手】，将选取的敌人禁锢并浮空，同时命中判定范围扩大，造成1200点技能伤害。之后持续消耗怒气维持【巨手】存在（对精英/首领释放消耗的怒气提升50/100%）",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2066,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [
+      1012
+    ],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 1.5,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 60000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8021": {
+    "ID": 0,
+    "Name": "#NT#被动御势",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2067,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 7.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 70000,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": null,
+    "CareerPerformSubType": 0,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "8022": {
+    "ID": 0,
+    "Name": "#NT#被动锁云诀",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2066,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 70000,
         "ErrorRate": 0.0
       }
     },
@@ -1377,104 +1667,6 @@
         "BulletType": 4508,
         "Duration": 400,
         "Atk": 2000,
-        "ErrorRate": 0.0
-      }
-    },
-    "ExAddSkill": null,
-    "CareerPerformSubType": 0,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1434": {
-    "ID": 0,
-    "Name": "#NT#小狮子撼地",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "",
-    "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 0,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2011,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [
-      1012
-    ],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 0,
-        "Radius": 7.0,
-        "BulletType": 4508,
-        "Duration": 200,
-        "Atk": 70000,
-        "ErrorRate": 0.0
-      }
-    },
-    "ExAddSkill": null,
-    "CareerPerformSubType": 0,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1435": {
-    "ID": 0,
-    "Name": "#NT#撼地",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "",
-    "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 0,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2011,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 0,
-        "Radius": 7.0,
-        "BulletType": 4508,
-        "Duration": 200,
-        "Atk": 70000,
-        "ErrorRate": 0.0
-      }
-    },
-    "ExAddSkill": null,
-    "CareerPerformSubType": 0,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1436": {
-    "ID": 0,
-    "Name": "#NT#藤蔓冲击",
-    "Desc": "#NT#召唤一个贴地的藤蔓向前蔓延，对接触的敌人造成伤害，若有充能则消耗一层充能召唤对应数量植物",
-    "SimpleDesc": "",
-    "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1010,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2024,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 0,
-        "Radius": 2.0,
-        "BulletType": 4508,
-        "Duration": 600,
-        "Atk": 60000,
         "ErrorRate": 0.0
       }
     },

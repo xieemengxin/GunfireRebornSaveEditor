@@ -1,0 +1,952 @@
+﻿{
+  "1001": {
+    "ID": 1001,
+    "Difficulty": 1,
+    "Desc": "累计使用英雄技能击败20名敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 1
+  },
+  "1002": {
+    "ID": 1002,
+    "Difficulty": 1,
+    "Desc": "累计破坏30个物品",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 2
+  },
+  "1003": {
+    "ID": 1003,
+    "Difficulty": 1,
+    "Desc": "累计触发30次混合异常",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 3
+  },
+  "1004": {
+    "ID": 1004,
+    "Difficulty": 1,
+    "Desc": "累计获取20个秘卷",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 4
+  },
+  "1005": {
+    "ID": 1005,
+    "Difficulty": 1,
+    "Desc": "累计击败4个首领",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 5
+  },
+  "1006": {
+    "ID": 1006,
+    "Difficulty": 1,
+    "Desc": "累计命中敌人弱点150次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 6
+  },
+  "1007": {
+    "ID": 1007,
+    "Difficulty": 1,
+    "Desc": "累计击碎敌人200000点护盾/护甲",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 7
+  },
+  "1008": {
+    "ID": 1008,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，触发10次陷阱并对敌人造成伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 8
+  },
+  "1009": {
+    "ID": 1009,
+    "Difficulty": 1,
+    "Desc": "累计消耗1000精魄",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 9
+  },
+  "1010": {
+    "ID": 1010,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，获得2个3级觉醒",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 10
+  },
+  "1011": {
+    "ID": 1011,
+    "Difficulty": 1,
+    "Desc": "累计触发增幅玉1000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 11
+  },
+  "1012": {
+    "ID": 1012,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，仅装配1个增幅玉的情况下击败2次首领",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 12
+  },
+  "1013": {
+    "ID": 1013,
+    "Difficulty": 1,
+    "Desc": "累计在藏宝室击败5次精英怪",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 13
+  },
+  "1014": {
+    "ID": 1014,
+    "Difficulty": 1,
+    "Desc": "累计选择神秘宝箱的选项10次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 14
+  },
+  "1015": {
+    "ID": 1015,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，移动速度加成达到300%",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 15
+  },
+  "1016": {
+    "ID": 1016,
+    "Difficulty": 1,
+    "Desc": "累计使用冲刺技能1000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 16
+  },
+  "1017": {
+    "ID": 1017,
+    "Difficulty": 1,
+    "Desc": "使用次要技能同时命中10名敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 17
+  },
+  "1018": {
+    "ID": 1018,
+    "Difficulty": 1,
+    "Desc": "累计消耗1000000铜币",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 18
+  },
+  "1019": {
+    "ID": 1019,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，携带2个赛季专属灵佑",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 19
+  },
+  "1020": {
+    "ID": 1020,
+    "Difficulty": 1,
+    "Desc": "累计在令牌冷却时触发条件1000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 20
+  },
+  "1021": {
+    "ID": 1021,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，同时对5名敌人造成武器爆炸伤害10次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 21
+  },
+  "1022": {
+    "ID": 1022,
+    "Difficulty": 1,
+    "Desc": "累计强化武器80次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 22
+  },
+  "1023": {
+    "ID": 1023,
+    "Difficulty": 1,
+    "Desc": "累计消耗100000枚标准弹药",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 23
+  },
+  "1024": {
+    "ID": 1024,
+    "Difficulty": 1,
+    "Desc": "单局游戏中，买光令牌商人的商品2次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 24
+  },
+  "1025": {
+    "ID": 1025,
+    "Difficulty": 1,
+    "Desc": "累计使用次要技能1000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 25
+  },
+  "1026": {
+    "ID": 1026,
+    "Difficulty": 2,
+    "Desc": "累计购买50个令牌",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 26
+  },
+  "1027": {
+    "ID": 1027,
+    "Difficulty": 2,
+    "Desc": "累计回收50把拥有双子铭刻的武器",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 27
+  },
+  "1028": {
+    "ID": 1028,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，至少拥有50000铜币",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 28
+  },
+  "1029": {
+    "ID": 1029,
+    "Difficulty": 2,
+    "Desc": "累计在敌人5米范围内触发令牌条件1000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 29
+  },
+  "1030": {
+    "ID": 1030,
+    "Difficulty": 2,
+    "Desc": "累计获得过所有令牌",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 30
+  },
+  "1031": {
+    "ID": 1031,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，在工匠处重铸10次武器",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 31
+  },
+  "1032": {
+    "ID": 1032,
+    "Difficulty": 2,
+    "Desc": "累计对首领造成50亿元素伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": "万"
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": "万"
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 32
+  },
+  "1033": {
+    "ID": 1033,
+    "Difficulty": 2,
+    "Desc": "累计将所有令牌都提升到传说品质",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 33
+  },
+  "1034": {
+    "ID": 1034,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，使用滑索滑行300米",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 34
+  },
+  "1035": {
+    "ID": 1035,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，背包内至少拥有4个传说品质的增幅玉",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 35
+  },
+  "1036": {
+    "ID": 1036,
+    "Difficulty": 2,
+    "Desc": "累计回收增幅玉100次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 36
+  },
+  "1037": {
+    "ID": 1037,
+    "Difficulty": 2,
+    "Desc": "累计使用令牌或增幅玉击败2000名敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 37
+  },
+  "1038": {
+    "ID": 1038,
+    "Difficulty": 2,
+    "Desc": "累计完成藏宝室的隐藏挑战事件7次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 38
+  },
+  "1039": {
+    "ID": 1039,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，使令牌装满传说品质的增幅玉",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 39
+  },
+  "1040": {
+    "ID": 1040,
+    "Difficulty": 2,
+    "Desc": "体验一局过往的赛季玩法",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 40
+  },
+  "1041": {
+    "ID": 1041,
+    "Difficulty": 2,
+    "Desc": "累计在空中造成1000万点伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 41
+  },
+  "1042": {
+    "ID": 1042,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，通过增幅玉造成1亿点伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 42
+  },
+  "1043": {
+    "ID": 1043,
+    "Difficulty": 2,
+    "Desc": "单局游戏中，背包内强化秘卷数量不少于5个",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 43
+  },
+  "1044": {
+    "ID": 1044,
+    "Difficulty": 2,
+    "Desc": "累计购买100个秘卷",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1000,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 44
+  },
+  "1045": {
+    "ID": 1045,
+    "Difficulty": 3,
+    "Desc": "累计触发传说品质的增幅玉5000次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 45
+  },
+  "1046": {
+    "ID": 1046,
+    "Difficulty": 3,
+    "Desc": "累计使用武器技能造成10亿伤害",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 46
+  },
+  "1047": {
+    "ID": 1047,
+    "Difficulty": 3,
+    "Desc": "轮回难度下，累计在10米范围内击败2000名敌人",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 47
+  },
+  "1048": {
+    "ID": 1048,
+    "Difficulty": 3,
+    "Desc": "单局游戏中，生命总值达到1000",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 48
+  },
+  "1049": {
+    "ID": 1049,
+    "Difficulty": 3,
+    "Desc": "累计在没有护盾/护甲时击败10次首领",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 49
+  },
+  "1050": {
+    "ID": 1050,
+    "Difficulty": 3,
+    "Desc": "累计在不拾取金爵的情况下提升觉醒等级15次",
+    "OnSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "OffSitePrecision": {
+      "1": {
+        "Unit": ""
+      }
+    },
+    "Award": {},
+    "Trip": 1500,
+    "IsFinishOnSite": 1,
+    "SerialNumber": 50
+  }
+}

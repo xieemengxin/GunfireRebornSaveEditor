@@ -1,0 +1,110 @@
+﻿{
+  "201": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13003,
+    "HeroID": 201,
+    "IsOrigin": 1
+  },
+  "205": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13001,
+    "HeroID": 205,
+    "IsOrigin": 1
+  },
+  "206": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13005,
+    "HeroID": 206,
+    "IsOrigin": 1
+  },
+  "207": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13004,
+    "HeroID": 207,
+    "IsOrigin": 1
+  },
+  "212": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13002,
+    "HeroID": 212,
+    "IsOrigin": 1
+  },
+  "213": {
+    "ActionName": "初始",
+    "DefaultLock": 1,
+    "UnlockDesc": "默认待机动作",
+    "Desc": "默认待机动作",
+    "IconID": 13006,
+    "HeroID": 213,
+    "IsOrigin": 1
+  },
+  "10001": {
+    "ActionName": "魔法卷轴",
+    "DefaultLock": 0,
+    "UnlockDesc": "第一赛季奖励。赛季商店购买",
+    "Desc": "第一赛季奖励。赛季商店购买",
+    "IconID": 13101,
+    "HeroID": 205,
+    "IsOrigin": 0
+  },
+  "10002": {
+    "ActionName": "落英缤纷",
+    "DefaultLock": 0,
+    "UnlockDesc": "第二赛季奖励。赛季商店购买",
+    "Desc": "第二赛季奖励。赛季商店购买",
+    "IconID": 13102,
+    "HeroID": 212,
+    "IsOrigin": 0
+  },
+  "10003": {
+    "ActionName": "意外惊喜",
+    "DefaultLock": 0,
+    "UnlockDesc": "第三赛季奖励。赛季商店购买",
+    "Desc": "第三赛季奖励。赛季商店购买",
+    "IconID": 13103,
+    "HeroID": 201,
+    "IsOrigin": 0
+  },
+  "10004": {
+    "ActionName": "雷电激发",
+    "DefaultLock": 0,
+    "UnlockDesc": "第四赛季奖励。赛季商店购买",
+    "Desc": "第四赛季奖励。赛季商店购买",
+    "IconID": 13104,
+    "HeroID": 207,
+    "IsOrigin": 0
+  },
+  "10005": {
+    "ActionName": "风卷残云",
+    "DefaultLock": 0,
+    "UnlockDesc": "第五赛季奖励。赛季商店购买",
+    "Desc": "第五赛季奖励。赛季商店购买",
+    "IconID": 13105,
+    "HeroID": 206,
+    "IsOrigin": 0
+  },
+  "10006": {
+    "ActionName": "天降鸿运",
+    "DefaultLock": 0,
+    "UnlockDesc": "第六赛季奖励",
+    "Desc": "第六赛季奖励",
+    "IconID": 13106,
+    "HeroID": 213,
+    "IsOrigin": 0
+  }
+}

@@ -1,0 +1,230 @@
+﻿{
+  "1000": {
+    "Season": 0,
+    "SeasonName": "经典模式",
+    "UpExperience": 0,
+    "MaxLevel": 999,
+    "ShowReward": {},
+    "Desc": "关闭赛季的原版冒险",
+    "IconID": 50144,
+    "GreyIconID": 50145,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  },
+  "1001": {
+    "Season": 1,
+    "SeasonName": "秘能觉醒",
+    "UpExperience": 0,
+    "MaxLevel": 999,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Desc": "在战斗开始时，可在步步惊雷、元素之环和荆棘外壳中选择一项作为本局的基础秘能。在首领掉落物和宝箱多选奖励中，可拾取秘能玉从而获得相应的秘能觉醒。",
+    "IconID": 50112,
+    "GreyIconID": 50113,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  },
+  "1002": {
+    "Season": 2,
+    "SeasonName": "天枢秘器",
+    "UpExperience": 0,
+    "MaxLevel": 999,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10003,
+        "Num": 1
+      }
+    },
+    "Desc": "战斗开始时，可在岚烟、破空、守矩中选择一件作为本局的秘器。在战斗过程中会掉落墨核，可在背包内装配墨核，以强化秘器的能力。",
+    "IconID": 50115,
+    "GreyIconID": 50116,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  },
+  "1003": {
+    "Season": 3,
+    "SeasonName": "降妖伏魔",
+    "UpExperience": 0,
+    "MaxLevel": 65000,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10005,
+        "Num": 1
+      }
+    },
+    "Desc": "冒险途中会遇到特殊的妖化敌人。击败并降伏后可掉落妖灵蛋，孵化可获得追随玩家的妖灵",
+    "IconID": 50124,
+    "GreyIconID": 50125,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  },
+  "1004": {
+    "Season": 4,
+    "SeasonName": "星光连接",
+    "UpExperience": 0,
+    "MaxLevel": 65000,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Desc": "秘卷可以组成更加强力的套装效果！玩家可以在开战前根据不同流派选择使用不同的组合包",
+    "IconID": 50123,
+    "GreyIconID": 50146,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": [
+      1001,
+      1004
+    ]
+  },
+  "1005": {
+    "Season": 5,
+    "SeasonName": "玄玉敕令",
+    "UpExperience": 0,
+    "MaxLevel": 65000,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Desc": "冒险途中可获得各类不同的令牌和增幅玉，战斗中满足特定触发条件时，刻录玄机的令牌便会自动运转，触发增幅玉的效果。通过调换令牌的触发条件与增幅玉，或许能找到最适合自己的令牌运转节奏",
+    "IconID": 50200,
+    "GreyIconID": 50201,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  },
+  "1006": {
+    "Season": 6,
+    "SeasonName": "鸿运当骰",
+    "UpExperience": 0,
+    "MaxLevel": 65000,
+    "ShowReward": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Desc": "冒险途中可获得各类不同的增益骰子，通过它们的组合搭配获得特色且各异的能力。与此同时，玩家需要挑战被骰子强化过的敌人。",
+    "IconID": 50226,
+    "GreyIconID": 50227,
+    "HeroIDLst": [
+      201,
+      205,
+      206,
+      207,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "LockModeLst": []
+  }
+}

@@ -1,0 +1,98 @@
+﻿{
+  "1001": {
+    "ID": 1001,
+    "Desc": "奖励1",
+    "Award": {
+      "0": {
+        "Type": "REWARD_EMOTION",
+        "SID": 1044,
+        "Num": 1
+      }
+    },
+    "Level": 5
+  },
+  "1002": {
+    "ID": 1002,
+    "Desc": "奖励2",
+    "Award": {
+      "0": {
+        "Type": "REWARD_AVATAR",
+        "SID": 2020,
+        "Num": 1
+      }
+    },
+    "Level": 10
+  },
+  "1003": {
+    "ID": 1003,
+    "Desc": "奖励3",
+    "Award": {
+      "0": {
+        "Type": "REWARD_EMOTION",
+        "SID": 1045,
+        "Num": 1
+      }
+    },
+    "Level": 15
+  },
+  "1004": {
+    "ID": 1004,
+    "Desc": "奖励4",
+    "Award": {
+      "0": {
+        "Type": "REWARD_AVATAR",
+        "SID": 2021,
+        "Num": 1
+      }
+    },
+    "Level": 20
+  },
+  "1005": {
+    "ID": 1005,
+    "Desc": "奖励5",
+    "Award": {
+      "0": {
+        "Type": "REWARD_ACTION",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Level": 25
+  },
+  "1006": {
+    "ID": 1006,
+    "Desc": "奖励6",
+    "Award": {
+      "0": {
+        "Type": "REWARD_EMOTION",
+        "SID": 1046,
+        "Num": 1
+      }
+    },
+    "Level": 30
+  },
+  "1007": {
+    "ID": 1007,
+    "Desc": "奖励7",
+    "Award": {
+      "0": {
+        "Type": "REWARD_FRAME",
+        "SID": 1015,
+        "Num": 1
+      }
+    },
+    "Level": 35
+  },
+  "1008": {
+    "ID": 1008,
+    "Desc": "奖励8",
+    "Award": {
+      "0": {
+        "Type": "REWARD_WEAPONSKIN",
+        "SID": 10001,
+        "Num": 1
+      }
+    },
+    "Level": 40
+  }
+}

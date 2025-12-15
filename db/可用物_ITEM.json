@@ -31,7 +31,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9002,
@@ -48,7 +49,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -222,7 +224,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -396,7 +399,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -575,7 +579,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -749,7 +754,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9007,
@@ -766,7 +772,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -941,7 +948,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -1118,7 +1126,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -1349,7 +1358,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -1524,7 +1534,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9017,
@@ -1541,7 +1552,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "2": {
         "HitSkill": 9017,
@@ -1558,7 +1570,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -1735,7 +1748,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2010,7 +2024,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2184,7 +2199,8 @@
         "OnDownSkill": 9196,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9197,
@@ -2201,7 +2217,8 @@
         "OnDownSkill": 9196,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2380,7 +2397,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2557,7 +2575,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9199,
@@ -2574,7 +2593,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2795,7 +2815,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9482,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -2970,7 +2991,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -3144,7 +3166,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -3319,7 +3342,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -3492,7 +3516,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9483,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -3670,7 +3695,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -3847,7 +3873,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4030,7 +4057,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9212,
@@ -4047,7 +4075,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "2": {
         "HitSkill": 9212,
@@ -4064,7 +4093,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4240,7 +4270,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4416,7 +4447,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4592,7 +4624,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4736,6 +4769,191 @@
     "GuidanceEffect": 0,
     "InnerShowable": 1
   },
+  "1217": {
+    "ID": 0,
+    "Name": "王蛇",
+    "Shape": 1217,
+    "IconID": 1217,
+    "MaxCnt": 1,
+    "ItemType": 69636,
+    "SetMaxCnt": 0,
+    "Desc": "触发3次暴击后，下1次暴击会进行弹道散射，对目标周围8米范围内最近的3名敌人造成暴击伤害\n<sprite name=icon_wpskill>开启瞄准镜后，会暴露瞄准镜内敌人的弱点",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9217,
+        "HitSkillType": "TRIGGER_SINGLE",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9997,
+        "SecondaryHitSkillType": "",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "单发",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 160,
+        "AttDis": 300,
+        "UseDiffusion": 1
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4503,
+        "ReloadSkill": 1003,
+        "DualReloadSkill": 1004,
+        "LoadSkill": 0,
+        "FillTime": 200,
+        "MagazineCapacity": 12,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {},
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 0
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 1500
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 30000,
+    "AttSpeed": 235,
+    "CrazyEff": 35000,
+    "Trajectory": 100,
+    "ExplosionRange": 0.0,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "100",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "1",
+        "ShowMethod": 0
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "2.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0.8",
+        "ShowMethod": 1
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "10",
+        "ShowMethod": -1
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "30",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": -1
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "51%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1201,
+    "CanDoubleHold": 1,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/weapon/Action_Switchweapon_Light",
+        "WeaponFireSound": "Res/Sound/Weapon_1205_1p_Shot",
+        "SniperSound": "Res/SoundMA/AudioPrefab/Weapon/1217/wpn_1217_sight",
+        "TeammateFireSound": "",
+        "LeftHandEvent": "",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      5,
+      11,
+      17,
+      26
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 0,
+      "FillBullet": 0,
+      "TimeOut": 0
+    },
+    "AutoReload": 1,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 200,
+    "CtrlSensitivityRatio": 50,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {},
+    "ExAttr": {
+      "MaxTarget": {
+        "ExAttrMinValue": 0,
+        "ExAttrMaxValue": 10
+      },
+      "Enable": {
+        "ExAttrMinValue": 0,
+        "ExAttrMaxValue": 1
+      }
+    },
+    "RevertPFBulletInfo": {},
+    "ClientComp": 0,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
   "1302": {
     "ID": 0,
     "Name": "地狱",
@@ -4768,7 +4986,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -4944,7 +5163,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -5156,7 +5376,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -5331,7 +5552,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -5509,7 +5731,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -5556,7 +5779,7 @@
     "ShowInfo": {
       "0": {
         "Attr": 0,
-        "Value": "100",
+        "Value": "80",
         "ShowMethod": -1
       },
       "1": {
@@ -5685,7 +5908,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -5863,7 +6087,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6038,7 +6263,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6195,6 +6421,197 @@
     "GuidanceEffect": 0,
     "InnerShowable": 1
   },
+  "1314": {
+    "ID": 0,
+    "Name": "天机铳",
+    "Shape": 1314,
+    "IconID": 1314,
+    "MaxCnt": 1,
+    "ItemType": 69635,
+    "SetMaxCnt": 0,
+    "Desc": "每射击八次后将在多个效果中随机抽取并赋予至下八次射击上",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9314,
+        "HitSkillType": "TRIGGER_SINGLE",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 0,
+        "SecondaryHitSkillType": "",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 80,
+        "AttDis": 50,
+        "UseDiffusion": 0
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4504,
+        "ReloadSkill": 0,
+        "DualReloadSkill": 0,
+        "LoadSkill": 0,
+        "FillTime": 200,
+        "MagazineCapacity": 1,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {},
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 0
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 800
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 12500,
+    "AttSpeed": 120,
+    "CrazyEff": 20000,
+    "Trajectory": 900,
+    "ExplosionRange": 0.0,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "100",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "9",
+        "ShowMethod": 1
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "2.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0",
+        "ShowMethod": 0
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "10",
+        "ShowMethod": -1
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "30",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": -1
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "51%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1001,
+    "CanDoubleHold": 1,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/weapon/Action_Switchweapon_Normal",
+        "WeaponFireSound": "Res/Sound/Weapon/1302/Weapon_1302_1p_Shot",
+        "SniperSound": "",
+        "TeammateFireSound": "",
+        "LeftHandEvent": "",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      5,
+      6,
+      7,
+      10,
+      19,
+      26
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 0,
+      "FillBullet": 0,
+      "TimeOut": 0
+    },
+    "AutoReload": 1,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 300,
+    "CtrlSensitivityRatio": 50,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {},
+    "ExAttr": {
+      "StartUpControl": {
+        "ExAttrMinValue": 0,
+        "ExAttrMaxValue": 1
+      },
+      "BulletSize": {
+        "ExAttrMinValue": 15,
+        "ExAttrMaxValue": 30
+      },
+      "ExplodeControl": {
+        "ExAttrMinValue": 0,
+        "ExAttrMaxValue": 300
+      }
+    },
+    "RevertPFBulletInfo": {},
+    "ClientComp": 0,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
   "1401": {
     "ID": 0,
     "Name": "青铜虎炮",
@@ -6227,7 +6644,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9488,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6404,7 +6822,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6581,7 +7000,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9487,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6757,7 +7177,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9485,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -6931,7 +7352,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9489,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7107,7 +7529,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9486,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7284,7 +7707,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9484,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7461,7 +7885,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7638,7 +8063,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7812,7 +8238,8 @@
         "OnDownSkill": 9494,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -7990,7 +8417,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -8176,7 +8604,8 @@
         "OnDownSkill": 9490,
         "DownSkillType": "TRIGGER_CONTINUE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9415,
@@ -8193,7 +8622,8 @@
         "OnDownSkill": 9490,
         "DownSkillType": "TRIGGER_AUTOFIRE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -8375,7 +8805,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -8565,7 +8996,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -8742,7 +9174,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_AUTO",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -8922,7 +9355,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9100,7 +9534,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9276,7 +9711,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9451,7 +9887,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9634,7 +10071,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9810,7 +10248,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -9985,7 +10424,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9597,
@@ -10002,7 +10442,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "2": {
         "HitSkill": 9508,
@@ -10019,7 +10460,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -10198,7 +10640,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9509,
@@ -10215,7 +10658,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -10395,7 +10839,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -10572,7 +11017,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9481,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9512,
@@ -10589,7 +11035,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 9481,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -10770,7 +11217,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -10946,7 +11394,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9514,
@@ -10963,7 +11412,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -11112,6 +11562,202 @@
     "GuidanceEffect": 0,
     "InnerShowable": 1
   },
+  "1516": {
+    "ID": 0,
+    "Name": "碎珏",
+    "Shape": 1516,
+    "IconID": 1516,
+    "MaxCnt": 1,
+    "ItemType": 69637,
+    "SetMaxCnt": 0,
+    "Desc": "资源上限：$num。射击命中时积攒能量，能量充满后可发射追踪箭矢",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9516,
+        "HitSkillType": "TRIGGER_AUTO",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 4,
+        "ContCD": 8,
+        "SecondaryHitSkill": 9795,
+        "SecondaryHitSkillType": "TRIGGER_AUTO_CHARGE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 64
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 170,
+        "AttDis": 360,
+        "UseDiffusion": 0
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4502,
+        "ReloadSkill": 0,
+        "DualReloadSkill": 0,
+        "LoadSkill": 0,
+        "FillTime": 4,
+        "MagazineCapacity": 4,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {
+      "40": {
+        "ID": 40,
+        "HeatGunActionInfo": {},
+        "MagazinClipInfo": {
+          "4": {
+            "ID": 4,
+            "MagazinClipAttrInfo": {
+              "AttSpeed": 0,
+              "Accuracy": 0,
+              "Stability": 0,
+              "Trajectory": 0,
+              "ContinueTime": 0
+            }
+          }
+        }
+      }
+    },
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 300
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 1000
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 13500,
+    "AttSpeed": 260,
+    "CrazyEff": 35000,
+    "Trajectory": 100,
+    "ExplosionRange": 0.0,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "100",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "1",
+        "ShowMethod": 0
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "3.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0.5",
+        "ShowMethod": 0
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "8",
+        "ShowMethod": -1
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "160",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": 0
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "30%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1516,
+    "CanDoubleHold": 0,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/weapon/Action_Switchweapon_Bowgun",
+        "WeaponFireSound": "",
+        "SniperSound": "",
+        "TeammateFireSound": "",
+        "LeftHandEvent": "",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      5,
+      6,
+      10,
+      13,
+      18,
+      24,
+      25
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 0,
+      "FillBullet": 0,
+      "TimeOut": 0
+    },
+    "AutoReload": 1,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 400,
+    "CtrlSensitivityRatio": 50,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {},
+    "ExAttr": {},
+    "RevertPFBulletInfo": {},
+    "ClientComp": 0,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
   "1601": {
     "ID": 0,
     "Name": "摧妖",
@@ -11144,7 +11790,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9700,
@@ -11161,7 +11808,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -11339,7 +11987,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9695,
@@ -11356,7 +12005,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -11531,7 +12181,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9693,
@@ -11548,7 +12199,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "2": {
         "HitSkill": 9694,
@@ -11565,7 +12217,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -11742,7 +12395,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -11984,7 +12638,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_CONTINUE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9792,
@@ -12001,7 +12656,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -12180,7 +12836,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_XUANJI"
+        "WeaponOpType": "WEAPON_OP_XUANJI",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -12358,7 +13015,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "1": {
         "HitSkill": 9705,
@@ -12375,7 +13033,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "2": {
         "HitSkill": 9706,
@@ -12392,7 +13051,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       },
       "3": {
         "HitSkill": 9707,
@@ -12409,7 +13069,8 @@
         "OnDownSkill": 0,
         "DownSkillType": "TRIGGER_DOWN_SAVE",
         "InscriptionSkill": 0,
-        "WeaponOpType": "WEAPON_OP_NORMAL"
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
       }
     },
     "BulletFlyInfo": {
@@ -12550,6 +13211,225 @@
     "ExAttr": {},
     "RevertPFBulletInfo": {},
     "ClientComp": 0,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
+  "1709": {
+    "ID": 0,
+    "Name": "缚妖",
+    "Shape": 1709,
+    "IconID": 1709,
+    "MaxCnt": 1,
+    "ItemType": 69641,
+    "SetMaxCnt": 0,
+    "Desc": "射击命中后弹道会在至多3名敌人间传导，射击命中时敌人获得1层标记，造成元素异常时敌人获得2层标记（最高8层）\n<sprite name=icon_wpskill>引爆标记。标记层数越高，造成伤害越高，伤害次数越多",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9709,
+        "HitSkillType": "TRIGGER_AUTO",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9799,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "炎",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_CONTINUE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 1000
+      },
+      "1": {
+        "HitSkill": 9709,
+        "HitSkillType": "TRIGGER_AUTO",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9799,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "毒",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_CONTINUE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 1000
+      },
+      "2": {
+        "HitSkill": 9709,
+        "HitSkillType": "TRIGGER_AUTO",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9799,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "雷",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_CONTINUE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 1000
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 60,
+        "AttDis": 70,
+        "UseDiffusion": 1
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4503,
+        "ReloadSkill": 0,
+        "DualReloadSkill": 0,
+        "LoadSkill": 0,
+        "FillTime": 1,
+        "MagazineCapacity": 1,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {},
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 0
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 3000
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 8500,
+    "AttSpeed": 175,
+    "CrazyEff": 10000,
+    "Trajectory": 100,
+    "ExplosionRange": 0.0,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "200",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "1",
+        "ShowMethod": 0
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "2.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0.5",
+        "ShowMethod": 0
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "60",
+        "ShowMethod": 0
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "30",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": -1
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "51%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1601,
+    "CanDoubleHold": 0,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/Weapon/1601/Action_Switchweapon_1601",
+        "WeaponFireSound": "",
+        "SniperSound": "",
+        "TeammateFireSound": "",
+        "LeftHandEvent": "",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      4,
+      6,
+      10,
+      13,
+      1,
+      23
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 0,
+      "FillBullet": 0,
+      "TimeOut": 0
+    },
+    "AutoReload": 1,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 0,
+    "CtrlSensitivityRatio": 100,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {},
+    "ExAttr": {
+      "MaxTarget": {
+        "ExAttrMinValue": 4,
+        "ExAttrMaxValue": 7
+      }
+    },
+    "RevertPFBulletInfo": {},
+    "ClientComp": 1004,
     "Quality": null,
     "GuidanceEffect": 0,
     "InnerShowable": 1

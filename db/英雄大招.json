@@ -614,7 +614,7 @@
         "CoolingTime": 1500,
         "Radius": 5.0,
         "BulletType": 0,
-        "Duration": 200,
+        "Duration": 1600,
         "Atk": 60000,
         "ErrorRate": 3300.0
       }
@@ -695,9 +695,214 @@
     "MaxPFBullet": 0,
     "UsePFBullet": 0
   },
+  "1329": {
+    "ID": 0,
+    "Name": "怒罡化形",
+    "Desc": "气元不低于60点时，可消耗全部气元，进入【拳法姿态】并回复全部生命值。【拳法姿态】下免疫控制且可施放【招式】。可主动退出【拳法姿态】，消耗所有气元并回复全部生命值",
+    "SimpleDesc": "气元不低于60点时，<color=#E0C480>可消耗全部气元进入【拳法姿态】</color>，并能使用特殊【招式】。可主动退出【拳法姿态】",
+    "VideoPath": "Res/Video/1327",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2065,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 300,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 30000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      5327
+    ],
+    "CareerPerformSubType": 6,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1330": {
+    "ID": 0,
+    "Name": "#NT#基础式",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1327",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2065,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 30000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1331": {
+    "ID": 0,
+    "Name": "#NT#蓄力远程",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1327",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2065,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 4,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 30000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1332": {
+    "ID": 0,
+    "Name": "#NT#空中下砸",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1327",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1013,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2065,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 5,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 200,
+        "Atk": 30000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1333": {
+    "ID": 0,
+    "Name": "木灵召唤",
+    "Desc": "生成自然领域，在领域内<color=#E0C480>召唤1只【木灵】，并将领域范围内的1枚种子转化为【木灵】</color>",
+    "SimpleDesc": "生成自然领域，在领域内<color=#E0C480>召唤【木灵】并将种子转化为【木灵】。</color>【木灵】会自动攻击敌人并造成腐蚀伤害",
+    "VideoPath": "Res/Video/1326",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2063,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 800,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 1,
+        "Atk": 4000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [
+      12032,
+      8506
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1334": {
+    "ID": 0,
+    "Name": "#NT#无双",
+    "Desc": "#NT#描述",
+    "SimpleDesc": "#NT#描述",
+    "VideoPath": "Res/Video/1327",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 1036,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2065,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 100,
+        "Radius": 5.0,
+        "BulletType": 0,
+        "Duration": 2000,
+        "Atk": 30000,
+        "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [
+      1330,
+      1331,
+      1335,
+      1336,
+      1681,
+      1337,
+      1332
+    ],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
   "1335": {
     "ID": 0,
-    "Name": "#NT#连续拳",
+    "Name": "#NT#连续拳（废弃）",
     "Desc": "",
     "SimpleDesc": "#NT#描述",
     "VideoPath": "",
@@ -716,7 +921,7 @@
         "Radius": 5.0,
         "BulletType": 0,
         "Duration": 200,
-        "Atk": 60000,
+        "Atk": 30000,
         "ErrorRate": 3300.0
       }
     },
@@ -729,7 +934,7 @@
   },
   "1336": {
     "ID": 0,
-    "Name": "#NT#冲拳",
+    "Name": "#NT#进阶式",
     "Desc": "",
     "SimpleDesc": "",
     "VideoPath": "",
@@ -745,11 +950,43 @@
     "CommonProp": {
       "0": {
         "CoolingTime": 4,
-        "Radius": 5.0,
+        "Radius": 15.0,
         "BulletType": 0,
         "Duration": 200,
-        "Atk": 60000,
+        "Atk": 30000,
         "ErrorRate": 3300.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "1337": {
+    "ID": 0,
+    "Name": "迅影式",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 2023,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 15.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 30000,
+        "ErrorRate": 0.0
       }
     },
     "ExAddSkill": [],
@@ -1151,7 +1388,7 @@
     "Desc": "",
     "SimpleDesc": "",
     "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
+    "DamageType": "DAM_TYPE_CORRISION",
     "EatBullet": 0,
     "FobidType": 0,
     "SecondaryPerformCD": 0,
@@ -1167,7 +1404,7 @@
         "BulletType": 0,
         "Duration": 0,
         "Atk": 20000,
-        "ErrorRate": 0.0
+        "ErrorRate": 3000.0
       }
     },
     "ExAddSkill": [],
@@ -1183,7 +1420,39 @@
     "Desc": "",
     "SimpleDesc": "",
     "VideoPath": "",
-    "DamageType": "DAM_TYPE_NORMAL",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 100,
+        "Radius": 0.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7170": {
+    "ID": 0,
+    "Name": "#NT#园丁巨树普攻",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_CORRISION",
     "EatBullet": 0,
     "FobidType": 0,
     "SecondaryPerformCD": 0,
@@ -1195,11 +1464,107 @@
     "CommonProp": {
       "0": {
         "CoolingTime": 80,
-        "Radius": 0.0,
+        "Radius": 3.0,
         "BulletType": 0,
         "Duration": 0,
         "Atk": 20000,
-        "ErrorRate": 0.0
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7171": {
+    "ID": 0,
+    "Name": "#NT#园丁巨树近战攻击",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 80,
+        "Radius": 8.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7172": {
+    "ID": 0,
+    "Name": "#NT#园丁巨树立即普攻",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 100,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 3000.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
+  "7174": {
+    "ID": 0,
+    "Name": "#NT#园丁巨树立即近战",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_CORRISION",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 100,
+        "Radius": 8.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 20000,
+        "ErrorRate": 3000.0
       }
     },
     "ExAddSkill": [],
@@ -1305,6 +1670,38 @@
     "MaxPFBullet": 0,
     "UsePFBullet": 0
   },
+  "8506": {
+    "ID": 0,
+    "Name": "#园丁领域技能",
+    "Desc": "",
+    "SimpleDesc": "",
+    "VideoPath": "",
+    "DamageType": "DAM_TYPE_NORMAL",
+    "EatBullet": 0,
+    "FobidType": 0,
+    "SecondaryPerformCD": 0,
+    "AttackSpeedRatio": 0,
+    "IconID": 0,
+    "SyncPerformCnt": 0,
+    "PerformType": null,
+    "PassRule": [],
+    "CommonProp": {
+      "0": {
+        "CoolingTime": 0,
+        "Radius": 3.0,
+        "BulletType": 0,
+        "Duration": 0,
+        "Atk": 0,
+        "ErrorRate": 0.0
+      }
+    },
+    "ExAddSkill": [],
+    "CareerPerformSubType": 1,
+    "HurtTypeLst": null,
+    "CanHitFlaw": 0,
+    "MaxPFBullet": 0,
+    "UsePFBullet": 0
+  },
   "1306": {
     "ID": 0,
     "Name": "狂怒",
@@ -1396,210 +1793,6 @@
     },
     "ExAddSkill": [],
     "CareerPerformSubType": 6,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1329": {
-    "ID": 0,
-    "Name": "#NT#变身",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1013,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 1500,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 200,
-        "Atk": 60000,
-        "ErrorRate": 3300.0
-      }
-    },
-    "ExAddSkill": [
-      5327
-    ],
-    "CareerPerformSubType": 1,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1330": {
-    "ID": 0,
-    "Name": "#NT#左右勾拳",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1013,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 4,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 200,
-        "Atk": 60000,
-        "ErrorRate": 3300.0
-      }
-    },
-    "ExAddSkill": [],
-    "CareerPerformSubType": 1,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1331": {
-    "ID": 0,
-    "Name": "#NT#蓄力冲拳",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1013,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 4,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 200,
-        "Atk": 40000,
-        "ErrorRate": 3300.0
-      }
-    },
-    "ExAddSkill": [],
-    "CareerPerformSubType": 1,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1332": {
-    "ID": 0,
-    "Name": "#NT#大跳",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1013,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [
-      1044
-    ],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 4,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 200,
-        "Atk": 60000,
-        "ErrorRate": 3300.0
-      }
-    },
-    "ExAddSkill": [],
-    "CareerPerformSubType": 1,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1333": {
-    "ID": 0,
-    "Name": "#NT#荆棘花园",
-    "Desc": "#NT#在选定区域生成荆棘花园，生成2颗种子并造成持续伤害，范围内的植物攻速+50%，攻击范围+10m",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 0,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 2000,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 3,
-        "Atk": 4000,
-        "ErrorRate": 3000.0
-      }
-    },
-    "ExAddSkill": [],
-    "CareerPerformSubType": 1,
-    "HurtTypeLst": null,
-    "CanHitFlaw": 0,
-    "MaxPFBullet": 0,
-    "UsePFBullet": 0
-  },
-  "1334": {
-    "ID": 0,
-    "Name": "#NT#飞转",
-    "Desc": "#NT#描述",
-    "SimpleDesc": "#NT#描述",
-    "VideoPath": "Res/Video/1325",
-    "DamageType": "DAM_TYPE_NORMAL",
-    "EatBullet": 0,
-    "FobidType": 1013,
-    "SecondaryPerformCD": 0,
-    "AttackSpeedRatio": 0,
-    "IconID": 2023,
-    "SyncPerformCnt": 0,
-    "PerformType": null,
-    "PassRule": [
-      1044
-    ],
-    "CommonProp": {
-      "0": {
-        "CoolingTime": 1500,
-        "Radius": 5.0,
-        "BulletType": 0,
-        "Duration": 200,
-        "Atk": 60000,
-        "ErrorRate": 3300.0
-      }
-    },
-    "ExAddSkill": [
-      1330,
-      1331,
-      1332,
-      1335,
-      1336
-    ],
-    "CareerPerformSubType": 1,
     "HurtTypeLst": null,
     "CanHitFlaw": 0,
     "MaxPFBullet": 0,

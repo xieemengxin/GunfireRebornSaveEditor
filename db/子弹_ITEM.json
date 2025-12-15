@@ -799,9 +799,9 @@
   },
   "4519": {
     "ID": 0,
-    "Name": "浩克Q",
+    "Name": "云纹",
     "Shape": 0,
-    "IconID": 4518,
+    "IconID": 4524,
     "MaxCnt": 3,
     "ItemType": 0,
     "SetMaxCnt": 0,
@@ -856,9 +856,9 @@
   },
   "4520": {
     "ID": 0,
-    "Name": "园丁Q",
+    "Name": "灵种",
     "Shape": 0,
-    "IconID": 4518,
+    "IconID": 4523,
     "MaxCnt": 3,
     "ItemType": 0,
     "SetMaxCnt": 0,

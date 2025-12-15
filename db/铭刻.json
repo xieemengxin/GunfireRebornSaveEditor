@@ -2784,7 +2784,8 @@
     "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
-      1306
+      1306,
+      1315
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],
@@ -4709,7 +4710,8 @@
     "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
-      1310
+      1310,
+      1316
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],
@@ -5296,7 +5298,8 @@
       24
     ],
     "ExcludeWeapon": [
-      1704
+      1704,
+      1709
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [],
@@ -5322,7 +5325,8 @@
       24
     ],
     "ExcludeWeapon": [
-      1704
+      1704,
+      1709
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [],
@@ -5378,7 +5382,8 @@
       24
     ],
     "ExcludeWeapon": [
-      1704
+      1704,
+      1709
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [],
@@ -5483,7 +5488,8 @@
       24
     ],
     "ExcludeWeapon": [
-      1704
+      1704,
+      1709
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [],
@@ -5851,9 +5857,9 @@
   },
   "13107": {
     "Name": "老虎机专属一",
-    "Desc": "抽奖时将至少抽中两种奖项",
+    "Desc": "抽取效果时，至少获得两种效果",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1314
@@ -5868,9 +5874,9 @@
   },
   "13108": {
     "Name": "老虎机专属二",
-    "Desc": "各奖项效果增强：弹道数增加25%，最终伤害增加50%，爆炸半径+2m",
+    "Desc": "各效果将分别获得额外增强：弹道数额外增加25%、最终伤害额外增加50%、爆炸半径额外+2m",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1314
@@ -5887,7 +5893,7 @@
     "Name": "老虎机专属三",
     "Desc": "抽奖后进入持续3s的狂暴状态，期间射速增加75%（不可叠加）",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 0,
     "HurtType": "",
     "LimitWeapon": [
       1314
@@ -5902,9 +5908,9 @@
   },
   "13110": {
     "Name": "速射弓专属一",
-    "Desc": "武器技能每额外蓄力0.2s时，母箭会额外分裂1枚追踪箭矢（最多额外分裂5枚）",
+    "Desc": "武器技能可连续发射两波追踪箭矢",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1516
@@ -5919,9 +5925,9 @@
   },
   "13111": {
     "Name": "速射弓专属二",
-    "Desc": "每次射击有15%概率额外发射1枚追踪箭矢",
+    "Desc": "每次射击时，有10%几率额外发射3枚追踪箭矢",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1516
@@ -5936,9 +5942,9 @@
   },
   "13112": {
     "Name": "引爆法杖专属一",
-    "Desc": "武器造成的元素伤害不会被克制，每层标记被引爆都有50%概率多造成1次伤害",
+    "Desc": "武器造成的元素伤害不受元素克制影响，每层标记被引爆时，都有50%几率额外造成1次伤害",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1709
@@ -5953,9 +5959,9 @@
   },
   "13113": {
     "Name": "引爆法杖专属二",
-    "Desc": "射击3次后，下一次射击传导数+3，且必定造成元素异常",
+    "Desc": "射击3次后，下一次射击传导上限+3，且必定造成元素异常",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1709
@@ -5972,7 +5978,7 @@
     "Name": "机瞄手枪专属一",
     "Desc": "散射弹道数+3，散射范围增加100%",
     "ItemType": 4,
-    "Weight": 0,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1217
@@ -5987,12 +5993,46 @@
   },
   "13115": {
     "Name": "机瞄手枪专属二",
-    "Desc": "未开镜时也会显示敌人弱点，射击命中敌人后暴击倍率+0.6x（最高3.0x）持续5秒",
+    "Desc": "未开镜时也会暴露敌人弱点，射击命中敌人后暴击倍率+0.6x（最高3.0x）持续5秒",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1217
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13116": {
+    "Name": "速射弓专属三",
+    "Desc": "四连发全部命中时，射击速度增加10%，持续6秒（最高+50%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1516
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13117": {
+    "Name": "速射弓专属四（废弃）",
+    "Desc": "暴击时，额外恢复1.5点武器资源，暴击倍率+0.4x（最多+2x），持续5s",
     "ItemType": 4,
     "Weight": 0,
     "HurtType": "",
     "LimitWeapon": [
-      1217
+      1516
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],

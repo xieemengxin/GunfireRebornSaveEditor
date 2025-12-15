@@ -1,0 +1,152 @@
+﻿{
+  "1001": {
+    "SID": 1001,
+    "Name": "重掷",
+    "IconID": 50243,
+    "Desc": "选择一个已投掷的骰子，使其重新投掷",
+    "NotifyID": 9708,
+    "Cost": 45,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1003": {
+    "SID": 1003,
+    "Name": "加工",
+    "IconID": 50234,
+    "Desc": "选择一个已投掷的骰子，使其骰子点数增加1~4点，如果超过骰子最大点数则减去最大点数",
+    "NotifyID": 9709,
+    "Cost": 40,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1004": {
+    "SID": 1004,
+    "Name": "二选一",
+    "IconID": 50235,
+    "Desc": "骰子进行投掷时，可投掷出2个点数并将更大的点数最为最终结果",
+    "NotifyID": 9710,
+    "Cost": 0,
+    "IsPut": 0,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1005": {
+    "SID": 1005,
+    "Name": "复制",
+    "IconID": 50236,
+    "Desc": "选择一个骰子进行复制，获得一个尚未投掷的相同骰子",
+    "NotifyID": 9711,
+    "Cost": 60,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1006": {
+    "SID": 1006,
+    "Name": "数三",
+    "IconID": 50237,
+    "Desc": "骰子进行投掷时，点数为3和3的倍数的数字概率翻倍",
+    "NotifyID": 9709,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1009": {
+    "SID": 1009,
+    "Name": "合成",
+    "IconID": 50238,
+    "Desc": "选择3个已投掷的骰子进行合成，根据所选骰子的效果与品质生成新的骰子",
+    "NotifyID": 9707,
+    "Cost": 40,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1010": {
+    "SID": 1010,
+    "Name": "数字黑洞",
+    "IconID": 50244,
+    "Desc": "在1~6之间随机抽取一个点数X，本次投掷不会出现X、X+3、X+6",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1011": {
+    "SID": 1011,
+    "Name": "转换",
+    "IconID": 50239,
+    "Desc": "选择一个已投掷的骰子进行转换，从3个随机骰子中选择一个作为骰子效果，骰子的品质与点数不变",
+    "NotifyID": 0,
+    "Cost": 25,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1012": {
+    "SID": 1012,
+    "Name": "强化分解",
+    "IconID": 50240,
+    "Desc": "回收骰子时，有50%概率获得4点能量",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1013": {
+    "SID": 1013,
+    "Name": "拆分",
+    "IconID": 50245,
+    "Desc": "骰子进行投掷时，将骰子拆为N个6面骰，分别投掷6面骰并将投掷结果相加作为骰子的点数",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1014": {
+    "SID": 1014,
+    "Name": "观星",
+    "IconID": 50246,
+    "Desc": "使用后，下一个骰子自选包中的骰子都是已投掷的状态",
+    "NotifyID": 0,
+    "Cost": 80,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1015": {
+    "SID": 1015,
+    "Name": "充能增幅",
+    "IconID": 50247,
+    "Desc": "主动特殊道具充能加快50%",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1016": {
+    "SID": 1016,
+    "Name": "储存利息",
+    "IconID": 50248,
+    "Desc": "每拥有5点能量，切关时获得1点能量（最多获得5点）",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1017": {
+    "SID": 1017,
+    "Name": "幸运数字",
+    "IconID": 50249,
+    "Desc": "投掷结果为2或7或14时，骰子的点数随机增加1-4点",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1018": {
+    "SID": 1018,
+    "Name": "数三改",
+    "IconID": 50237,
+    "Desc": "骰子进行投掷时，点数为3和3的倍数的数字概率翻倍",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 0,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  }
+}
