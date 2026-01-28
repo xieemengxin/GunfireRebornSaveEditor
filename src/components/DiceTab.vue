@@ -213,8 +213,8 @@
             ref="diceTableRef"
             :data="diceAbilities"
             :table-height="400"
-            search-placeholder="搜索骰子名称或ID"
-            :search-fields="['name', 'id']"
+            search-placeholder="搜索骰子名称、ID 或描述"
+            :search-fields="['name', 'id', 'desc']"
             @row-click="addDice"
           >
             <template #columns>
@@ -433,7 +433,7 @@
 </template>
 
 <script>
-import { ref, reactive, onMounted, inject, watch } from 'vue'
+import { ref, reactive, onMounted, inject, watch, computed } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Delete, Document, CopyDocument, Download } from '@element-plus/icons-vue'
 import gameDataService from '@/services/gameData'
@@ -450,6 +450,15 @@ export default {
   },
   setup() {
     const globalHeroId = inject('globalHeroId', null)
+    const searchableDiceAbilities = computed(() => {
+      return diceAbilities.value.map(item => ({
+        ...item,
+        desc: [
+          ...(item.entryDescriptions ? Object.values(item.entryDescriptions) : []),
+          ...(item.tagLst || []).map(tag => formatTag(tag))
+        ].filter(Boolean).join('  ')
+      }))
+    })
 
     // 三个独立的表单
     const energyForm = reactive({
@@ -823,7 +832,7 @@ Master1.m_DiceCon.AddMaxAssemblyNum(iNum)
       slotCode,
       diceCode,
       selectedDiceList,
-      diceAbilities,
+      diceAbilities: searchableDiceAbilities,
       addDice,
       removeDice,
       clearAllDice,
