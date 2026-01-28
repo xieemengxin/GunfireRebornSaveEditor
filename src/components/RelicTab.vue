@@ -263,10 +263,17 @@ export default {
     
     // 根据品质筛选的秘券数据
     const relics = computed(() => {
-      if (!qualityFilter.value) {
-        return allRelics.value
-      }
-      return allRelics.value.filter(relic => relic.quality === qualityFilter.value)
+      return allRelics.value.map(relic => {
+        const descParts = []
+        if (relic.relicDescInfo) {
+          if (relic.relicDescInfo['1']?.Desc) descParts.push(relic.relicDescInfo['1'].Desc)
+          if (relic.relicDescInfo['2']?.Desc) descParts.push(relic.relicDescInfo['2'].Desc)
+        }
+        return {
+          ...relic,
+          desc: descParts.join(' | ')
+        }
+      })
     })
     
     
