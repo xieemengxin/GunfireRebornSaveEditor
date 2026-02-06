@@ -51,6 +51,19 @@
       "DelayDestory": -1
     }
   },
+  "2084": {
+    "SID": 0,
+    "Name": "魔化 右矛兵",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_HEROSIDE",
+    "Describe": "骁勇善战的长矛兵俑",
+    "IconID": 6004,
+    "DieInfo": {
+      "DieType": -1,
+      "DelayDie": -1,
+      "DelayDestory": -1
+    }
+  },
   "2086": {
     "SID": 0,
     "Name": "流寇火炬手",
@@ -348,6 +361,19 @@
       "DieType": -1,
       "DelayDie": -1,
       "DelayDestory": -1
+    }
+  },
+  "2423": {
+    "SID": 0,
+    "Name": "第六赛季硝石勇士",
+    "Quality": "PET_QUALITY_NORMAL",
+    "FightType": "PET_TYPE_HEROSIDE",
+    "Describe": "一往无前的硝石勇士",
+    "IconID": 6010,
+    "DieInfo": {
+      "DieType": 0,
+      "DelayDie": 0,
+      "DelayDestory": 0
     }
   }
 }

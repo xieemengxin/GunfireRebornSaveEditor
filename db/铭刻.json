@@ -799,7 +799,7 @@
   },
   "4835": {
     "Name": "连续命中",
-    "Desc": "每命中一个敌人，武器伤害增加10%（最高200%，未命中时重置）",
+    "Desc": "每有一发弹道命中敌人，武器伤害增加10%（最高200%，未命中时重置）",
     "ItemType": 2,
     "Weight": 8,
     "HurtType": "",
@@ -1764,7 +1764,7 @@
   },
   "4874": {
     "Name": "元素增强",
-    "Desc": "每命中一个敌人，武器的元素异常几率增加其自带元素异常几率的50%（最高为其自带元素异常几率的500%，武器造成元素异常后重置）",
+    "Desc": "每有一发弹道命中敌人，武器的元素异常几率增加其自带元素异常几率的50%（最高为其自带元素异常几率的500%，武器造成元素异常后重置）",
     "ItemType": 2,
     "Weight": 10,
     "HurtType": "",
@@ -1870,7 +1870,9 @@
       1302,
       1513,
       1804,
-      1205
+      1205,
+      1315,
+      1316
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],
@@ -1921,7 +1923,8 @@
     "LimitWeaponType": [],
     "ExcludeWeapon": [
       1303,
-      1107
+      1107,
+      1020
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [
@@ -2140,7 +2143,7 @@
   },
   "4891": {
     "Name": "幸运叠加",
-    "Desc": "每命中一个敌人，3秒内幸运一击几率+10%（最高150%）",
+    "Desc": "每有一发弹道命中敌人，3秒内幸运一击几率+10%（最高150%）",
     "ItemType": 4,
     "Weight": 8,
     "HurtType": "",
@@ -2284,7 +2287,8 @@
     "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
-      1503
+      1503,
+      1517
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],
@@ -3284,12 +3288,13 @@
     "AnyOfWeaponType": []
   },
   "4945": {
-    "Name": "巨弩",
-    "Desc": "命中流血效果的敌人时，造成的最终伤害提高50%",
+    "Name": "棱刺专属1",
+    "Desc": "扩散流血范围+4米。暴击命中敌人时，扩散范围内的敌人若处于流血状态，则立即造成3次流血伤害",
     "ItemType": 4,
     "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
+      1812,
       1507
     ],
     "LimitWeaponType": [],
@@ -3301,12 +3306,13 @@
     "AnyOfWeaponType": []
   },
   "4946": {
-    "Name": "巨弩",
-    "Desc": "命中的敌人越远，流血效果造成的伤害越高",
+    "Name": "棱刺专属2",
+    "Desc": "暴击命中时扩散2次流血。流血伤害提高50%",
     "ItemType": 4,
     "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
+      1812,
       1507
     ],
     "LimitWeaponType": [],
@@ -3586,7 +3592,7 @@
   },
   "4961": {
     "Name": "飞斧",
-    "Desc": "星辉在地面的持续时间+5秒，拾取时每剩余1秒，下次武器攻击的基础伤害增加15%",
+    "Desc": "暴击时有50%概率额外掉落1枚星辉。拾取星辉后，星辉会弹向掉落星辉的敌人或最近的敌人，造成暴击伤害",
     "ItemType": 4,
     "Weight": 10,
     "HurtType": "",
@@ -3603,7 +3609,7 @@
   },
   "4962": {
     "Name": "飞斧",
-    "Desc": "拾取星辉后获得的强化效果不再随时间消失，每拾取1个星辉，暴击倍率+0.1x（最多+2x)",
+    "Desc": "星辉强化的持续时间+4秒，每拾取1个星辉，暴击倍率+0.8x（最高+4x)",
     "ItemType": 4,
     "Weight": 10,
     "HurtType": "",
@@ -4070,7 +4076,8 @@
       20
     ],
     "ExcludeWeapon": [
-      1606
+      1606,
+      1608
     ],
     "ExcludeWeaponType": [],
     "DetailLabel": [
@@ -5204,7 +5211,8 @@
       1508,
       1601,
       1417,
-      1418
+      1418,
+      1420
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],
@@ -5806,9 +5814,9 @@
   },
   "13104": {
     "Name": "双发步枪专属一",
-    "Desc": "暴击时，当次存储伤害增加25%",
+    "Desc": "暴击时，暴击倍率+0.1x，持续5秒。暴击倍率每有1x，储存伤害比例增加5%",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1020
@@ -5822,10 +5830,10 @@
     "AnyOfWeaponType": []
   },
   "13105": {
-    "Name": "双发步枪专属二",
+    "Name": "双发步枪专属二（已废弃）",
     "Desc": "强化射击击杀敌人时，若存储伤害大于敌人血量，则多余的存储伤害弹射至场上的一名随机敌人",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 0,
     "HurtType": "",
     "LimitWeapon": [
       1020
@@ -5840,9 +5848,9 @@
   },
   "13106": {
     "Name": "双发步枪专属三",
-    "Desc": "强化射击门槛降低至四次射击",
+    "Desc": "射击时将储存当次伤害的100%。强力射击所需次数降低为4",
     "ItemType": 4,
-    "Weight": 20,
+    "Weight": 10,
     "HurtType": "",
     "LimitWeapon": [
       1020
@@ -6033,6 +6041,144 @@
     "HurtType": "",
     "LimitWeapon": [
       1516
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13118": {
+    "Name": "#NT#迭代棱刺专属铭刻",
+    "Desc": "结算次数+2，且流血状态持续时长+3.5s",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [
+      1812
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13121": {
+    "Name": "凌云专属1",
+    "Desc": "攻击命中敌人后，攻击速度增加6%，持续10秒（最多30%，处于强化状态时最多60%）。",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1608
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13122": {
+    "Name": "凌云专属2",
+    "Desc": "攻击可以挥砍出射程更远的剑气",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1608
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13123": {
+    "Name": "#NT#迭代狂猎专属1",
+    "Desc": "射击命中时即可触发换弹时间-50%。换弹后，幸运一击几率+50%，持续5秒，（最高+150%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1315,
+      1306
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13124": {
+    "Name": "#NT#迭代狂猎专属2",
+    "Desc": "当次射击每有2发弹道命中敌人,下次射击的弹道数+1（最高+8）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1315,
+      1306
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13125": {
+    "Name": "#NT#迭代藏拙专属1(废弃)",
+    "Desc": "命中弱点时有50%概率额外产出1枚星辉。拾取星辉后，星辉会弹向产出星辉的敌人或是最近的敌人，造成暴击伤害",
+    "ItemType": 4,
+    "Weight": 0,
+    "HurtType": "",
+    "LimitWeapon": [],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13126": {
+    "Name": "#NT#迭代苍鹰专属1",
+    "Desc": "蓄力时间减少40%。随蓄力程度获得幸运一击几率加成（最高100%）",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1517,
+      1503
+    ],
+    "LimitWeaponType": [],
+    "ExcludeWeapon": [],
+    "ExcludeWeaponType": [],
+    "DetailLabel": [],
+    "WeaponAddAttrInfo": {},
+    "ExcludeInscription": [],
+    "AnyOfWeaponType": []
+  },
+  "13127": {
+    "Name": "#NT#迭代苍鹰专属2",
+    "Desc": "若满蓄力后的射击造成暴击，则接下来的5次射击固定拥有满蓄力效果",
+    "ItemType": 4,
+    "Weight": 10,
+    "HurtType": "",
+    "LimitWeapon": [
+      1517,
+      1503
     ],
     "LimitWeaponType": [],
     "ExcludeWeapon": [],

@@ -83,7 +83,7 @@
     "SID": 1012,
     "Name": "强化分解",
     "IconID": 50240,
-    "Desc": "回收骰子时，有50%概率获得4点能量",
+    "Desc": "回收骰子时，有50%概率获得4点鸿运砂",
     "NotifyID": 0,
     "Cost": 0,
     "IsPut": 1,
@@ -113,7 +113,7 @@
     "SID": 1015,
     "Name": "充能增幅",
     "IconID": 50247,
-    "Desc": "主动特殊道具充能加快50%",
+    "Desc": "主动改运灵宝充能加快50%",
     "NotifyID": 0,
     "Cost": 0,
     "IsPut": 1,
@@ -123,7 +123,7 @@
     "SID": 1016,
     "Name": "储存利息",
     "IconID": 50248,
-    "Desc": "每拥有5点能量，切关时获得1点能量（最多获得5点）",
+    "Desc": "每拥有5点鸿运砂，切关时获得1点鸿运砂（最多获得5点）",
     "NotifyID": 0,
     "Cost": 0,
     "IsPut": 1,
@@ -147,6 +147,66 @@
     "NotifyID": 0,
     "Cost": 0,
     "IsPut": 0,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1019": {
+    "SID": 1019,
+    "Name": "商店会员",
+    "IconID": 50253,
+    "Desc": "鸿运商人商品刷新无次数限制，且出售骰子数量提升至8个。初始刷新无消耗，每刷新3次，鸿运砂消耗+n（n等于关卡幕数，最大为3）",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1020": {
+    "SID": 1020,
+    "Name": "快速启动",
+    "IconID": 50254,
+    "Desc": "提前解锁一个骰子槽位，额外获得15点初始鸿运砂。一幕首领关的鸿运商人将出售可购买1次的传说骰子自选包",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1021": {
+    "SID": 1021,
+    "Name": "额外槽位",
+    "IconID": 50255,
+    "Desc": "额外增加一个初始槽位，骰子投掷出现最大点数的几率大幅降低",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1022": {
+    "SID": 1022,
+    "Name": "锚定",
+    "IconID": 50256,
+    "Desc": "记录上一次非【锚定】影响时投掷的骰子点数。使用后，下次投掷的骰子点数必定大于记录的点数-3。使用后重置点数记录",
+    "NotifyID": 0,
+    "Cost": 60,
+    "IsPut": 1,
+    "ItemType": "S6_SPITEM_ACTIVE"
+  },
+  "1023": {
+    "SID": 1023,
+    "Name": "双生灵宝（主动）",
+    "IconID": 50257,
+    "Desc": "可以额外携带一个主动改运灵宝。主动改运灵宝的充能要求增加20%",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
+    "ItemType": "S6_SPTEIM_PASSIVE"
+  },
+  "1024": {
+    "SID": 1024,
+    "Name": "双生灵宝（被动）",
+    "IconID": 50258,
+    "Desc": "可以额外携带两个被动改运灵宝，但无法携带主动改运灵宝",
+    "NotifyID": 0,
+    "Cost": 0,
+    "IsPut": 1,
     "ItemType": "S6_SPTEIM_PASSIVE"
   }
 }

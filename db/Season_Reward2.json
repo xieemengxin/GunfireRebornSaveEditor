@@ -1,0 +1,912 @@
+﻿{
+  "3": {
+    "1001": {
+      "ID": 1001,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1059,
+          "Num": 1
+        }
+      },
+      "Level": 5,
+      "isRepeat": 0
+    },
+    "1002": {
+      "ID": 1002,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2026,
+          "Num": 1
+        }
+      },
+      "Level": 10,
+      "isRepeat": 0
+    },
+    "1003": {
+      "ID": 1003,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10004,
+          "Num": 1
+        }
+      },
+      "Level": 15,
+      "isRepeat": 0
+    },
+    "1004": {
+      "ID": 1004,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1060,
+          "Num": 1
+        }
+      },
+      "Level": 20,
+      "isRepeat": 0
+    },
+    "1005": {
+      "ID": 1005,
+      "Award": {
+        "0": {
+          "Type": "REWARD_ACTION",
+          "SID": 10003,
+          "Num": 1
+        }
+      },
+      "Level": 30,
+      "isRepeat": 0
+    },
+    "1006": {
+      "ID": 1006,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2027,
+          "Num": 1
+        }
+      },
+      "Level": 35,
+      "isRepeat": 0
+    },
+    "1007": {
+      "ID": 1007,
+      "Award": {
+        "0": {
+          "Type": "REWARD_FRAME",
+          "SID": 1017,
+          "Num": 1
+        }
+      },
+      "Level": 40,
+      "isRepeat": 0
+    },
+    "1008": {
+      "ID": 1008,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10005,
+          "Num": 1
+        }
+      },
+      "Level": 50,
+      "isRepeat": 0
+    },
+    "1009": {
+      "ID": 1009,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 51,
+      "isRepeat": 1
+    },
+    "1010": {
+      "ID": 1010,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 52,
+      "isRepeat": 1
+    },
+    "1011": {
+      "ID": 1011,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 53,
+      "isRepeat": 1
+    },
+    "1012": {
+      "ID": 1012,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 54,
+      "isRepeat": 1
+    },
+    "1013": {
+      "ID": 1013,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 100
+        }
+      },
+      "Level": 55,
+      "isRepeat": 1
+    },
+    "1014": {
+      "ID": 1014,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 45,
+      "isRepeat": 0
+    },
+    "1015": {
+      "ID": 1015,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 25,
+      "isRepeat": 0
+    }
+  },
+  "4": {
+    "1001": {
+      "ID": 1001,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1061,
+          "Num": 1
+        }
+      },
+      "Level": 5,
+      "isRepeat": 0
+    },
+    "1002": {
+      "ID": 1002,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2028,
+          "Num": 1
+        }
+      },
+      "Level": 10,
+      "isRepeat": 0
+    },
+    "1003": {
+      "ID": 1003,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10006,
+          "Num": 1
+        }
+      },
+      "Level": 15,
+      "isRepeat": 0
+    },
+    "1004": {
+      "ID": 1004,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1062,
+          "Num": 1
+        }
+      },
+      "Level": 20,
+      "isRepeat": 0
+    },
+    "1005": {
+      "ID": 1005,
+      "Award": {
+        "0": {
+          "Type": "REWARD_ACTION",
+          "SID": 10004,
+          "Num": 1
+        }
+      },
+      "Level": 30,
+      "isRepeat": 0
+    },
+    "1006": {
+      "ID": 1006,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2029,
+          "Num": 1
+        }
+      },
+      "Level": 35,
+      "isRepeat": 0
+    },
+    "1007": {
+      "ID": 1007,
+      "Award": {
+        "0": {
+          "Type": "REWARD_FRAME",
+          "SID": 1020,
+          "Num": 1
+        }
+      },
+      "Level": 40,
+      "isRepeat": 0
+    },
+    "1008": {
+      "ID": 1008,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10007,
+          "Num": 1
+        }
+      },
+      "Level": 50,
+      "isRepeat": 0
+    },
+    "1009": {
+      "ID": 1009,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 51,
+      "isRepeat": 1
+    },
+    "1010": {
+      "ID": 1010,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 52,
+      "isRepeat": 1
+    },
+    "1011": {
+      "ID": 1011,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 53,
+      "isRepeat": 1
+    },
+    "1012": {
+      "ID": 1012,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 54,
+      "isRepeat": 1
+    },
+    "1013": {
+      "ID": 1013,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 100
+        }
+      },
+      "Level": 55,
+      "isRepeat": 1
+    },
+    "1014": {
+      "ID": 1014,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 45,
+      "isRepeat": 0
+    },
+    "1015": {
+      "ID": 1015,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 25,
+      "isRepeat": 0
+    }
+  },
+  "5": {
+    "1001": {
+      "ID": 1001,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1063,
+          "Num": 1
+        }
+      },
+      "Level": 5,
+      "isRepeat": 0
+    },
+    "1002": {
+      "ID": 1002,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2030,
+          "Num": 1
+        }
+      },
+      "Level": 15,
+      "isRepeat": 0
+    },
+    "1003": {
+      "ID": 1003,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10008,
+          "Num": 1
+        }
+      },
+      "Level": 25,
+      "isRepeat": 0
+    },
+    "1004": {
+      "ID": 1004,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1064,
+          "Num": 1
+        }
+      },
+      "Level": 45,
+      "isRepeat": 0
+    },
+    "1005": {
+      "ID": 1005,
+      "Award": {
+        "0": {
+          "Type": "REWARD_ACTION",
+          "SID": 10005,
+          "Num": 1
+        }
+      },
+      "Level": 35,
+      "isRepeat": 0
+    },
+    "1006": {
+      "ID": 1006,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2031,
+          "Num": 1
+        }
+      },
+      "Level": 30,
+      "isRepeat": 0
+    },
+    "1007": {
+      "ID": 1007,
+      "Award": {
+        "0": {
+          "Type": "REWARD_FRAME",
+          "SID": 1021,
+          "Num": 1
+        }
+      },
+      "Level": 40,
+      "isRepeat": 0
+    },
+    "1008": {
+      "ID": 1008,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10009,
+          "Num": 1
+        }
+      },
+      "Level": 50,
+      "isRepeat": 0
+    },
+    "1009": {
+      "ID": 1009,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 51,
+      "isRepeat": 1
+    },
+    "1010": {
+      "ID": 1010,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 52,
+      "isRepeat": 1
+    },
+    "1011": {
+      "ID": 1011,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 53,
+      "isRepeat": 1
+    },
+    "1012": {
+      "ID": 1012,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 54,
+      "isRepeat": 1
+    },
+    "1013": {
+      "ID": 1013,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 100
+        }
+      },
+      "Level": 55,
+      "isRepeat": 1
+    },
+    "1014": {
+      "ID": 1014,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 10,
+      "isRepeat": 0
+    },
+    "1015": {
+      "ID": 1015,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 20,
+      "isRepeat": 0
+    }
+  },
+  "6": {
+    "1001": {
+      "ID": 1001,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 5,
+      "isRepeat": 0
+    },
+    "1002": {
+      "ID": 1002,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2035,
+          "Num": 1
+        }
+      },
+      "Level": 15,
+      "isRepeat": 0
+    },
+    "1003": {
+      "ID": 1003,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10010,
+          "Num": 1
+        }
+      },
+      "Level": 25,
+      "isRepeat": 0
+    },
+    "1004": {
+      "ID": 1004,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1072,
+          "Num": 1
+        }
+      },
+      "Level": 45,
+      "isRepeat": 0
+    },
+    "1005": {
+      "ID": 1005,
+      "Award": {
+        "0": {
+          "Type": "REWARD_ACTION",
+          "SID": 10006,
+          "Num": 1
+        }
+      },
+      "Level": 35,
+      "isRepeat": 0
+    },
+    "1006": {
+      "ID": 1006,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2034,
+          "Num": 1
+        }
+      },
+      "Level": 30,
+      "isRepeat": 0
+    },
+    "1007": {
+      "ID": 1007,
+      "Award": {
+        "0": {
+          "Type": "REWARD_FRAME",
+          "SID": 1022,
+          "Num": 1
+        }
+      },
+      "Level": 40,
+      "isRepeat": 0
+    },
+    "1008": {
+      "ID": 1008,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10011,
+          "Num": 1
+        }
+      },
+      "Level": 50,
+      "isRepeat": 0
+    },
+    "1009": {
+      "ID": 1009,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 51,
+      "isRepeat": 1
+    },
+    "1010": {
+      "ID": 1010,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 52,
+      "isRepeat": 1
+    },
+    "1011": {
+      "ID": 1011,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 53,
+      "isRepeat": 1
+    },
+    "1012": {
+      "ID": 1012,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 54,
+      "isRepeat": 1
+    },
+    "1013": {
+      "ID": 1013,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 100
+        }
+      },
+      "Level": 55,
+      "isRepeat": 1
+    },
+    "1014": {
+      "ID": 1014,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1071,
+          "Num": 1
+        }
+      },
+      "Level": 10,
+      "isRepeat": 0
+    },
+    "1015": {
+      "ID": 1015,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 20,
+      "isRepeat": 0
+    }
+  },
+  "7": {
+    "1001": {
+      "ID": 1001,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 500
+        }
+      },
+      "Level": 5,
+      "isRepeat": 0
+    },
+    "1002": {
+      "ID": 1002,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2050,
+          "Num": 1
+        }
+      },
+      "Level": 15,
+      "isRepeat": 0
+    },
+    "1003": {
+      "ID": 1003,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10012,
+          "Num": 1
+        }
+      },
+      "Level": 25,
+      "isRepeat": 0
+    },
+    "1004": {
+      "ID": 1004,
+      "Award": {
+        "0": {
+          "Type": "REWARD_SEASONPACKET",
+          "SID": 1002,
+          "Num": 1
+        }
+      },
+      "Level": 45,
+      "isRepeat": 0
+    },
+    "1005": {
+      "ID": 1005,
+      "Award": {
+        "0": {
+          "Type": "REWARD_SEASONPACKET",
+          "SID": 1001,
+          "Num": 1
+        }
+      },
+      "Level": 35,
+      "isRepeat": 0
+    },
+    "1006": {
+      "ID": 1006,
+      "Award": {
+        "0": {
+          "Type": "REWARD_AVATAR",
+          "SID": 2051,
+          "Num": 1
+        }
+      },
+      "Level": 30,
+      "isRepeat": 0
+    },
+    "1007": {
+      "ID": 1007,
+      "Award": {
+        "0": {
+          "Type": "REWARD_FRAME",
+          "SID": 1025,
+          "Num": 1
+        }
+      },
+      "Level": 40,
+      "isRepeat": 0
+    },
+    "1008": {
+      "ID": 1008,
+      "Award": {
+        "0": {
+          "Type": "REWARD_WEAPONSKIN",
+          "SID": 10013,
+          "Num": 1
+        }
+      },
+      "Level": 50,
+      "isRepeat": 0
+    },
+    "1009": {
+      "ID": 1009,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 51,
+      "isRepeat": 1
+    },
+    "1010": {
+      "ID": 1010,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 52,
+      "isRepeat": 1
+    },
+    "1011": {
+      "ID": 1011,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 53,
+      "isRepeat": 1
+    },
+    "1012": {
+      "ID": 1012,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 50
+        }
+      },
+      "Level": 54,
+      "isRepeat": 1
+    },
+    "1013": {
+      "ID": 1013,
+      "Award": {
+        "0": {
+          "Type": "REWARD_GSCASH",
+          "SID": 0,
+          "Num": 100
+        }
+      },
+      "Level": 55,
+      "isRepeat": 1
+    },
+    "1014": {
+      "ID": 1014,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1107,
+          "Num": 1
+        }
+      },
+      "Level": 10,
+      "isRepeat": 0
+    },
+    "1015": {
+      "ID": 1015,
+      "Award": {
+        "0": {
+          "Type": "REWARD_EMOTION",
+          "SID": 1108,
+          "Num": 1
+        }
+      },
+      "Level": 20,
+      "isRepeat": 0
+    }
+  }
+}

@@ -175,7 +175,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -350,7 +351,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -530,7 +532,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -705,7 +708,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -899,7 +903,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -1077,7 +1082,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -1309,7 +1315,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -1485,7 +1492,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -1697,7 +1705,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -1708,6 +1717,202 @@
     "SkillAutoAttackInfo": {},
     "ExInfo": {
       "AutoStartUpControl": 12000
+    },
+    "ExAttr": {},
+    "RevertPFBulletInfo": {},
+    "ClientComp": 0,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
+  "1020": {
+    "ID": 0,
+    "Name": "彻幽",
+    "Shape": 1020,
+    "IconID": 1020,
+    "MaxCnt": 1,
+    "ItemType": 69633,
+    "SetMaxCnt": 0,
+    "Desc": "射击时储存当次伤害的50%。10次射击后，下次射击变为强力射击：消耗储存伤害，额外造成等量的真实伤害。若强力射击造成暴击，则对目标10米范围内的敌人均分此次射击伤害",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9020,
+        "HitSkillType": "TRIGGER_TWICE_SINGLE",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 2,
+        "ContCD": 12,
+        "SecondaryHitSkill": 9997,
+        "SecondaryHitSkillType": "",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "半自动",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      },
+      "1": {
+        "HitSkill": 9020,
+        "HitSkillType": "TRIGGER_TWICE_AUTO",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 2,
+        "ContCD": 12,
+        "SecondaryHitSkill": 9997,
+        "SecondaryHitSkillType": "",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "全自动",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 500,
+        "AttDis": 200,
+        "UseDiffusion": 1
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4502,
+        "ReloadSkill": 1031,
+        "DualReloadSkill": 1004,
+        "LoadSkill": 0,
+        "FillTime": 140,
+        "MagazineCapacity": 24,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {},
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 0
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 1000
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 12000,
+    "AttSpeed": 250,
+    "CrazyEff": 35000,
+    "Trajectory": 100,
+    "ExplosionRange": 0.0,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "100",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "1",
+        "ShowMethod": 0
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "2.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0.5",
+        "ShowMethod": 0
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "10",
+        "ShowMethod": -1
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "30",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": -1
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "51%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1001,
+    "CanDoubleHold": 1,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/weapon/Action_Switchweapon_Normal",
+        "WeaponFireSound": "",
+        "SniperSound": "Res/SoundMA/AudioPrefab/Weapon/1020/wpn_1020_aim",
+        "TeammateFireSound": "",
+        "LeftHandEvent": "",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      5,
+      11,
+      16
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 0,
+      "FillBullet": 0,
+      "TimeOut": 0,
+      "AttModes": null
+    },
+    "AutoReload": 1,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 400,
+    "CtrlSensitivityRatio": 50,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {
+      "EnhanceFire": 120
     },
     "ExAttr": {},
     "RevertPFBulletInfo": {},
@@ -1975,7 +2180,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -2150,7 +2356,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -2348,7 +2555,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 30
+      "TimeOut": 30,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -2526,7 +2734,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -2766,7 +2975,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -2942,7 +3152,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3117,7 +3328,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3293,7 +3505,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3467,7 +3680,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3646,7 +3860,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3824,7 +4039,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -3999,7 +4215,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -4221,7 +4438,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -4398,7 +4616,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 0,
     "AutoAttackInfo": {},
@@ -4575,7 +4794,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -4600,7 +4820,7 @@
     "MaxCnt": 1,
     "ItemType": 69637,
     "SetMaxCnt": 0,
-    "Desc": "造成暴击后会掉落1个星辉，拾取后下次攻击必定暴击且暴击倍率更高",
+    "Desc": "暴击后掉落1个星辉，拾取后获得星辉强化：攻击必定暴击，命中后对周围一定范围内的敌人造成暴击伤害。星辉强化层数越高，射击速度越快、暴击倍率越高",
     "CanAdsorb": 0,
     "AdsorbRange": 1,
     "DropModelID": 0,
@@ -4663,7 +4883,7 @@
     "Stability": 0,
     "AttDamage": 33000,
     "AttSpeed": 100,
-    "CrazyEff": 40000,
+    "CrazyEff": 35000,
     "Trajectory": 100,
     "ExplosionRange": 0.0,
     "HoldTime": 0.0,
@@ -4752,7 +4972,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -4928,7 +5149,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -5114,7 +5336,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -5327,7 +5550,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -5503,7 +5727,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -5682,7 +5907,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -5707,7 +5933,7 @@
     "MaxCnt": 1,
     "ItemType": 69635,
     "SetMaxCnt": 0,
-    "Desc": "按下和松开开火键时都会射击",
+    "Desc": "按下和松开开火键时都会射击。击败敌人或同一弹夹内有2发子弹命中敌人，下次换弹时间减少50%",
     "CanAdsorb": 0,
     "AdsorbRange": 1,
     "DropModelID": 0,
@@ -5745,7 +5971,7 @@
     "BulletInfo": {
       "0": {
         "BulletType": 4504,
-        "ReloadSkill": 1003,
+        "ReloadSkill": 1030,
         "DualReloadSkill": 1004,
         "LoadSkill": 0,
         "FillTime": 200,
@@ -5784,7 +6010,7 @@
       },
       "1": {
         "Attr": 12,
-        "Value": "12",
+        "Value": "18",
         "ShowMethod": 1
       },
       "2": {
@@ -5859,7 +6085,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6038,7 +6265,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6214,7 +6442,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6391,7 +6620,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6582,7 +6812,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6773,7 +7004,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -6951,7 +7183,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -7128,7 +7361,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -7303,7 +7537,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -7480,7 +7715,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -7658,7 +7894,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -7836,7 +8073,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8014,7 +8252,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8189,7 +8428,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8368,7 +8608,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8544,7 +8785,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8748,7 +8990,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -8934,7 +9177,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -9125,7 +9369,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -9301,7 +9546,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -9485,7 +9731,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -9662,7 +9909,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -9687,7 +9935,7 @@
     "MaxCnt": 1,
     "ItemType": 69637,
     "SetMaxCnt": 0,
-    "Desc": "蓄力后发射强力弩箭",
+    "Desc": "蓄力后发射强力弩箭。箭矢大小和暴击倍率随蓄力程度而增加",
     "CanAdsorb": 0,
     "AdsorbRange": 1,
     "DropModelID": 0,
@@ -9838,7 +10086,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10015,7 +10264,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10199,7 +10449,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10224,7 +10475,7 @@
     "MaxCnt": 1,
     "ItemType": 69637,
     "SetMaxCnt": 0,
-    "Desc": " 子弹可以穿透敌人并赋予流血效果，对敌人的生命值持续造成真实伤害",
+    "Desc": "子弹可以穿透敌人。射击造成伤害时对敌人赋予流血效果，持续造成真实伤害。暴击命中敌人时，对其周围8米范围内的其他敌人赋予流血效果，若其处于流血状态，立即造成3次流血伤害",
     "CanAdsorb": 0,
     "AdsorbRange": 1,
     "DropModelID": 0,
@@ -10254,7 +10505,7 @@
     },
     "BulletFlyInfo": {
       "0": {
-        "BulletSpeed": 200,
+        "BulletSpeed": 360,
         "AttDis": 360,
         "UseDiffusion": 0
       }
@@ -10375,7 +10626,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10591,7 +10843,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10790,7 +11043,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -10968,7 +11222,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -11168,7 +11423,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -11345,7 +11601,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -11545,7 +11802,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -11741,7 +11999,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -11938,7 +12197,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 150
+      "TimeOut": 150,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -12132,7 +12392,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 75
+      "TimeOut": 75,
+      "AttModes": []
     },
     "AutoReload": 0,
     "AutoAttackInfo": {},
@@ -12346,7 +12607,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 75
+      "TimeOut": 75,
+      "AttModes": []
     },
     "AutoReload": 0,
     "AutoAttackInfo": {},
@@ -12589,7 +12851,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -12602,6 +12865,260 @@
     "ExAttr": {},
     "RevertPFBulletInfo": {},
     "ClientComp": 1001,
+    "Quality": null,
+    "GuidanceEffect": 0,
+    "InnerShowable": 1
+  },
+  "1608": {
+    "ID": 0,
+    "Name": "凌云",
+    "Shape": 1608,
+    "IconID": 1608,
+    "MaxCnt": 1,
+    "ItemType": 69640,
+    "SetMaxCnt": 0,
+    "Desc": "快速斩击敌人，命中敌人或移动时会回复武器技能资源。\n<sprite name=icon_wpskill>资源上限：$num。能量蓄满后可进入强化状态，使攻击得到强化",
+    "CanAdsorb": 0,
+    "AdsorbRange": 1,
+    "DropModelID": 0,
+    "DropMusicEffect": null,
+    "TakeOutTime": 30,
+    "PutAwayTime": 10,
+    "DropDelay": 0,
+    "ItemSkillInfo": {
+      "0": {
+        "HitSkill": 9608,
+        "HitSkillType": "TRIGGER_DUALBLADES",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9690,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      },
+      "1": {
+        "HitSkill": 9609,
+        "HitSkillType": "TRIGGER_DUALBLADES",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9690,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      },
+      "2": {
+        "HitSkill": 9610,
+        "HitSkillType": "TRIGGER_DUALBLADES",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9690,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 0,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      },
+      "3": {
+        "HitSkill": 9611,
+        "HitSkillType": "TRIGGER_DUALBLADES",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9690,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      },
+      "4": {
+        "HitSkill": 9612,
+        "HitSkillType": "TRIGGER_DUALBLADES",
+        "DownForbidRule": 0,
+        "ContMaxCnt": 1,
+        "ContCD": 0,
+        "SecondaryHitSkill": 9690,
+        "SecondaryHitSkillType": "TRIGGER_SINGLE",
+        "SecondaryDownForbidRule": 0,
+        "SecondaryContMaxCnt": 1,
+        "SecondaryContCD": 0,
+        "TriggerName": "",
+        "OnDownSkill": 0,
+        "DownSkillType": "TRIGGER_DOWN_SAVE",
+        "InscriptionSkill": 0,
+        "WeaponOpType": "WEAPON_OP_NORMAL",
+        "ShootNumResetTime": 0
+      }
+    },
+    "BulletFlyInfo": {
+      "0": {
+        "BulletSpeed": 200,
+        "AttDis": 120,
+        "UseDiffusion": 1
+      }
+    },
+    "BulletInfo": {
+      "0": {
+        "BulletType": 4503,
+        "ReloadSkill": 0,
+        "DualReloadSkill": 0,
+        "LoadSkill": 0,
+        "FillTime": 1,
+        "MagazineCapacity": 1,
+        "MainBulletRule": 0,
+        "DeputyBulletRule": 0
+      }
+    },
+    "ContinueShootInfo": {},
+    "OpenSnipeInfo": {
+      "0": {
+        "AimingRate": 0
+      }
+    },
+    "ElementInfo": {
+      "0": {
+        "ElementType": 2048,
+        "DebuffProb": 3000
+      }
+    },
+    "Accuracy": 0,
+    "Stability": 0,
+    "AttDamage": 30000,
+    "AttSpeed": 180,
+    "CrazyEff": 20000,
+    "Trajectory": 100,
+    "ExplosionRange": 4.5,
+    "HoldTime": 0.0,
+    "WarningTime": 0.0,
+    "DefaultLock": 1,
+    "ShowInfo": {
+      "0": {
+        "Attr": 0,
+        "Value": "100",
+        "ShowMethod": -1
+      },
+      "1": {
+        "Attr": 12,
+        "Value": "1",
+        "ShowMethod": 0
+      },
+      "2": {
+        "Attr": 9,
+        "Value": "2.0x",
+        "ShowMethod": -1
+      },
+      "3": {
+        "Attr": 8,
+        "Value": "0.5",
+        "ShowMethod": 0
+      },
+      "4": {
+        "Attr": 1,
+        "Value": "10",
+        "ShowMethod": 0
+      },
+      "5": {
+        "Attr": 2,
+        "Value": "30",
+        "ShowMethod": -1
+      },
+      "6": {
+        "Attr": 6,
+        "Value": "150",
+        "ShowMethod": -1
+      },
+      "7": {
+        "Attr": 11,
+        "Value": "51%",
+        "ShowMethod": -1
+      },
+      "8": {
+        "Attr": 7,
+        "Value": "3.5",
+        "ShowMethod": 0
+      },
+      "9": {
+        "Attr": 10,
+        "Value": "100",
+        "ShowMethod": 0
+      }
+    },
+    "ShopInfo": {
+      "0": {
+        "ItemQuality": "QUALITY_TYPE_LOW"
+      }
+    },
+    "EffectPath": "Res/UI/War/Prefabs/Sight/other",
+    "WeaponType": 1603,
+    "CanDoubleHold": 0,
+    "WeaponMusic": {
+      "0": {
+        "DropMusicEffect": "Res/Sound/weapon/Pick_Weapon",
+        "SwitchWeapon": "Res/Sound/weapon/Action_Switchweapon_Sword",
+        "WeaponFireSound": "",
+        "SniperSound": "",
+        "TeammateFireSound": "Res/Sound/weapon/Weapon_1107_3p_Shot",
+        "LeftHandEvent": "Res/Sound/weapon/1107/Weapon_1107_1p_Shot_L",
+        "StandBySound": ""
+      }
+    },
+    "DetailLabel": [],
+    "CategoryLabel": [
+      5,
+      6,
+      10,
+      1,
+      20,
+      24
+    ],
+    "Showable": 1,
+    "AttAutoChange": {
+      "Open": 1,
+      "FillBullet": 1,
+      "TimeOut": 300,
+      "AttModes": [
+        123,
+        12453
+      ]
+    },
+    "AutoReload": 0,
+    "AutoAttackInfo": {},
+    "Dropable": 0,
+    "Focus": 1,
+    "CtrlRotateSpeed": 3,
+    "CtrlSensitivityRatio": 50,
+    "SkillAutoAttackInfo": {},
+    "ExInfo": {},
+    "ExAttr": {},
+    "RevertPFBulletInfo": {},
+    "ClientComp": 0,
     "Quality": null,
     "GuidanceEffect": 0,
     "InnerShowable": 1
@@ -12787,7 +13304,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 150
+      "TimeOut": 150,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -12966,7 +13484,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": null
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},
@@ -13198,7 +13717,8 @@
     "AttAutoChange": {
       "Open": 1,
       "FillBullet": 1,
-      "TimeOut": 150
+      "TimeOut": 150,
+      "AttModes": []
     },
     "AutoReload": 0,
     "AutoAttackInfo": {},
@@ -13223,7 +13743,7 @@
     "MaxCnt": 1,
     "ItemType": 69641,
     "SetMaxCnt": 0,
-    "Desc": "射击命中后弹道会在至多3名敌人间传导，射击命中时敌人获得1层标记，造成元素异常时敌人获得2层标记（最高8层）\n<sprite name=icon_wpskill>引爆标记。标记层数越高，造成伤害越高，伤害次数越多",
+    "Desc": "射击命中后弹道会在至多3名敌人间传导，射击命中时敌人获得1层标记，造成元素异常时敌人获得2层标记（最高8层）\n<sprite name=icon_wpskill>引爆标记。标记层数越高，造成伤害越高，伤害次数越多\n<sprite name=icon_wptype>火焰伤害|腐蚀伤害|雷电伤害",
     "CanAdsorb": 0,
     "AdsorbRange": 1,
     "DropModelID": 0,
@@ -13412,7 +13932,8 @@
     "AttAutoChange": {
       "Open": 0,
       "FillBullet": 0,
-      "TimeOut": 0
+      "TimeOut": 0,
+      "AttModes": []
     },
     "AutoReload": 1,
     "AutoAttackInfo": {},

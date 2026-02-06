@@ -1345,5 +1345,84 @@
     "Showable": 0,
     "CanGSCashUnlock": 0,
     "GSCashConsume": 0
+  },
+  "222": {
+    "Name": "#NT#天袭",
+    "ID": 0,
+    "Career": 120,
+    "Shape": 1001,
+    "HeroGradeInfo": {
+      "1": {
+        "HeroGradepfID": 6931,
+        "CostNeed": 700,
+        "LevelNeed": 2
+      },
+      "2": {
+        "HeroGradepfID": 6932,
+        "CostNeed": 1300,
+        "LevelNeed": 6
+      },
+      "3": {
+        "HeroGradepfID": 6933,
+        "CostNeed": 1900,
+        "LevelNeed": 10
+      },
+      "4": {
+        "HeroGradepfID": 6934,
+        "CostNeed": 2500,
+        "LevelNeed": 14
+      },
+      "5": {
+        "HeroGradepfID": 6935,
+        "CostNeed": 3100,
+        "LevelNeed": 18
+      }
+    },
+    "Skill": {
+      "Career": 1340,
+      "Throw": 1441,
+      "": 1310
+    },
+    "BaseAttr": {
+      "Hp": 500.0,
+      "Shield": 7000.0,
+      "ShieldRate": 10.0,
+      "ShieldInterval": 300.0,
+      "MoveSpeed": 650.0,
+      "Armor": 0.0
+    },
+    "DefendTrend": 1,
+    "BigIconPath": "",
+    "HeroBrief": "谙于方术，精于元素\n神秘的灵界来客。深谙方术的太子，可以使用源力法球困锁并静止敌人的动作。深埋的身世，让太子更善于使用各种元素，并巧妙地结合出非凡的威力。",
+    "TalentIconInfo": {
+      "1": {
+        "IconID": 3021,
+        "TypeName": "<color=#e14e0d>元素",
+        "Desc": "<color=#e14e0d>强化元素伤害</color=#e14e0d>",
+        "TalentDesc": "<color=#e14e0d>强化元素伤害</color=#e14e0d>"
+      },
+      "2": {
+        "IconID": 3023,
+        "TypeName": "<color=#7bc3d6>烟雾",
+        "Desc": "<color=#7bc3d6>强化烟雾手雷</color=#7bc3d6>",
+        "TalentDesc": "<color=#7bc3d6>强化烟雾手雷</color=#7bc3d6>"
+      },
+      "3": {
+        "IconID": 3022,
+        "TypeName": "<color=#9240b4>源力",
+        "Desc": "<color=#9240b4>强化源力法球</color=#9240b4>",
+        "TalentDesc": "<color=#9240b4>强化源力法球</color=#9240b4>"
+      }
+    },
+    "DefaultLock": 0,
+    "CanGold": 0,
+    "Gold": 0,
+    "StartGun": 1202,
+    "IconID": 3002,
+    "AdditionIconID": 3102,
+    "BenedictionIconID": 3207,
+    "Showable": 0,
+    "CanGSCashUnlock": 0,
+    "GSCashConsume": 0
   }
 }

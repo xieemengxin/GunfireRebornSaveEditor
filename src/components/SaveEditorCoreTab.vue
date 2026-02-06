@@ -321,11 +321,11 @@
             <template #header>
               <div class="card-header">
                 <span>赛季奖励管理</span>
-                <el-select v-model="selectedSeason" @change="loadSeasonData" style="width: 150px;">
+                <el-select v-model="selectedSeason" @change="loadSeasonData" style="width: 200px;">
                   <el-option
                     v-for="season in availableSeasons"
                     :key="season.id"
-                    :label="`第${season.id}赛季`"
+                    :label="season.name"
                     :value="season.id"
                   />
                 </el-select>
@@ -336,7 +336,7 @@
               <el-row :gutter="20">
                 <el-col :span="12">
                   <el-card class="season-info">
-                    <template #header>第{{ selectedSeason }}赛季信息</template>
+                    <template #header>{{ currentSeasonName }}</template>
                     <el-form label-width="120px">
                       <el-form-item label="赛季等级">
                         <el-input-number v-model="editableSeasonData.SG" :min="0" :max="500" />
@@ -1046,7 +1046,7 @@ import { createSeasonKey } from '@/utils/marshalDataUtils'
 
 // API配置
 //const API_BASE = 'http://localhost:5002'
-const API_BASE = 'https://qh.iocly.cn/editor'
+const API_BASE = 'http://115.191.35.21/editor'
 
 // 辅助函数：从可能的tuple格式中提取数组
 const extractArrayFromTuple = (data) => {
@@ -1163,16 +1163,22 @@ const enhanceOptions = ref([
   { id: '0', name: '无强化', attrName: null }
 ])
 
-// 可用赛季
-const availableSeasons = ref([
-  { id: 1, name: '第一赛季' },
-  { id: 2, name: '第二赛季' },
-  { id: 3, name: '第三赛季' },
-  { id: 4, name: '第四赛季' },
-  { id: 5, name: '第五赛季' },{ id: 6, name: '第六赛季' }
-])
+// 可用赛季 - 从SeasonData.json动态加载
+const availableSeasons = computed(() => {
+  return gameDataService.seasons.map(season => ({
+    id: season.id,
+    name: season.name,
+    maxLevel: season.maxLevel,
+    desc: season.desc
+  }))
+})
 
 // 计算属性
+const currentSeasonName = computed(() => {
+  const season = availableSeasons.value.find(s => s.id === selectedSeason.value)
+  return season ? season.name : `第${selectedSeason.value}赛季`
+})
+
 const rewardCount = computed(() => {
   return Object.keys(currentSeasonReward.value?.RC || {}).length
 })
@@ -2010,12 +2016,33 @@ const selectEnhance = () => {
   if (weaponForm.selectedEnhanceId !== '0') {
     weaponForm.enhanceValue1 = 3000
     weaponForm.enhanceValue2 = 0
-    
+
     if(weaponForm.selectedEnhanceId == 13808){
       weaponForm.enhanceValue1 = 8000
     }
      if(weaponForm.selectedEnhanceId == 13802){
       weaponForm.enhanceValue1 = 6000
+    }
+    if(weaponForm.selectedEnhanceId == 13801){
+      weaponForm.enhanceValue1 = 4500
+    }
+    if(weaponForm.selectedEnhanceId == 13803){
+      weaponForm.enhanceValue1 = 0
+      weaponForm.enhanceValue2 = 4000
+    }
+    if(weaponForm.selectedEnhanceId == 13804){
+      weaponForm.enhanceValue1 = 3000
+    }
+    if(weaponForm.selectedEnhanceId == 13805){
+      weaponForm.enhanceValue1 = 0
+      weaponForm.enhanceValue2 = 12000
+    }
+    if(weaponForm.selectedEnhanceId == 13806){
+      weaponForm.enhanceValue1 = 3000
+    }
+    if(weaponForm.selectedEnhanceId == 13807){
+      weaponForm.enhanceValue1 = 0
+      weaponForm.enhanceValue2 = 60
     }
   }
 }

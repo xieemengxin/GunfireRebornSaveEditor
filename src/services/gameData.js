@@ -13,6 +13,9 @@ class GameDataService {
     this.wandAbilities = []
     this.diceAbilities = [] // 骰子能力数据
     this.seasonTasks = {} // 存储各赛季任务数据
+    this.seasons = [] // 赛季数据
+    this.s7Modules = [] // S7符石数据
+    this.s7Crystals = [] // S7符能数据
     this.loaded = false
   }
 
@@ -21,7 +24,10 @@ class GameDataService {
     if (this.loaded) return
 
     try {
-      // 从db文件夹加载数据
+      // 先加载赛季数据，因为任务加载依赖于赛季数据
+      await this.loadSeasons()
+
+      // 并行加载其他数据
       await Promise.all([
         this.loadWeapons(),
         this.loadTalents(),
@@ -189,13 +195,34 @@ class GameDataService {
     }
   }
 
+  // 加载赛季数据
+  async loadSeasons() {
+    try {
+      const response = await fetch('/db/SeasonData.json')
+      if (response.ok) {
+        const data = await response.json()
+        this.seasons = this.processSeasons(data)
+        console.log(`赛季数据加载完成: ${this.seasons.length} 个赛季`)
+      }
+    } catch (error) {
+      console.warn('无法加载赛季数据:', error)
+    }
+  }
+
   // 加载赛季任务数据
   async loadSeasonTasks() {
     try {
-      // 加载各赛季任务数据
-      const seasons = [1, 2, 3, 4, 5, 6]
+      // 等待赛季数据加载完成
+      if (this.seasons.length === 0) {
+        await this.loadSeasons()
+      }
 
-      for (const seasonId of seasons) {
+      // 根据加载的赛季数据动态加载任务
+      const seasonIds = this.seasons
+        .filter(s => s.id > 0) // 过滤掉经典模式(Season 0)
+        .map(s => s.id)
+
+      for (const seasonId of seasonIds) {
         try {
           const response = await fetch(`/db/Season${seasonId}_Task.json`)
           if (response.ok) {
@@ -479,6 +506,26 @@ class GameDataService {
     return processed
   }
 
+  // 处理赛季数据
+  processSeasons(rawData) {
+    const processed = []
+    for (const [id, item] of Object.entries(rawData)) {
+      processed.push({
+        id: item.Season,
+        dataId: id,
+        name: item.SeasonName || '未知赛季',
+        maxLevel: item.MaxLevel || 999,
+        desc: item.Desc || '无描述',
+        iconID: item.IconID,
+        greyIconID: item.GreyIconID,
+        heroIDLst: item.HeroIDLst || [],
+        lockModeLst: item.LockModeLst || []
+      })
+    }
+    // 按赛季ID排序
+    return processed.sort((a, b) => a.id - b.id)
+  }
+
   // 处理赛季任务数据
   processSeasonTasks(rawData, seasonId) {
     const processed = {}
@@ -717,6 +764,91 @@ class GameDataService {
   }
 
   // 获取所有数据的统计信息
+  // 加载S7符石和符能数据
+  async loadS7Data() {
+    try {
+      // 加载符石数据
+      const moduleResponse = await fetch('/db/S7_ModuleData.json')
+      if (moduleResponse.ok) {
+        const moduleData = await moduleResponse.json()
+        this.s7Modules = this.processS7Modules(moduleData)
+        console.log(`S7符石数据加载完成: ${this.s7Modules.length} 个符石`)
+      }
+
+      // 加载符能数据
+      const crystalResponse = await fetch('/db/S7_StoneCrystalData.json')
+      if (crystalResponse.ok) {
+        const crystalData = await crystalResponse.json()
+        this.s7Crystals = this.processS7Crystals(crystalData)
+        console.log(`S7符能数据加载完成: ${this.s7Crystals.length} 个符能`)
+      }
+    } catch (error) {
+      console.warn('无法加载S7数据:', error)
+    }
+  }
+
+  // 处理S7符石数据
+  processS7Modules(rawData) {
+    const processed = []
+    for (const [id, item] of Object.entries(rawData)) {
+      // 提取激活等级信息
+      const levels = []
+      const qualityInfo = item.QualityInfo?.['1']
+      if (qualityInfo && qualityInfo.AbilityInfo) {
+        for (const [levelKey, levelData] of Object.entries(qualityInfo.AbilityInfo)) {
+          levels.push({
+            level: levelData.Level,
+            minPoint: levelData.MinPoint,
+            abilityId: levelData.AbilityID
+          })
+        }
+        // 按所需能量排序
+        levels.sort((a, b) => a.minPoint - b.minPoint)
+      }
+
+      processed.push({
+        id: item.SID,
+        name: item.Name || `符石${item.SID}`,
+        iconId: item.IconID,
+        maxEquipNum: item.CanEquipNum || 1,
+        tabs: item.Tabs || [],
+        levels: levels,
+        maxPoint: qualityInfo?.MaxPoint || 10,
+        isPut: item.IsPut === 1,
+        isCore: item.IsCore === 1
+      })
+    }
+    return processed.sort((a, b) => a.id - b.id)
+  }
+
+  // 处理S7符能数据
+  processS7Crystals(rawData) {
+    const processed = []
+    for (const [id, item] of Object.entries(rawData)) {
+      // 提取位置和能量信息
+      const positions = []
+      if (Array.isArray(item.AditionInfo)) {
+        for (const pos of item.AditionInfo) {
+          positions.push({
+            x: pos.x,
+            y: pos.y,
+            minPoint: pos.MinPoint,
+            maxPoint: pos.MaxPoint
+          })
+        }
+      }
+
+      processed.push({
+        id: item.SID,
+        name: item.Name || `符能${item.SID}`,
+        type: item.Type || 'UNKNOWN',
+        canRotate: item.CanRotate === 1,
+        positions: positions
+      })
+    }
+    return processed.sort((a, b) => a.id - b.id)
+  }
+
   getStats() {
     return {
       weapons: this.weapons.length,
@@ -730,6 +862,9 @@ class GameDataService {
       wandComps: this.wandComps.length,
       wandAbilities: this.wandAbilities.length,
       diceAbilities: this.diceAbilities.length,
+      seasons: this.seasons.length,
+      s7Modules: this.s7Modules.length,
+      s7Crystals: this.s7Crystals.length,
       loaded: this.loaded
     }
   }

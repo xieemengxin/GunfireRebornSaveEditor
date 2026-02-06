@@ -1,0 +1,1646 @@
+﻿{
+  "1001": {
+    "SID": 1001,
+    "Name": "素材水晶",
+    "Type": "CRTSTAL_RAWMATERIAL",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 16
+      }
+    ]
+  },
+  "1002": {
+    "SID": 1002,
+    "Name": "一向 →",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1003": {
+    "SID": 1003,
+    "Name": "一向 ↗",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1004": {
+    "SID": 1004,
+    "Name": "一向（+1）→",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1005": {
+    "SID": 1005,
+    "Name": "一向（+1）↗",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1006": {
+    "SID": 1006,
+    "Name": "一向（+2）→",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1007": {
+    "SID": 1007,
+    "Name": "一向（+2）↗",
+    "Type": "CRTSTAL_TWODIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1011": {
+    "SID": 1011,
+    "Name": "二向 ↗→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1012": {
+    "SID": 1012,
+    "Name": "二向 →↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1013": {
+    "SID": 1013,
+    "Name": "二向 →→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1014": {
+    "SID": 1014,
+    "Name": "二向 ←→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1015": {
+    "SID": 1015,
+    "Name": "二向↗↗",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1016": {
+    "SID": 1016,
+    "Name": "二向 →↓",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1017": {
+    "SID": 1017,
+    "Name": "二向 （+1）→↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1018": {
+    "SID": 1018,
+    "Name": "二向 （+1）↗→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1019": {
+    "SID": 1019,
+    "Name": "二向 （+1）→↓",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1020": {
+    "SID": 1020,
+    "Name": "二向 （+1）（+2）→→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1021": {
+    "SID": 1021,
+    "Name": "二向 （+1）（+2）↗↗",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1022": {
+    "SID": 1022,
+    "Name": "二向 ↗↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1023": {
+    "SID": 1023,
+    "Name": "二向 ←（+1）→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1031": {
+    "SID": 1031,
+    "Name": "四向 →↓←↑",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1032": {
+    "SID": 1032,
+    "Name": "四向 ↙←↖↑",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1033": {
+    "SID": 1033,
+    "Name": "四向 ↓↙←↖",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1034": {
+    "SID": 1034,
+    "Name": "四向 ↗↗→→",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1035": {
+    "SID": 1035,
+    "Name": "四向 →→↘↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": -2,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1036": {
+    "SID": 1036,
+    "Name": "四向 ↗→→↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1037": {
+    "SID": 1037,
+    "Name": "四向 ↗↗→↑",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1038": {
+    "SID": 1038,
+    "Name": "四向 ↖↗↙↘",
+    "Type": "CRTSTAL_ONEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 1,
+        "MaxPoint": 5
+      }
+    ]
+  },
+  "1051": {
+    "SID": 1051,
+    "Name": "BOSS三向1",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1052": {
+    "SID": 1052,
+    "Name": "BOSS三向2",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1053": {
+    "SID": 1053,
+    "Name": "BOSS三向3",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1054": {
+    "SID": 1054,
+    "Name": "BOSS三向4",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1055": {
+    "SID": 1055,
+    "Name": "BOSS三向5",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1056": {
+    "SID": 1056,
+    "Name": "BOSS三向6",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1057": {
+    "SID": 1057,
+    "Name": "BOSS三向7",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1058": {
+    "SID": 1058,
+    "Name": "BOSS三向8",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1059": {
+    "SID": 1059,
+    "Name": "BOSS三向9",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1060": {
+    "SID": 1060,
+    "Name": "BOSS三向10",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1061": {
+    "SID": 1061,
+    "Name": "BOSS三向11",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1062": {
+    "SID": 1062,
+    "Name": "BOSS三向12",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1063": {
+    "SID": 1063,
+    "Name": "BOSS三向13",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1064": {
+    "SID": 1064,
+    "Name": "BOSS三向14",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1101": {
+    "SID": 1101,
+    "Name": "单核六向水晶1",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1102": {
+    "SID": 1102,
+    "Name": "单核六向水晶2",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1103": {
+    "SID": 1103,
+    "Name": "单核六向水晶3",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1104": {
+    "SID": 1104,
+    "Name": "单核六向水晶4",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1105": {
+    "SID": 1105,
+    "Name": "单核六向水晶5",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1106": {
+    "SID": 1106,
+    "Name": "单核六向水晶6",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1121": {
+    "SID": 1121,
+    "Name": "单核五向水晶1",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1122": {
+    "SID": 1122,
+    "Name": "单核五向水晶2",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1123": {
+    "SID": 1123,
+    "Name": "单核五向水晶3",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 0,
+        "MaxPoint": 0
+      }
+    ]
+  },
+  "1124": {
+    "SID": 1124,
+    "Name": "单核五向水晶4",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1125": {
+    "SID": 1125,
+    "Name": "单核五向水晶5",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  },
+  "1126": {
+    "SID": 1126,
+    "Name": "单核五向水晶6",
+    "Type": "CRTSTAL_FIVEDIR",
+    "CanRotate": 1,
+    "AditionInfo": [
+      {
+        "x": -1,
+        "y": -1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "MinPoint": 2,
+        "MaxPoint": 4
+      }
+    ]
+  }
+}

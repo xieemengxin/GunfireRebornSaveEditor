@@ -1,0 +1,4219 @@
+﻿{
+  "2011": {
+    "SID": 2011,
+    "Name": "武器暴击-精准爆破",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51551,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51551,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51551,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51551,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51551,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50202,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2012": {
+    "SID": 2012,
+    "Name": "武器暴击-爆射",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51552,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51552,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51552,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51552,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50203,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2013": {
+    "SID": 2013,
+    "Name": "武器-灵魂虹吸",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51584,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51584,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51584,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51584,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50204,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2014": {
+    "SID": 2014,
+    "Name": "武器暴击-聚能弹丸",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51585,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51585,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51585,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51585,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50205,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2015": {
+    "SID": 2015,
+    "Name": "武器-低频暴击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51555,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51555,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51555,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50330,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2016": {
+    "SID": 2016,
+    "Name": "武器暴击-火力升级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51556,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51556,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51556,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50207,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2017": {
+    "SID": 2017,
+    "Name": "莲花-莲花核心",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51557,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51557,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51557,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51557,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51557,
+            "Level": 5
+          }
+        },
+        "Desc": "造成5次次要技能伤害后会生成1朵莲花，莲花0.6秒后绽放并对一定范围内的敌人造成伤害。莲花造成伤害会再次绽放"
+      }
+    },
+    "IconID": 50275,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_BLOOM"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2018": {
+    "SID": 2018,
+    "Name": "次要技能-灵力风暴",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51558,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51558,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51558,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51558,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51558,
+            "Level": 5
+          }
+        },
+        "Desc": "使用次要技能时，有几率额外施放一定次数的造成50%最终伤害的次要技能，并额外消耗等同的次要技能使用次数"
+      }
+    },
+    "IconID": 50280,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2019": {
+    "SID": 2019,
+    "Name": "Q-破空",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51559,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51559,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51559,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51559,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50213,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2020": {
+    "SID": 2020,
+    "Name": "次要技能-灵力膨胀",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51560,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51560,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51560,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50281,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2021": {
+    "SID": 2021,
+    "Name": "次要技能-灵力回复",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51561,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51561,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51561,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51561,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50282,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2022": {
+    "SID": 2022,
+    "Name": "次要技能-灵力上限",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51562,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51562,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51562,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50283,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2023": {
+    "SID": 2023,
+    "Name": "E-硝石勇士",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51563,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51563,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51563,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51563,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51563,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50155,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2024": {
+    "SID": 2024,
+    "Name": "主要技能-快速施法",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51564,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51564,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51564,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51564,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50156,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2025": {
+    "SID": 2025,
+    "Name": "E-亡语",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51565,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51565,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51565,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51565,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50161,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2026": {
+    "SID": 2026,
+    "Name": "主要技能-技能增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51566,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51566,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51566,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50158,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2027": {
+    "SID": 2027,
+    "Name": "主要技能-魔法风暴",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51567,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51567,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51567,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50159,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2028": {
+    "SID": 2028,
+    "Name": "主要技能-双面增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51568,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51568,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51568,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51568,
+            "Level": 4
+          }
+        },
+        "Desc": "主要技能伤害增加，释放10次主要技能后，效果改为主要技能冷却时间减少。切换关卡后重置"
+      }
+    },
+    "IconID": 50160,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2029": {
+    "SID": 2029,
+    "Name": "元素-元素宝典",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51569,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51569,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51569,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51569,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51569,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50161,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2030": {
+    "SID": 2030,
+    "Name": "元素-元素秘法",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51570,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51570,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51570,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51570,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50215,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2031": {
+    "SID": 2031,
+    "Name": "元素-元素反应",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51571,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51571,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51571,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51571,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50243,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2032": {
+    "SID": 2032,
+    "Name": "元素-元素涌流",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51572,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51572,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51572,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50245,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2033": {
+    "SID": 2033,
+    "Name": "元素-元素专精",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51573,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51573,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51573,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50294,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2034": {
+    "SID": 2034,
+    "Name": "移速-弹射骰子",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51574,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51574,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51574,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51574,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51574,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50244,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2035": {
+    "SID": 2035,
+    "Name": "移速-尖刺",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51575,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51575,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51575,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51575,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51575,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50247,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2036": {
+    "SID": 2036,
+    "Name": "移速-冲刺升级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51576,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51576,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51576,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51576,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50248,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2037": {
+    "SID": 2037,
+    "Name": "移速-加速魔法",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51577,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51577,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51577,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51577,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50249,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2038": {
+    "SID": 2038,
+    "Name": "移速-速度优势",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51578,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51578,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51578,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51578,
+            "Level": 4
+          }
+        },
+        "Desc": "每有1%的移动速度加成，造成的最终伤害提高"
+      }
+    },
+    "IconID": 50305,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2039": {
+    "SID": 2039,
+    "Name": "移速-疾步如飞",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51661,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51661,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51661,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50309,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2040": {
+    "SID": 2040,
+    "Name": "武器-等级增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51580,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51580,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51580,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51580,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51580,
+            "Level": 5
+          }
+        },
+        "Desc": "一定时间内未受到敌人伤害或击败、协助击败敌人时获得1层状态。每层状态可使主武器临时等级增加。受到敌人伤害后失去1层状态"
+      }
+    },
+    "IconID": 50207,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 1
+  },
+  "2041": {
+    "SID": 2041,
+    "Name": "武器-武器等级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51581,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51581,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51581,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51581,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50203,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2042": {
+    "SID": 2042,
+    "Name": "武器-幸运一击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51582,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51582,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51582,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51582,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50237,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2043": {
+    "SID": 2043,
+    "Name": "武器-火力升级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51583,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51583,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51583,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50236,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2044": {
+    "SID": 2044,
+    "Name": "流星-流星核心",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51586,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51586,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51586,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51586,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51586,
+            "Level": 5
+          }
+        },
+        "Desc": "每5秒落下1颗【流星】，对敌人造成一定火焰伤害，元素异常几率为30%。每移动一定距离或使用一定次数的冲刺后后，下1次【流星】的最终伤害提高"
+      }
+    },
+    "IconID": 50264,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_FIRESTONE"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2045": {
+    "SID": 2045,
+    "Name": "雷刃-雷刃核心",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51587,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51587,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51587,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51587,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51587,
+            "Level": 5
+          }
+        },
+        "Desc": "每隔一段时间或对普通敌人/精英怪/首领造成其生命总上限一定比例的主要技能伤害后获得【雷刃】，上限15个。每0.4秒对最近的敌人发射1个【雷刃】，造成雷电伤害，元素异常几率为30%"
+      }
+    },
+    "IconID": 50259,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THUNDERKNIFE"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2046": {
+    "SID": 2046,
+    "Name": "幽岚-幽岚核心",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51588,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51588,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51588,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51588,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51588,
+            "Level": 5
+          }
+        },
+        "Desc": "消耗或扣除标准弹/大号弹/特种弹时分别提供1/5/15层状态（最多100层）。造成武器伤害时，消耗一定层数并为敌人添加【岚】，持续5秒（最多5层）。每1层【岚】每秒对敌人造成一定腐蚀元素的武器伤害，元素异常几率为30%。【幽岚】每秒对其中的敌人添加1层【岚】，添加后若【岚】层数已满，则立即结算1次伤害"
+      }
+    },
+    "IconID": 50269,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2047": {
+    "SID": 2047,
+    "Name": "幽岚-多重腐化",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51589,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51589,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51589,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51589,
+            "Level": 4
+          }
+        },
+        "Desc": "对敌人附加【岚】时，若其拥有腐化异常则有一定几率额外附加1层"
+      }
+    },
+    "IconID": 50270,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2048": {
+    "SID": 2048,
+    "Name": "雷刃-强化雷刃",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51590,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51590,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51590,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51590,
+            "Level": 4
+          }
+        },
+        "Desc": "【雷刃】发射时有一定几率得到强化"
+      }
+    },
+    "IconID": 50260,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THUNDERKNIFE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2049": {
+    "SID": 2049,
+    "Name": "雷刃-魔法连环",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51591,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51591,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51591,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51591,
+            "Level": 4
+          }
+        },
+        "Desc": "【雷刃】命中时，主要技能冷却时间减少；若主要技能未处于冷却期间，则技能伤害增加，持续5秒（最多10层）"
+      }
+    },
+    "IconID": 50261,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THUNDERKNIFE"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2050": {
+    "SID": 2050,
+    "Name": "雷刃-万钧雷刃",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51592,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51592,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51592,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50262,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THUNDERKNIFE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2051": {
+    "SID": 2051,
+    "Name": "流星-双响流星",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51593,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51593,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51593,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51593,
+            "Level": 4
+          }
+        },
+        "Desc": "造成燃烧异常后，下1次【流星】与【火圈】的最终伤害提高（最多3层）。对没有燃烧异常的敌人造成燃烧异常的几率增加"
+      }
+    },
+    "IconID": 50265,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_FIRESTONE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2052": {
+    "SID": 2052,
+    "Name": "流星-陨星如雨",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51594,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51594,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51594,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51594,
+            "Level": 4
+          }
+        },
+        "Desc": "【流星】相关的符石每激活一定有效点数，【流星】落下的时间减少"
+      }
+    },
+    "IconID": 50266,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_FIRESTONE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2053": {
+    "SID": 2053,
+    "Name": "流星-大步流星",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51595,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51595,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51595,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51595,
+            "Level": 4
+          }
+        },
+        "Desc": "移动速度增加，处于【火圈】内时移动速度额外增加，且离开后仍持续3秒"
+      }
+    },
+    "IconID": 50267,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_FIRESTONE"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2054": {
+    "SID": 2054,
+    "Name": "流星-烈焰焚天",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51596,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51596,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51596,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50268,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_FIRESTONE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2055": {
+    "SID": 2055,
+    "Name": "雷刃-惊雷叠奏",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51597,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51597,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51597,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51597,
+            "Level": 4
+          }
+        },
+        "Desc": "获得【雷刃】时额外获得一定数量"
+      }
+    },
+    "IconID": 50263,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THUNDERKNIFE"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2056": {
+    "SID": 2056,
+    "Name": "幽岚-狂化武器",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51600,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51600,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51600,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51600,
+            "Level": 4
+          }
+        },
+        "Desc": "射击命中拥有【岚】的敌人时，每拥有1层【幽岚】，该次射击基础伤害增加"
+      }
+    },
+    "IconID": 50271,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2057": {
+    "SID": 2057,
+    "Name": "幽岚-蚀骨岚气",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51598,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51598,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51598,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50272,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2058": {
+    "SID": 2058,
+    "Name": "幽岚-重重幽岚",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51599,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51599,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51599,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51599,
+            "Level": 4
+          }
+        },
+        "Desc": "【岚】层数上限提高"
+      }
+    },
+    "IconID": 50273,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2059": {
+    "SID": 2059,
+    "Name": "主要技能-技能连击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51601,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51601,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51601,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51601,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51601,
+            "Level": 5
+          }
+        },
+        "Desc": "主要技能每造成一定次数伤害，下次主要技能将额外造成1次伤害"
+      }
+    },
+    "IconID": 50155,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 1
+  },
+  "2060": {
+    "SID": 2060,
+    "Name": "主要技能-储灵打击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51602,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51602,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51602,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51602,
+            "Level": 4
+          }
+        },
+        "Desc": "技能所造成的部分伤害会被储存。造成武器伤害时会消耗储存伤害的20%并造成等量的真实伤害，每秒最多触发1次"
+      }
+    },
+    "IconID": 50161,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_COOMONPERFROM",
+      "S7MODULE_TAG_CAREER",
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2061": {
+    "SID": 2061,
+    "Name": "武器-低频暴击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51604,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51604,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51604,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51604,
+            "Level": 4
+          }
+        },
+        "Desc": "每0.2秒获得1层状态（最多5层）。射击时消耗全部层数，每有1层则消耗1发非主武器弹药类型的备弹并令该次射击暴击倍率增加"
+      }
+    },
+    "IconID": 50202,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2062": {
+    "SID": 2062,
+    "Name": "武器-武器技能",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51603,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51603,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51603,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51603,
+            "Level": 4
+          }
+        },
+        "Desc": "武器技能伤害增加。符石激活达到4/6/8点后，每使用1次武器技能（每秒最多触发1次）或消耗20%武器技能资源，将随机消耗2%与主武器弹药类型不同的1种子弹备弹，并使武器伤害增加，持续8秒"
+      }
+    },
+    "IconID": 50203,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2063": {
+    "SID": 2063,
+    "Name": "武器-元素回弹",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51605,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51605,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51605,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51605,
+            "Level": 4
+          }
+        },
+        "Desc": "造成元素异常时，将回复一定与主武器弹药类型相同的子弹备弹"
+      }
+    },
+    "IconID": 50293,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2064": {
+    "SID": 2064,
+    "Name": "武器-幸运一击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51606,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51606,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51606,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51606,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50207,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2065": {
+    "SID": 2065,
+    "Name": "元素-火焰掌控",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51607,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51607,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51607,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51607,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51607,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50295,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2066": {
+    "SID": 2066,
+    "Name": "元素-雷电掌控",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51608,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51608,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51608,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51608,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51608,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50296,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2067": {
+    "SID": 2067,
+    "Name": "元素-腐蚀掌控",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51609,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51609,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51609,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51609,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51609,
+            "Level": 5
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50297,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2068": {
+    "SID": 2068,
+    "Name": "株连",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51610,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51610,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51610,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51610,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50225,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2069": {
+    "SID": 2069,
+    "Name": "武器-急速弹夹",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51611,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51611,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51611,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51611,
+            "Level": 4
+          }
+        },
+        "Desc": "换弹时间减少20%"
+      }
+    },
+    "IconID": 50225,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2070": {
+    "SID": 2070,
+    "Name": "莲花-真灵绽放",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51612,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51612,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51612,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51612,
+            "Level": 4
+          }
+        },
+        "Desc": "每消耗1次次要技能使用次数获得1层状态，持续5秒（最多10层）。每有1层状态，莲花造成伤害时额外造成一定的真实伤害"
+      }
+    },
+    "IconID": 50276,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_BLOOM"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2071": {
+    "SID": 2071,
+    "Name": "莲花-多重绽放",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51613,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51613,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51613,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50277,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_BLOOM"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2072": {
+    "SID": 2072,
+    "Name": "莲花-瓣瓣生辉",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51614,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51614,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51614,
+            "Level": 3
+          }
+        },
+        "Desc": "莲花每命中3次敌人，技能伤害增加"
+      }
+    },
+    "IconID": 50278,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_BLOOM"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2073": {
+    "SID": 2073,
+    "Name": "莲花-莲华幻生",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51615,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51615,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51615,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51615,
+            "Level": 4
+          }
+        },
+        "Desc": "莲花的基础伤害增加"
+      }
+    },
+    "IconID": 50279,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_BLOOM"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2074": {
+    "SID": 2074,
+    "Name": "移速-重装冲锋",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51616,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51616,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51616,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51616,
+            "Level": 4
+          }
+        },
+        "Desc": "每10秒，移动速度增加，切换关卡后重置。若生命总上限大于200点，每超过50点，获得移动速度加成的效率提高"
+      }
+    },
+    "IconID": 50306,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2075": {
+    "SID": 2075,
+    "Name": "移速-合理移速",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51662,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51662,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51662,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51662,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51662,
+            "Level": 5
+          }
+        },
+        "Desc": "移动速度增加。移动速度加成无法超过140%，当加成达到上限后，每超过2%，增加一定护盾/护甲上限。"
+      }
+    },
+    "IconID": 50307,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_MODESPEED"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2076": {
+    "SID": 2076,
+    "Name": "生存-生机流转",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51618,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51618,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51618,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51618,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51618,
+            "Level": 5
+          }
+        },
+        "Desc": "每获得1%伤害抗性，降低一定伤害抗性。生命上限增加"
+      }
+    },
+    "IconID": 50308,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_SURVIVAL"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2077": {
+    "SID": 2077,
+    "Name": "武器-过载射击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51619,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51619,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51619,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51619,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50225,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2078": {
+    "SID": 2078,
+    "Name": "幽岚-武器增伤",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51620,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51620,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51620,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51620,
+            "Level": 4
+          }
+        },
+        "Desc": "射击命中敌人时，额外造成1次武器伤害"
+      }
+    },
+    "IconID": 50298,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_TOXICFOG"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2079": {
+    "SID": 2079,
+    "Name": "主要技能-内力流转",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51621,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51621,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51621,
+            "Level": 3
+          }
+        },
+        "Desc": "消耗英雄技能资源时，有几率返还当次消耗的资源，单次消耗超过90点时返还几率最大（适配英雄：璃、墨咻、苍玦）"
+      }
+    },
+    "IconID": 50225,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2080": {
+    "SID": 2080,
+    "Name": "次要技能-次要消耗",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51622,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51622,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51622,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51622,
+            "Level": 4
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50284,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2081": {
+    "SID": 2081,
+    "Name": "武器-等级增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51624,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51624,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51624,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51624,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51624,
+            "Level": 5
+          }
+        },
+        "Desc": "武器伤害增加30%。所有【符石】每激活2点有效点数，主武器临时等级+1"
+      }
+    },
+    "IconID": 50310,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2082": {
+    "SID": 2082,
+    "Name": "武器-火力升级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51625,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51625,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51625,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50287,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2083": {
+    "SID": 2083,
+    "Name": "武器-幸运一击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51626,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51626,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51626,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50288,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2084": {
+    "SID": 2084,
+    "Name": "武器-暴击倍率",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51627,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51627,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51627,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50289,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2085": {
+    "SID": 2085,
+    "Name": "武器-快速充能",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51628,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51628,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51628,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50311,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2086": {
+    "SID": 2086,
+    "Name": "元素-元素异常",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51629,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51629,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51629,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50328,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2087": {
+    "SID": 2087,
+    "Name": "武器-充能射击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51630,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51630,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51630,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51630,
+            "Level": 4
+          }
+        },
+        "Desc": "每一定时间获得1层状态。射击时消耗所有状态，每消耗1层状态，本次射击的武器伤害增加30%"
+      }
+    },
+    "IconID": 50312,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2088": {
+    "SID": 2088,
+    "Name": "武器-武器技能",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51631,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51631,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51631,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51631,
+            "Level": 4
+          }
+        },
+        "Desc": "每消耗1点武器技能资源，武器伤害增加，持续10秒（最多16层）"
+      }
+    },
+    "IconID": 50290,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2089": {
+    "SID": 2089,
+    "Name": "武器-速射升级",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51632,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51632,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51632,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51632,
+            "Level": 4
+          }
+        },
+        "Desc": "每持续射击1秒获得1层状态（最多5层）。射击时，每1层增加一定射击速度，并有5%几率额外消耗1发弹药。停止射击后，每1秒损失1层状态"
+      }
+    },
+    "IconID": 50291,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2090": {
+    "SID": 2090,
+    "Name": "武器-充能弹夹",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51633,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51633,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51633,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51633,
+            "Level": 4
+          }
+        },
+        "Desc": "换弹时间减少。换弹后武器伤害增加，持续3秒"
+      }
+    },
+    "IconID": 50292,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2091": {
+    "SID": 2091,
+    "Name": "武器-盈能弹夹",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51634,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51634,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51634,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51634,
+            "Level": 4
+          }
+        },
+        "Desc": "每回复1发弹药到弹夹中，武器伤害增加，持续3秒"
+      }
+    },
+    "IconID": 50313,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_WEAPON"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2092": {
+    "SID": 2092,
+    "Name": "元素-元素伤害",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51635,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51635,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51635,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50329,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_ELEMENT"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2093": {
+    "SID": 2093,
+    "Name": "主要技能-技能增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51636,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51636,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51636,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51636,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51636,
+            "Level": 5
+          }
+        },
+        "Desc": "技能伤害增加30%。所有【符石】每激活1点有效点数，主要技能伤害提高"
+      }
+    },
+    "IconID": 50299,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2094": {
+    "SID": 2094,
+    "Name": "主要技能-机动充能",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51637,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51637,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51637,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51637,
+            "Level": 4
+          }
+        },
+        "Desc": "每移动一定距离，下1次主要技能伤害提高"
+      }
+    },
+    "IconID": 50314,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2095": {
+    "SID": 2095,
+    "Name": "主要技能-魔力激涌",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51638,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51638,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51638,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51638,
+            "Level": 4
+          }
+        },
+        "Desc": "获得15层状态。每有1层状态，主要技能伤害提高，每次使用主要技能后失去1层状态，切换关卡后状态层数重置为15层"
+      }
+    },
+    "IconID": 50300,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2096": {
+    "SID": 2096,
+    "Name": "主要技能-疾风连环",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51639,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51639,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51639,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51639,
+            "Level": 4
+          }
+        },
+        "Desc": "主要技能每造成5次伤害，减少一定的冷却时间"
+      }
+    },
+    "IconID": 50315,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2097": {
+    "SID": 2097,
+    "Name": "主要技能-技能连击",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51640,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51640,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51640,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51640,
+            "Level": 4
+          }
+        },
+        "Desc": "主要技能造成伤害时，有一定几率额外造成1次伤害"
+      }
+    },
+    "IconID": 50301,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2098": {
+    "SID": 2098,
+    "Name": "主要技能-近战法师",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51641,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51641,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51641,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51641,
+            "Level": 4
+          }
+        },
+        "Desc": "对7米范围内的敌人造成主要技能伤害时，技能伤害增加，持续2秒"
+      }
+    },
+    "IconID": 50316,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2099": {
+    "SID": 2099,
+    "Name": "主要技能-加速冷却",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51642,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51642,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51642,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50302,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2100": {
+    "SID": 2100,
+    "Name": "主要技能-魔法风暴",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51643,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51643,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51643,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50317,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2101": {
+    "SID": 2101,
+    "Name": "主要技能-内力流转",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51644,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51644,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51644,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50303,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2102": {
+    "SID": 2102,
+    "Name": "主要技能-内力化灵",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51645,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51645,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51645,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50304,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2103": {
+    "SID": 2103,
+    "Name": "主要技能-魔法充能",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51646,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51646,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51646,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50318,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2104": {
+    "SID": 2104,
+    "Name": "主要技能-领域展开",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51647,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51647,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51647,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50319,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_CAREER"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2105": {
+    "SID": 2105,
+    "Name": "次要技能-灵力增幅",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 10,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51648,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51648,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51648,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51648,
+            "Level": 4
+          },
+          "4": {
+            "MinPoint": 10,
+            "AbilityID": 51648,
+            "Level": 5
+          }
+        },
+        "Desc": "技能伤害增加30%。所有【符石】每激活1点有效点数，次要技能伤害提高"
+      }
+    },
+    "IconID": 50320,
+    "CanEquipNum": 1,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 1
+  },
+  "2106": {
+    "SID": 2106,
+    "Name": "次要技能-灵力激荡",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51649,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51649,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51649,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51649,
+            "Level": 4
+          }
+        },
+        "Desc": "每造成1次次要技能伤害，技能伤害增加，持续6秒"
+      }
+    },
+    "IconID": 50284,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2107": {
+    "SID": 2107,
+    "Name": "次要技能-灵力燃烧",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51650,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51650,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51650,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51650,
+            "Level": 4
+          }
+        },
+        "Desc": "每消耗1次次要技能使用次数，技能伤害增加，持续3秒"
+      }
+    },
+    "IconID": 50321,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2108": {
+    "SID": 2108,
+    "Name": "次要技能-破空",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51651,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51651,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51651,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51651,
+            "Level": 4
+          }
+        },
+        "Desc": "次要技能使用次数不小于50%时，每一定时间消耗1次次数并获得1层状态，累计一定层数后，消耗全部状态，若前方存在敌人，对最近的敌人造成1次次要技能效果"
+      }
+    },
+    "IconID": 50322,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2109": {
+    "SID": 2109,
+    "Name": "次要技能-灵力回响",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51652,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51652,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51652,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51652,
+            "Level": 4
+          }
+        },
+        "Desc": "每用次要技能命中1次敌人获得一定层数的状态。累计50层后，消耗全部状态并对最近的敌人触发1次70%最终伤害的次要技能（冷却时间1秒）"
+      }
+    },
+    "IconID": 50323,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2110": {
+    "SID": 2110,
+    "Name": "次要技能-回灵天赋",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51653,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51653,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51653,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51653,
+            "Level": 4
+          }
+        },
+        "Desc": "每一定时间，回复1次次要技能使用次数"
+      }
+    },
+    "IconID": 50282,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2111": {
+    "SID": 2111,
+    "Name": "次要技能-多重施法",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51558,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51558,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51558,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51558,
+            "Level": 4
+          }
+        },
+        "Desc": "使用次要技能时，有一定几率释放多次造成50%最终伤害的次要技能，并额外消耗等量的次要技能使用次数"
+      }
+    },
+    "IconID": 50280,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2112": {
+    "SID": 2112,
+    "Name": "次要技能-回灵增伤",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 8,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51655,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51655,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51655,
+            "Level": 3
+          },
+          "3": {
+            "MinPoint": 8,
+            "AbilityID": 51655,
+            "Level": 4
+          }
+        },
+        "Desc": "每回复1次次要技能使用次数，次要技能最终伤害增加，持续5秒"
+      }
+    },
+    "IconID": 50324,
+    "CanEquipNum": 2,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 0,
+    "IsCore": 0
+  },
+  "2113": {
+    "SID": 2113,
+    "Name": "次要技能-灵力上限",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51656,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51656,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51656,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50283,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2114": {
+    "SID": 2114,
+    "Name": "次要技能-灵力膨胀",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51657,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51657,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51657,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50281,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2115": {
+    "SID": 2115,
+    "Name": "次要技能-灵力潮涌",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51658,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51658,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51658,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50325,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2116": {
+    "SID": 2116,
+    "Name": "次要技能-基础伤害",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51659,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51659,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51659,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50326,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  },
+  "2117": {
+    "SID": 2117,
+    "Name": "次要技能-等价交换",
+    "QualityInfo": {
+      "1": {
+        "MaxPoint": 6,
+        "AbilityInfo": {
+          "0": {
+            "MinPoint": 2,
+            "AbilityID": 51660,
+            "Level": 1
+          },
+          "1": {
+            "MinPoint": 4,
+            "AbilityID": 51660,
+            "Level": 2
+          },
+          "2": {
+            "MinPoint": 6,
+            "AbilityID": 51660,
+            "Level": 3
+          }
+        },
+        "Desc": ""
+      }
+    },
+    "IconID": 50327,
+    "CanEquipNum": 3,
+    "DetailLabel": [],
+    "Tabs": [
+      "S7MODULE_TAG_THROW"
+    ],
+    "IsPut": 1,
+    "IsCore": 0
+  }
+}

@@ -166,7 +166,7 @@
   },
   "1016": {
     "Name": "天枢秘器",
-    "UnLockDesc": "第二赛季奖励。赛季商店购买",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Effects/Prefabs/UI/Frame/frame_106",
     "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_106_mask",
     "SortID": 18,
@@ -177,7 +177,7 @@
   },
   "1017": {
     "Name": "降妖伏魔",
-    "UnLockDesc": "第三赛季奖励。赛季商店购买",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Effects/Prefabs/UI/Frame/frame_107",
     "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_107",
     "SortID": 19,
@@ -210,7 +210,7 @@
   },
   "1020": {
     "Name": "星光连接",
-    "UnLockDesc": "第四赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Effects/Prefabs/UI/Frame/frame_108",
     "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_108_mask",
     "SortID": 20,
@@ -221,7 +221,7 @@
   },
   "1021": {
     "Name": "玄玉敕令",
-    "UnLockDesc": "第五赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Effects/Prefabs/UI/Frame/frame_109",
     "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_109_mask",
     "SortID": 21,
@@ -232,7 +232,7 @@
   },
   "1022": {
     "Name": "鸿运当骰",
-    "UnLockDesc": "第六赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Effects/Prefabs/UI/Frame/frame_110",
     "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_110_mask",
     "SortID": 22,
@@ -263,6 +263,17 @@
     "AchievementID": 0,
     "WhichSeason": 0
   },
+  "1025": {
+    "Name": "妙阵天工",
+    "UnLockDesc": "第七赛季奖励",
+    "Path": "Res/Effects/Prefabs/UI/Frame/frame_111",
+    "MaskPath": "Res/Effects/Prefabs/UI/Frame/frame_111_mask",
+    "SortID": 25,
+    "IsFrame": 1,
+    "IsDynamic": 0,
+    "AchievementID": 0,
+    "WhichSeason": 7
+  },
   "2001": {
     "Name": "太子",
     "UnLockDesc": "默认头像",
@@ -275,7 +286,7 @@
     "WhichSeason": 0
   },
   "2002": {
-    "Name": "敖乌",
+    "Name": "獒乌",
     "UnLockDesc": "使用獒乌通关任意难度",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2002",
     "MaskPath": "",
@@ -562,7 +573,7 @@
   },
   "2028": {
     "Name": "流寇电击者",
-    "UnLockDesc": "第四赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2028",
     "MaskPath": "",
     "SortID": 0,
@@ -573,7 +584,7 @@
   },
   "2029": {
     "Name": "巡海夜叉",
-    "UnLockDesc": "第四赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2029",
     "MaskPath": "",
     "SortID": 0,
@@ -584,7 +595,7 @@
   },
   "2030": {
     "Name": "白鲛",
-    "UnLockDesc": "第五赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2030",
     "MaskPath": "",
     "SortID": 0,
@@ -595,7 +606,7 @@
   },
   "2031": {
     "Name": "雷鸣猎手",
-    "UnLockDesc": "第五赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2031",
     "MaskPath": "",
     "SortID": 0,
@@ -628,7 +639,7 @@
   },
   "2034": {
     "Name": "工匠",
-    "UnLockDesc": "第六赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2034",
     "MaskPath": "",
     "SortID": 0,
@@ -639,8 +650,184 @@
   },
   "2035": {
     "Name": "行脚商",
-    "UnLockDesc": "第六赛季奖励",
+    "UnLockDesc": "赛季商店购买",
     "Path": "Res/Atlas/Portrait/Portrait/portrait_2035",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 0,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2036": {
+    "Name": "太子",
+    "UnLockDesc": "默认头像",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2001",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2037": {
+    "Name": "獒乌",
+    "UnLockDesc": "使用獒乌通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2002",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2038": {
+    "Name": "青燕",
+    "UnLockDesc": "使用青燕通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2003",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2039": {
+    "Name": "雷落",
+    "UnLockDesc": "使用雷落通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2004",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2040": {
+    "Name": "桃",
+    "UnLockDesc": "使用桃通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2005",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2041": {
+    "Name": "千岁",
+    "UnLockDesc": "使用千岁通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2006",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2042": {
+    "Name": "行者",
+    "UnLockDesc": "使用行者通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2015",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2043": {
+    "Name": "璃",
+    "UnLockDesc": "使用璃通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2016",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2044": {
+    "Name": "小玖",
+    "UnLockDesc": "使用小玖通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2017",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2045": {
+    "Name": "紫鸮",
+    "UnLockDesc": "使用紫鸮通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2019",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2046": {
+    "Name": "凛",
+    "UnLockDesc": "使用凛通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2024",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2047": {
+    "Name": "墨咻",
+    "UnLockDesc": "使用墨咻通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2025",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2048": {
+    "Name": "苍玦",
+    "UnLockDesc": "使用苍玦通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2032",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2049": {
+    "Name": "呦呦",
+    "UnLockDesc": "使用呦呦通关任意难度",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2033",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 1,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2050": {
+    "Name": "灵佑使",
+    "UnLockDesc": "第七赛季奖励",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2036",
+    "MaskPath": "",
+    "SortID": 0,
+    "IsFrame": 0,
+    "IsDynamic": 0,
+    "AchievementID": 0,
+    "WhichSeason": 0
+  },
+  "2051": {
+    "Name": "训练大师",
+    "UnLockDesc": "第七赛季奖励",
+    "Path": "Res/Atlas/Portrait/Portrait/portrait_2037",
     "MaskPath": "",
     "SortID": 0,
     "IsFrame": 0,

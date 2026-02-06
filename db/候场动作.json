@@ -101,8 +101,8 @@
   "10006": {
     "ActionName": "天降鸿运",
     "DefaultLock": 0,
-    "UnlockDesc": "第六赛季奖励",
-    "Desc": "第六赛季奖励",
+    "UnlockDesc": "第六赛季奖励。赛季商店购买",
+    "Desc": "第六赛季奖励。赛季商店购买",
     "IconID": 13106,
     "HeroID": 213,
     "IsOrigin": 0

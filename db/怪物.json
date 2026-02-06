@@ -100,6 +100,28 @@
       "SkillLst": [],
       "PhaseInfo": {}
     },
+    "10322": {
+      "Name": "纯血小木桩(可击杀)",
+      "ModelID": 2101,
+      "DirectionAccelerateRatio": 0,
+      "SprintAccelerateRatio": 20000,
+      "FightType": 134221826,
+      "CombatForce": 0.0,
+      "IconID": 6006,
+      "DataSID": 1028,
+      "KillLineUpLimit": 0,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 180
+        }
+      },
+      "SkillLst": [
+        5355
+      ],
+      "PhaseInfo": {}
+    },
     "10331": {
       "Name": "护盾小木桩",
       "ModelID": 2101,
@@ -1278,6 +1300,31 @@
       ],
       "PhaseInfo": {}
     },
+    "20911": {
+      "Name": "魔化 左枪兵",
+      "ModelID": 2091,
+      "DirectionAccelerateRatio": 0,
+      "SprintAccelerateRatio": 20000,
+      "FightType": 134221826,
+      "CombatForce": 0.75,
+      "IconID": 6089,
+      "DataSID": 2091,
+      "KillLineUpLimit": 10000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 150
+        }
+      },
+      "SkillLst": [
+        20911,
+        20912,
+        38021,
+        38022
+      ],
+      "PhaseInfo": {}
+    },
     "20961": {
       "Name": "魔化 右矛兵",
       "ModelID": 2096,
@@ -2138,6 +2185,32 @@
       ],
       "PhaseInfo": {}
     },
+    "21341": {
+      "Name": "魔化 幽焰剑卫",
+      "ModelID": 2134,
+      "DirectionAccelerateRatio": 3333,
+      "SprintAccelerateRatio": 18000,
+      "FightType": 134221828,
+      "CombatForce": 1.5,
+      "IconID": 6007,
+      "DataSID": 2134,
+      "KillLineUpLimit": 10000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 150
+        }
+      },
+      "SkillLst": [
+        21342,
+        21341,
+        4111,
+        5347,
+        5370
+      ],
+      "PhaseInfo": {}
+    },
     "21411": {
       "Name": "魔化 重弩锐士",
       "ModelID": 2141,
@@ -2768,7 +2841,8 @@
       "SkillLst": [
         22061,
         22062,
-        22063
+        22063,
+        5342
       ],
       "PhaseInfo": {}
     },
@@ -2979,6 +3053,40 @@
         38022
       ],
       "PhaseInfo": {}
+    },
+    "22251": {
+      "Name": "魔化 硝石飞蝠",
+      "ModelID": 2225,
+      "DirectionAccelerateRatio": 100000,
+      "SprintAccelerateRatio": 75000,
+      "FightType": 134221836,
+      "CombatForce": 1.25,
+      "IconID": 6090,
+      "DataSID": 2225,
+      "KillLineUpLimit": 10000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 50
+        }
+      },
+      "SkillLst": [
+        22251,
+        22252,
+        5343,
+        22253
+      ],
+      "PhaseInfo": {
+        "1": {
+          "ID": 1,
+          "PhaseIcon": 0
+        },
+        "2": {
+          "ID": 2,
+          "PhaseIcon": 0
+        }
+      }
     },
     "22411": {
       "Name": "魔化 投戟兵",
@@ -4704,6 +4812,64 @@
         38040,
         4111,
         4311
+      ],
+      "PhaseInfo": {}
+    },
+    "31341": {
+      "Name": "精英幽焰剑卫",
+      "ModelID": 3134,
+      "DirectionAccelerateRatio": 3333,
+      "SprintAccelerateRatio": 15000,
+      "FightType": 134225924,
+      "CombatForce": 1.5,
+      "IconID": 6007,
+      "DataSID": 3134,
+      "KillLineUpLimit": 5000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 150
+        }
+      },
+      "SkillLst": [
+        31342,
+        31341,
+        4111,
+        5347,
+        31343,
+        5357,
+        5370,
+        4074
+      ],
+      "PhaseInfo": {}
+    },
+    "31342": {
+      "Name": "精英幽焰剑卫",
+      "ModelID": 3134,
+      "DirectionAccelerateRatio": 3333,
+      "SprintAccelerateRatio": 15000,
+      "FightType": 134225924,
+      "CombatForce": 1.5,
+      "IconID": 6007,
+      "DataSID": 3134,
+      "KillLineUpLimit": 5000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 180
+        }
+      },
+      "SkillLst": [
+        31342,
+        31341,
+        4111,
+        5347,
+        31343,
+        5357,
+        5370,
+        4074
       ],
       "PhaseInfo": {}
     },
@@ -7768,7 +7934,9 @@
         21335,
         21336,
         21337,
-        4111
+        4111,
+        21338,
+        5328
       ],
       "PhaseInfo": {}
     },
@@ -7890,7 +8058,8 @@
         38033,
         38034,
         21453,
-        21454
+        21454,
+        21455
       ],
       "PhaseInfo": {}
     },
@@ -8259,6 +8428,28 @@
         4051,
         38021,
         38022
+      ],
+      "PhaseInfo": {}
+    },
+    "22251": {
+      "Name": "魔化 飞行自爆",
+      "ModelID": 2225,
+      "DirectionAccelerateRatio": 0,
+      "SprintAccelerateRatio": 190000,
+      "FightType": 134221836,
+      "CombatForce": 1.25,
+      "IconID": 6004,
+      "DataSID": 2225,
+      "KillLineUpLimit": 10000,
+      "ImmuneKill": 0,
+      "Prop": {
+        "0": {
+          "HitActCD": 600,
+          "MoveSpeed": 30
+        }
+      },
+      "SkillLst": [
+        22251
       ],
       "PhaseInfo": {}
     },

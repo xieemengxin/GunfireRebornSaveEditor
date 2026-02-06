@@ -71,6 +71,18 @@
     "DefaultLock": 1,
     "UseNewCrossHair": 0
   },
+  "1404": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1404,
+    "CustomData": {},
+    "AttType": 1404,
+    "WeaponID": 1404,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
   "1409": {
     "SkinName": "初始",
     "Quality": "WeaponSkin_Normal",
@@ -91,6 +103,18 @@
     "CustomData": {},
     "AttType": 1411,
     "WeaponID": 1411,
+    "isOrigin": 1,
+    "DefaultLock": 1,
+    "UseNewCrossHair": 0
+  },
+  "1503": {
+    "SkinName": "初始",
+    "Quality": "WeaponSkin_Normal",
+    "Desc": "武器最原本的模样",
+    "IconID": 1503,
+    "CustomData": {},
+    "AttType": 1503,
+    "WeaponID": 1503,
     "isOrigin": 1,
     "DefaultLock": 1,
     "UseNewCrossHair": 0
@@ -204,7 +228,7 @@
   "10006": {
     "SkinName": "晶弓之鸟",
     "Quality": "WeaponSkin_Rare",
-    "Desc": "第四赛季奖励",
+    "Desc": "第四赛季奖励。赛季商店购买",
     "IconID": 12006,
     "CustomData": {},
     "AttType": 10006,
@@ -216,7 +240,7 @@
   "10007": {
     "SkinName": "傲雪寒梅",
     "Quality": "WeaponSkin_Legendary",
-    "Desc": "第四赛季奖励",
+    "Desc": "第四赛季奖励。赛季商店购买",
     "IconID": 12007,
     "CustomData": {},
     "AttType": 10007,
@@ -228,7 +252,7 @@
   "10008": {
     "SkinName": "电磁风暴",
     "Quality": "WeaponSkin_Rare",
-    "Desc": "第五赛季奖励",
+    "Desc": "第五赛季奖励。赛季商店购买",
     "IconID": 12008,
     "CustomData": {
       "SummonShape": {
@@ -245,7 +269,7 @@
   "10009": {
     "SkinName": "碳酸劲饮",
     "Quality": "WeaponSkin_Legendary",
-    "Desc": "第五赛季奖励",
+    "Desc": "第五赛季奖励。赛季商店购买",
     "IconID": 12009,
     "CustomData": {},
     "AttType": 10009,
@@ -257,7 +281,7 @@
   "10010": {
     "SkinName": "熔岩之心",
     "Quality": "WeaponSkin_Rare",
-    "Desc": "第六赛季奖励",
+    "Desc": "第六赛季奖励。赛季商店购买",
     "IconID": 12010,
     "CustomData": {},
     "AttType": 10010,
@@ -269,7 +293,7 @@
   "10011": {
     "SkinName": "海洋之心",
     "Quality": "WeaponSkin_Legendary",
-    "Desc": "第六赛季奖励",
+    "Desc": "第六赛季奖励。赛季商店购买",
     "IconID": 12011,
     "CustomData": {},
     "AttType": 10011,
@@ -277,5 +301,29 @@
     "isOrigin": 0,
     "DefaultLock": 0,
     "UseNewCrossHair": 1
+  },
+  "10012": {
+    "SkinName": "幻彩糖果",
+    "Quality": "WeaponSkin_Rare",
+    "Desc": "第七赛季奖励",
+    "IconID": 12012,
+    "CustomData": {},
+    "AttType": 10012,
+    "WeaponID": 1404,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
+  },
+  "10013": {
+    "SkinName": "荷鲁斯之眼",
+    "Quality": "WeaponSkin_Legendary",
+    "Desc": "第七赛季奖励",
+    "IconID": 12013,
+    "CustomData": {},
+    "AttType": 10013,
+    "WeaponID": 1503,
+    "isOrigin": 0,
+    "DefaultLock": 0,
+    "UseNewCrossHair": 0
   }
 }

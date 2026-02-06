@@ -388,5 +388,101 @@
     "Target": 100,
     "UnlockSID": 16105,
     "UnlockDesc": "使用呦呦在【灵界狂潮】中累计释放100次森源法球或木灵召唤"
+  },
+  "16106": {
+    "SID": 16106,
+    "Target": 1,
+    "UnlockSID": 1077,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16108": {
+    "SID": 16108,
+    "Target": 1,
+    "UnlockSID": 1079,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16110": {
+    "SID": 16110,
+    "Target": 1,
+    "UnlockSID": 1081,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16112": {
+    "SID": 16112,
+    "Target": 1,
+    "UnlockSID": 1083,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16114": {
+    "SID": 16114,
+    "Target": 1,
+    "UnlockSID": 1085,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16116": {
+    "SID": 16116,
+    "Target": 1,
+    "UnlockSID": 1087,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16124": {
+    "SID": 16124,
+    "Target": 1,
+    "UnlockSID": 1095,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16127": {
+    "SID": 16127,
+    "Target": 1,
+    "UnlockSID": 1098,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16128": {
+    "SID": 16128,
+    "Target": 1,
+    "UnlockSID": 1099,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16129": {
+    "SID": 16129,
+    "Target": 1,
+    "UnlockSID": 1100,
+    "UnlockDesc": "解锁苍玦"
+  },
+  "16130": {
+    "SID": 16130,
+    "Target": 1,
+    "UnlockSID": 1101,
+    "UnlockDesc": "解锁苍玦"
+  },
+  "16131": {
+    "SID": 16131,
+    "Target": 1,
+    "UnlockSID": 1102,
+    "UnlockDesc": "解锁苍玦"
+  },
+  "16132": {
+    "SID": 16132,
+    "Target": 1,
+    "UnlockSID": 1103,
+    "UnlockDesc": "进行一场游戏"
+  },
+  "16133": {
+    "SID": 16133,
+    "Target": 1,
+    "UnlockSID": 1104,
+    "UnlockDesc": "解锁呦呦"
+  },
+  "16134": {
+    "SID": 16134,
+    "Target": 1,
+    "UnlockSID": 1105,
+    "UnlockDesc": "解锁呦呦"
+  },
+  "16135": {
+    "SID": 16135,
+    "Target": 1,
+    "UnlockSID": 1106,
+    "UnlockDesc": "解锁呦呦"
   }
 }

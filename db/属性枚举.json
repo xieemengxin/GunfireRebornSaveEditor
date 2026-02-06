@@ -127,7 +127,8 @@
     "DebuffFactor": 116,
     "BurstCount": 117,
     "ChargeSpeed": 118,
-    "JumpHeight": 119
+    "JumpHeight": 119,
+    "AllLifeTime": 120
   },
   "STR_ENUM.INFO_PROP_LIST": {
     "SID": 1,

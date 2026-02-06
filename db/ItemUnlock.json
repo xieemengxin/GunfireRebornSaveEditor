@@ -1,0 +1,912 @@
+﻿{
+  "5763": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【魔化 独角金龟】50次"
+  },
+  "5727": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【大漠幼豚】50次"
+  },
+  "5747": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【大漠土狼】20次"
+  },
+  "5762": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【魔化 投雷散兵】10次"
+  },
+  "5770": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败【魔化 火雷散兵】5次"
+  },
+  "5723": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【精英土狼】1次"
+  },
+  "5724": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【魔化 徒甲兵】50次"
+  },
+  "5725": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "使用元素伤害击败【魔化 电雷散兵】50次"
+  },
+  "5731": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "暴击击败【魔化 右矛兵】50次"
+  },
+  "5707": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "使用非爆炸类伤害击败【流寇电刀手】50次"
+  },
+  "5716": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【魔化 左弩兵】15次"
+  },
+  "5703": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败【魔化 徒盾弩兵】30次"
+  },
+  "5704": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败【魔化 右矛兵】30次"
+  },
+  "5714": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "在龙陵墓穴第二关击败【魔化 右矛兵】20次"
+  },
+  "5733": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "精英及以上难度中击败【魔化 重弩锐士】50次"
+  },
+  "5759": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【魔化 马头锐士】50次"
+  },
+  "5717": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "精英及以上难度中击败【魔化 长弩锐士】50次"
+  },
+  "5738": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "精英及以上难度中击败【马贼隐士】50次"
+  },
+  "5739": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "暴击击败【马贼军师】20次"
+  },
+  "5742": {
+    "UnlockType": 0,
+    "TarNum": 100,
+    "UnlockDesc": "击败【魔化 投戟兵】100次"
+  },
+  "5773": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "精英及以上难度中击败【陆吾】1次"
+  },
+  "5756": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "精英及以上难度中击败【鱼龙后裔】1次"
+  },
+  "5758": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度中击败【陆吾】2次"
+  },
+  "5749": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度中击败【鱼龙后裔】2次"
+  },
+  "5750": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度中击败【陆吾】3次"
+  },
+  "5772": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度中击败【鱼龙后裔】3次"
+  },
+  "5775": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "精英及以上难度中击败【夜姬丸】1次"
+  },
+  "5777": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "精英及以上难度中击败【鲶人武士】50次"
+  },
+  "5779": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败处于燃烧状态【虚妄僧】30次"
+  },
+  "5752": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败处于电击状态【奔波儿灞】30次"
+  },
+  "5780": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败处于腐化状态【八腕目】30次"
+  },
+  "5784": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度中击败【夜姬丸】2次"
+  },
+  "5787": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度中击败【河童】20次"
+  },
+  "5788": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度中击败【夜姬丸】3次"
+  },
+  "5791": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【虚无僧】10次"
+  },
+  "5794": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度中击败【白鲛】20次"
+  },
+  "5793": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【夜姬丸】1次"
+  },
+  "5798": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "精英及以上难度中击败【敖龙】30次"
+  },
+  "5701": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "在龙陵墓穴第一关击败【魔化 重弩锐士】3次"
+  },
+  "5710": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "在龙陵墓穴第一关击败【魔化 重弩锐士】3次"
+  },
+  "5730": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "在龙陵墓穴第一关击败【魔化 徒盾弩兵】3次"
+  },
+  "5797": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "在龙陵墓穴第二关击败【魔化 右矛兵】20次"
+  },
+  "5740": {
+    "UnlockType": 0,
+    "TarNum": 32,
+    "UnlockDesc": "在龙陵墓穴第二关击败【魔化 投雷散兵】32次"
+  },
+  "5713": {
+    "UnlockType": 0,
+    "TarNum": 32,
+    "UnlockDesc": "在龙陵墓穴第二关击败【魔化 投雷散兵】32次"
+  },
+  "5802": {
+    "UnlockType": 0,
+    "TarNum": 100,
+    "UnlockDesc": "击败【鲶人枪手】100次"
+  },
+  "5801": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【魔化 电雷散兵】20次"
+  },
+  "5808": {
+    "UnlockType": 0,
+    "TarNum": 150,
+    "UnlockDesc": "击败【魔化 独角金龟】150次"
+  },
+  "5809": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【马贼军师】50次"
+  },
+  "5812": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【连城】1次"
+  },
+  "5811": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【马贼枪手】50次"
+  },
+  "5813": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英虚妄僧】3次"
+  },
+  "5814": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "暴击击败【大漠沙虫】30次"
+  },
+  "5815": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【流寇帮凶】10次"
+  },
+  "5816": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【马贼门客】20次"
+  },
+  "5817": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "击败【鲶人蚌兵】30次"
+  },
+  "5820": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度中击败【黑面流寇】20次"
+  },
+  "5818": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "击败【流寇电刀手】30次"
+  },
+  "5821": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英马头锐士】3次"
+  },
+  "5822": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【精英虚妄僧】1次"
+  },
+  "5823": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【钱龙】1次"
+  },
+  "5832": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败【精英独角金龟】5次"
+  },
+  "5833": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度中击败【钱龙】3次"
+  },
+  "5834": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度中击败【剧毒沙蜥】20次"
+  },
+  "5838": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度中击败【雷霆沙蜥】20次"
+  },
+  "5835": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英虚无僧】3次"
+  },
+  "5836": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【虬蛇】3次"
+  },
+  "5837": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英河童】3次"
+  },
+  "5842": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【大漠幼豚】50次"
+  },
+  "5845": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度中击败【虬蛇】2次"
+  },
+  "5847": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【精英河童】1次"
+  },
+  "5848": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "暴击击败【伞妖】10次"
+  },
+  "5850": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "精英及以上难度击败【钱龙】1次"
+  },
+  "5841": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英敖龙】3次"
+  },
+  "5852": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "击败【鲶人武士】30次"
+  },
+  "5853": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【河童】20次"
+  },
+  "5854": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【巡海夜叉】15次"
+  },
+  "5857": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【白鲛】15次"
+  },
+  "5858": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英巡海夜叉】3次"
+  },
+  "5859": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英河童】3次"
+  },
+  "5860": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度击败【钱龙】3次"
+  },
+  "5864": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "精英及以上难度击败【贯月仓】10次"
+  },
+  "5866": {
+    "UnlockType": 0,
+    "TarNum": 6,
+    "UnlockDesc": "击败【精英鲶人武士】6次"
+  },
+  "5867": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "精英及以上难度击败【鱼龙后裔】10次"
+  },
+  "5868": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "精英及以上难度击败【钱龙】5次"
+  },
+  "5870": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度击败【连城】2次"
+  },
+  "5871": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英独角金龟】3次"
+  },
+  "5872": {
+    "UnlockType": 0,
+    "TarNum": 100,
+    "UnlockDesc": "击败【魔化 独角金龟】100次"
+  },
+  "5873": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "精英及以上难度击败【风神】2次"
+  },
+  "5875": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "精英及以上难度击败【风神】1次"
+  },
+  "5876": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【雷霆沙蜥】10次"
+  },
+  "5877": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【魔化 精英马头锐士】15次"
+  },
+  "5874": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英土狼】3次"
+  },
+  "5878": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【魔化 硝石勇士】10次"
+  },
+  "5880": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败【大漠飞虫】50次"
+  },
+  "5886": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "精英及以上难度击败【蜘蛛猎手】20次"
+  },
+  "5882": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【连城】1次"
+  },
+  "5884": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【蚂蚁盾兵】10次"
+  },
+  "5885": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "精英及以上难度击败【连城】3次"
+  },
+  "5881": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败【精英蜘蛛猎手】5次"
+  },
+  "1008": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "在龙陵墓穴第二关击败【魔化 右矛兵】20次"
+  },
+  "1407": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【魔化 硝石勇士】20次"
+  },
+  "1509": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【魔化 毒雷散兵】10次"
+  },
+  "1010": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "使用非爆炸类伤害击败【魔化 马头锐士】10次"
+  },
+  "1102": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【精英马贼隐士】1次"
+  },
+  "1406": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【魔化 投戟兵】20次"
+  },
+  "1504": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【魔化 长弩锐士】20次"
+  },
+  "1303": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【陆吾】1次"
+  },
+  "1107": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "击败【大漠土狼】40次"
+  },
+  "1408": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【鱼龙后裔】1次"
+  },
+  "1505": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "暴击击败【马贼门客】40次"
+  },
+  "1412": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "使用火焰伤害击败【烈焰沙蜥】40次"
+  },
+  "1309": {
+    "UnlockType": 0,
+    "TarNum": 30,
+    "UnlockDesc": "使用腐蚀伤害击败【流寇恶徒】30次"
+  },
+  "1503": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "暴击击败【马贼军师】40次"
+  },
+  "1006": {
+    "UnlockType": 0,
+    "TarNum": 60,
+    "UnlockDesc": "击败【白鲛】60次"
+  },
+  "1105": {
+    "UnlockType": 0,
+    "TarNum": 60,
+    "UnlockDesc": "击败【鲶人蚌兵】60次"
+  },
+  "1305": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "使用雷电伤害击败【鲶人枪手】20次"
+  },
+  "1201": {
+    "UnlockType": 0,
+    "TarNum": 60,
+    "UnlockDesc": "击败【巡海夜叉】60次"
+  },
+  "1003": {
+    "UnlockType": 0,
+    "TarNum": 100,
+    "UnlockDesc": "击败【虚妄僧】100次"
+  },
+  "1104": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "使用火焰伤害击败【敖龙】40次"
+  },
+  "1502": {
+    "UnlockType": 0,
+    "TarNum": 100,
+    "UnlockDesc": "暴击击败【奔波儿灞】100次"
+  },
+  "1402": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【夜姬丸】1次"
+  },
+  "1401": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "在龙陵墓穴第一关击败【魔化 重弩锐士】3次"
+  },
+  "1209": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【魔化 左弩兵】15次"
+  },
+  "1004": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英沙蜥】3次"
+  },
+  "1512": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【流寇纵火者】3次"
+  },
+  "1508": {
+    "UnlockType": 0,
+    "TarNum": 40,
+    "UnlockDesc": "击败【伞妖】40次"
+  },
+  "1212": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败【精英流寇纵毒者】5次"
+  },
+  "1302": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英右矛兵】3次"
+  },
+  "1103": {
+    "UnlockType": 0,
+    "TarNum": 1,
+    "UnlockDesc": "击败【精英敖龙】1次"
+  },
+  "1507": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "击败【精英巡海夜叉】2次"
+  },
+  "1211": {
+    "UnlockType": 0,
+    "TarNum": 10,
+    "UnlockDesc": "击败【魔化 重弩锐士】10次"
+  },
+  "1602": {
+    "UnlockType": 0,
+    "TarNum": 60,
+    "UnlockDesc": "击败【魔化 徒甲兵】60次"
+  },
+  "1510": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【奔波儿灞】20次"
+  },
+  "1601": {
+    "UnlockType": 0,
+    "TarNum": 50,
+    "UnlockDesc": "击败任意【灯笼鬼】50次"
+  },
+  "1603": {
+    "UnlockType": 0,
+    "TarNum": 3,
+    "UnlockDesc": "击败【精英鲶人武士】3次"
+  },
+  "1213": {
+    "UnlockType": 0,
+    "TarNum": 2,
+    "UnlockDesc": "击败【连城】2次"
+  },
+  "1409": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败【敖龙】5次"
+  },
+  "1310": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【流寇电刀手】15次"
+  },
+  "1414": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【剧毒沙蜥】20次"
+  },
+  "1016": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "暴击击败【大漠土狼】15次"
+  },
+  "1416": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败【魔化 火硝勇士】15次"
+  },
+  "1606": {
+    "UnlockType": 0,
+    "TarNum": 15,
+    "UnlockDesc": "击败自身10米范围内的【鲶人武士】15次"
+  },
+  "1418": {
+    "UnlockType": 0,
+    "TarNum": 20,
+    "UnlockDesc": "击败【招潮蟹】20次"
+  },
+  "1608": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "击败自身5米范围内的【魔化 左枪兵】5次"
+  },
+  "1020": {
+    "UnlockType": 0,
+    "TarNum": 5,
+    "UnlockDesc": "暴击击败【魔化 幽焰剑卫】5次"
+  },
+  "201": {
+    "UnlockType": 1,
+    "TarNum": 25,
+    "UnlockDesc": "天赋到达25级"
+  },
+  "206": {
+    "UnlockType": 1,
+    "TarNum": 40,
+    "UnlockDesc": "天赋到达40级"
+  },
+  "207": {
+    "UnlockType": 1,
+    "TarNum": 55,
+    "UnlockDesc": "天赋到达55级"
+  },
+  "212": {
+    "UnlockType": 2,
+    "TarNum": 400,
+    "UnlockDesc": ""
+  },
+  "213": {
+    "UnlockType": 2,
+    "TarNum": 600,
+    "UnlockDesc": ""
+  },
+  "214": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": ""
+  },
+  "215": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": ""
+  },
+  "115": {
+    "UnlockType": 1,
+    "TarNum": 35,
+    "UnlockDesc": "天赋到达35级"
+  },
+  "1411": {
+    "UnlockType": 1,
+    "TarNum": 10,
+    "UnlockDesc": "天赋到达10级"
+  },
+  "5803": {
+    "UnlockType": 1,
+    "TarNum": 15,
+    "UnlockDesc": "天赋到达15级"
+  },
+  "1410": {
+    "UnlockType": 1,
+    "TarNum": 20,
+    "UnlockDesc": "天赋到达20级"
+  },
+  "5702": {
+    "UnlockType": 1,
+    "TarNum": 50,
+    "UnlockDesc": "天赋到达50级"
+  },
+  "5734": {
+    "UnlockType": 1,
+    "TarNum": 70,
+    "UnlockDesc": "天赋到达70级"
+  },
+  "1007": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": "【灵界来客】专属武器"
+  },
+  "1214": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": "【灵界来客】专属武器"
+  },
+  "1513": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": "【灵界来客】专属武器"
+  },
+  "1514": {
+    "UnlockType": 3,
+    "TarNum": 2001,
+    "UnlockDesc": "【灵界来客】专属武器"
+  },
+  "119": {
+    "UnlockType": 1,
+    "TarNum": 60,
+    "UnlockDesc": "天赋到达60级"
+  },
+  "216": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": ""
+  },
+  "217": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": ""
+  },
+  "1215": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": "【神谋巧匠】专属武器"
+  },
+  "1312": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": "【神谋巧匠】专属武器"
+  },
+  "1415": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": "【神谋巧匠】专属武器"
+  },
+  "1108": {
+    "UnlockType": 3,
+    "TarNum": 2011,
+    "UnlockDesc": "【神谋巧匠】专属武器"
+  },
+  "218": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": ""
+  },
+  "219": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": ""
+  },
+  "1017": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": "【墨雪画境】专属武器"
+  },
+  "1417": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": "【墨雪画境】专属武器"
+  },
+  "1701": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": "【墨雪画境】专属武器"
+  },
+  "1703": {
+    "UnlockType": 3,
+    "TarNum": 2021,
+    "UnlockDesc": "【墨雪画境】专属武器"
+  },
+  "1704": {
+    "UnlockType": 1,
+    "TarNum": 30,
+    "UnlockDesc": "天赋到达30级"
+  },
+  "1314": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": "【古木灵歌】专属武器"
+  },
+  "1516": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": "【古木灵歌】专属武器"
+  },
+  "1709": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": "【古木灵歌】专属武器"
+  },
+  "1217": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": "【古木灵歌】专属武器"
+  },
+  "220": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": ""
+  },
+  "221": {
+    "UnlockType": 3,
+    "TarNum": 2031,
+    "UnlockDesc": ""
+  }
+}

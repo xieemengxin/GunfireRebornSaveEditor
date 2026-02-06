@@ -27,6 +27,7 @@
             <li>✨ 灵佑管理 - 英雄专属分类</li>
             <li>🎭 令牌管理 - 三步式令牌配置</li>
             <li>🎲 骰子管理 - S6赛季骰子配置</li>
+            <li>💎 S7符石符能 - 4x4方格可视化配置，支持拖放和旋转</li>
             <li>⚙️ 属性修改 - 角色和武器属性</li>
             <li>🤖 NPC管理 - 生成和管理游戏NPC</li>
           </ul>
@@ -104,6 +105,10 @@
             <DiceTab />
           </el-tab-pane>
 
+          <el-tab-pane label="S7符石符能" name="s7module">
+            <S7ModuleGenerator />
+          </el-tab-pane>
+
           <el-tab-pane label="属性修改" name="attribute">
             <AttributeTab />
           </el-tab-pane>
@@ -138,6 +143,7 @@ import RelicTab from '@/components/RelicTab.vue'
 import BenedictionTab from '@/components/BenedictionTab.vue'
 import WandTab from '@/components/WandTab.vue'
 import DiceTab from '@/components/DiceTab.vue'
+import S7ModuleGenerator from '@/components/S7ModuleGenerator.vue'
 import AttributeTab from '@/components/AttributeTab.vue'
 import NpcTab from '@/components/NpcTab.vue'
 import ToolsTab from '@/components/ToolsTab.vue'
@@ -151,6 +157,7 @@ export default {
     BenedictionTab,
     WandTab,
     DiceTab,
+    S7ModuleGenerator,
     AttributeTab,
     NpcTab,
     ToolsTab,
