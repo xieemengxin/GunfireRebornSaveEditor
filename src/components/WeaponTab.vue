@@ -356,23 +356,36 @@ export default {
       ElMessage.success(`已移除铭刻: ${inscription.name}`)
     }
     
+    // 强化默认值映射 {enhanceId: [value1, value2]}
+    const enhanceDefaults = {
+      '13801': [4500, 0],    // 猛攻 Att: (3000, 4500, 0, 0)
+      '13802': [6000, 0],    // 扩容 MaxBullet: (4000, 6000, 0, 0)
+      '13803': [-4000, 0],   // 灵巧 FillTime: (-4000, -2000, 0, 0)
+      '13804': [3000, 0],    // 神速 AttSpeed: (2000, 3000, 0, 0)
+      '13805': [0, 12000],   // 暴击 CrazyEff: (0, 0, 8000, 12000)
+      '13806': [3000, 0],    // 多重 Trajectory: (2000, 3000, 0, 0)
+      '13807': [0, 60],      // 幸运 LuckyHit: (0, 0, 40, 60)
+      '13808': [8000, 0],    // 元素 DebuffProb: (6000, 8000, 0, 0)
+    }
+
     // 选择强化模组
     const selectEnhance = (enhanceId) => {
       const enhance = enhanceOptions.value.find(item => item.id === enhanceId)
       if (enhance) {
         weaponForm.enhance.id = enhanceId
         weaponForm.enhance.attrName = enhance.attrName || ''
-        
+
         // 如果是无强化模组，清空数值
         if (enhanceId === '0') {
           weaponForm.enhance.value1 = 0
           weaponForm.enhance.value2 = 0
-        } else if (weaponForm.enhance.value1 === 0 && weaponForm.enhance.value2 === 0) {
-          // 如果当前数值为0，设置默认值
-          weaponForm.enhance.value1 = 3000
-          weaponForm.enhance.value2 = 0
+        } else {
+          // 按强化类型设置默认值
+          const defaults = enhanceDefaults[enhanceId] || [3000, 0]
+          weaponForm.enhance.value1 = defaults[0]
+          weaponForm.enhance.value2 = defaults[1]
         }
-        
+
         ElMessage.success(`已选择强化模组: ${enhance.name}`)
       }
     }

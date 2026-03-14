@@ -1245,7 +1245,7 @@ const isTaskCompleted = (taskId) => {
   return currentSeasonTask.value?.DT?.[taskId] !== undefined
 }
 
-// 根据选中的武器和品质过滤可用铭刻
+// 根据品质过滤可用铭刻（不限制武器类型）
 const filteredInscriptionTableData = computed(() => {
   let filtered = inscriptionTableData.value
 
@@ -1254,47 +1254,7 @@ const filteredInscriptionTableData = computed(() => {
     filtered = filtered.filter(inscription => inscription.itemType === inscriptionQualityFilter.value)
   }
 
-  // 如果没有选择武器，返回品质筛选后的结果
-  if (!selectedWeaponForAdd.value) {
-    return filtered
-  }
-
-  const weaponId = parseInt(selectedWeaponForAdd.value.id)
-  const categoryLabel = selectedWeaponForAdd.value.categoryLabel || []
-
-  return filtered.filter(inscription => {
-    // 检查 LimitWeapon：如果有限制，武器ID必须在列表中
-    if (inscription.limitWeapon.length > 0) {
-      if (inscription.limitWeapon != null && inscription.limitWeapon.size != 0 && !inscription.limitWeapon.includes(weaponId)) {
-        return false
-      }
-    }
-
-    // 检查 ExcludeWeapon：武器ID不能在排除列表中
-    if (inscription.excludeWeapon.length > 0) {
-      if (inscription.excludeWeapon.includes(weaponId)) {
-        return false
-      }
-    }
-
-    // 检查 LimitWeaponType：如果有限制，武器的 categoryLabel 中至少有一个类型在限制列表中
-    if (inscription.limitWeaponType.length > 0) {
-      const hasMatchingType = categoryLabel.some(label => inscription.limitWeaponType.includes(label))
-      if (!hasMatchingType) {
-        return false
-      }
-    }
-
-    // 检查 ExcludeWeaponType：武器的 categoryLabel 中不能有任何类型在排除列表中
-    if (inscription.excludeWeaponType.length > 0) {
-      const hasExcludedType = categoryLabel.some(label => inscription.excludeWeaponType.includes(label))
-      if (hasExcludedType) {
-        return false
-      }
-    }
-
-    return true
-  })
+  return filtered
 })
 
 // 生命周期
@@ -2012,38 +1972,23 @@ const handleEnhanceRowClick = (row) => {
   selectEnhance()
 }
 
+// 强化默认值映射 {enhanceId: [value1, value2]}
+const enhanceDefaults = {
+  13801: [4500, 0],    // 猛攻 Att: (3000, 4500, 0, 0)
+  13802: [6000, 0],    // 扩容 MaxBullet: (4000, 6000, 0, 0)
+  13803: [-4000, 0],   // 灵巧 FillTime: (-4000, -2000, 0, 0)
+  13804: [3000, 0],    // 神速 AttSpeed: (2000, 3000, 0, 0)
+  13805: [0, 12000],   // 暴击 CrazyEff: (0, 0, 8000, 12000)
+  13806: [3000, 0],    // 多重 Trajectory: (2000, 3000, 0, 0)
+  13807: [0, 60],      // 幸运 LuckyHit: (0, 0, 40, 60)
+  13808: [8000, 0],    // 元素 DebuffProb: (6000, 8000, 0, 0)
+}
+
 const selectEnhance = () => {
   if (weaponForm.selectedEnhanceId !== '0') {
-    weaponForm.enhanceValue1 = 3000
-    weaponForm.enhanceValue2 = 0
-
-    if(weaponForm.selectedEnhanceId == 13808){
-      weaponForm.enhanceValue1 = 8000
-    }
-     if(weaponForm.selectedEnhanceId == 13802){
-      weaponForm.enhanceValue1 = 6000
-    }
-    if(weaponForm.selectedEnhanceId == 13801){
-      weaponForm.enhanceValue1 = 4500
-    }
-    if(weaponForm.selectedEnhanceId == 13803){
-      weaponForm.enhanceValue1 = 0
-      weaponForm.enhanceValue2 = 4000
-    }
-    if(weaponForm.selectedEnhanceId == 13804){
-      weaponForm.enhanceValue1 = 3000
-    }
-    if(weaponForm.selectedEnhanceId == 13805){
-      weaponForm.enhanceValue1 = 0
-      weaponForm.enhanceValue2 = 12000
-    }
-    if(weaponForm.selectedEnhanceId == 13806){
-      weaponForm.enhanceValue1 = 3000
-    }
-    if(weaponForm.selectedEnhanceId == 13807){
-      weaponForm.enhanceValue1 = 0
-      weaponForm.enhanceValue2 = 60
-    }
+    const defaults = enhanceDefaults[weaponForm.selectedEnhanceId] || [3000, 0]
+    weaponForm.enhanceValue1 = defaults[0]
+    weaponForm.enhanceValue2 = defaults[1]
   }
 }
 

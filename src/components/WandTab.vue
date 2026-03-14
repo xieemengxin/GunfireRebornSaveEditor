@@ -645,7 +645,18 @@ export default {
           ElMessage.warning('该步骤暂无代码')
           return
         }
-        await navigator.clipboard.writeText(codeToCopy)
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(codeToCopy)
+        } else {
+          const textarea = document.createElement('textarea')
+          textarea.value = codeToCopy
+          textarea.style.position = 'fixed'
+          textarea.style.left = '-9999px'
+          document.body.appendChild(textarea)
+          textarea.select()
+          document.execCommand('copy')
+          document.body.removeChild(textarea)
+        }
         const stepNames = {
           step1: '第一步',
           step2: '第二步', 

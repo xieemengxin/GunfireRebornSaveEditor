@@ -300,7 +300,18 @@ Utils.CloneNpc(heroId, npcId, autoAction)
       }
       
       try {
-        await navigator.clipboard.writeText(generatedCode.value)
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(generatedCode.value)
+        } else {
+          const textarea = document.createElement('textarea')
+          textarea.value = generatedCode.value
+          textarea.style.position = 'fixed'
+          textarea.style.left = '-9999px'
+          document.body.appendChild(textarea)
+          textarea.select()
+          document.execCommand('copy')
+          document.body.removeChild(textarea)
+        }
         ElMessage.success('代码已复制到剪贴板！')
       } catch (error) {
         ElMessage.error('复制失败，请手动复制')

@@ -55,13 +55,25 @@ export const downloadLuaFile = async (content, defaultFileName = 'script.lua') =
 }
 
 /**
- * 复制代码到剪贴板
+ * 复制代码到剪贴板（兼容非安全上下文）
  * @param {string} code - 要复制的代码
  * @param {string} successMessage - 成功消息
  */
 export const copyCode = async (code, successMessage = '代码已复制到剪贴板') => {
   try {
-    await navigator.clipboard.writeText(code)
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(code)
+    } else {
+      // fallback: 使用 textarea + execCommand 兼容非安全上下文
+      const textarea = document.createElement('textarea')
+      textarea.value = code
+      textarea.style.position = 'fixed'
+      textarea.style.left = '-9999px'
+      document.body.appendChild(textarea)
+      textarea.select()
+      document.execCommand('copy')
+      document.body.removeChild(textarea)
+    }
     ElMessage.success(successMessage)
   } catch (err) {
     console.error('复制失败:', err)

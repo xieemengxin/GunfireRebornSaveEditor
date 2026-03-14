@@ -227,15 +227,44 @@
           />
           <span style="margin-left: 10px; color: #909399;">有效范围: 0-30</span>
         </el-form-item>
+
+        <el-divider content-position="left">符能配置</el-divider>
+
+        <el-form-item label="突破点数限制">
+          <el-switch
+            v-model="scriptParams.breakLimit"
+            active-text="开启"
+            inactive-text="关闭"
+          />
+          <span style="margin-left: 10px; color: #909399;">
+            {{ scriptParams.breakLimit ? '突破模式：可设置更高点数' : '普通模式：3-8点' }}
+          </span>
+        </el-form-item>
+
         <el-form-item label="符能总点数" required>
           <el-input-number
             v-model="scriptParams.defaultTP"
-            :min="3"
-            :max="8"
+            :min="scriptParams.breakLimit ? 3 : 3"
+            :max="scriptParams.breakLimit ? 999 : 8"
             placeholder="3-8"
           />
-          <span style="margin-left: 10px; color: #909399;">有效范围: 3-8</span>
+          <span style="margin-left: 10px; color: #909399;">
+            {{ scriptParams.breakLimit ? '有效范围: 3-999' : '有效范围: 3-8' }}
+          </span>
         </el-form-item>
+
+        <el-form-item v-if="scriptParams.breakLimit" label="最大点数上限">
+          <el-input-number
+            v-model="scriptParams.targetMaxPoint"
+            :min="1"
+            :max="9999"
+            placeholder="默认 999"
+          />
+          <span style="margin-left: 10px; color: #909399;">
+            突破模式下的点数上限 (默认 999)
+          </span>
+        </el-form-item>
+
         <el-form-item>
           <el-button type="primary" @click="updateGeneratedScript">生成脚本</el-button>
         </el-form-item>
@@ -269,8 +298,10 @@ const generatedScript = ref('')
 // 脚本生成参数
 const scriptParams = ref({
   heroId: null,
-  defaultSP: 0,  // 符石起始点数，默认0
-  defaultTP: 5   // 符能总点数，默认5
+  defaultSP: 0,        // 符石起始点数，默认0
+  defaultTP: 5,        // 符能总点数，默认5
+  breakLimit: false,   // 是否突破符能点数限制
+  targetMaxPoint: 999  // 突破限制时的目标最大点数
 })
 
 // 符石和符能数据
@@ -664,7 +695,7 @@ const generateScript = () => {
 
 // 更新生成的脚本
 const updateGeneratedScript = () => {
-  const { heroId, defaultSP, defaultTP } = scriptParams.value
+  const { heroId, defaultSP, defaultTP, breakLimit, targetMaxPoint } = scriptParams.value
 
   // 验证参数
   if (!heroId) {
@@ -677,13 +708,26 @@ const updateGeneratedScript = () => {
     return
   }
 
-  if (defaultTP < 3 || defaultTP > 8) {
-    generatedScript.value = '-- 符能总点数范围必须在 3-8 之间'
-    return
+  // 根据是否突破限制验证 TP 范围
+  if (breakLimit) {
+    if (defaultTP < 3 || defaultTP > 999) {
+      generatedScript.value = '-- 突破模式下符能总点数范围必须在 3-999 之间'
+      return
+    }
+    if (targetMaxPoint < 1 || targetMaxPoint > 9999) {
+      generatedScript.value = '-- 最大点数上限范围必须在 1-9999 之间'
+      return
+    }
+  } else {
+    if (defaultTP < 3 || defaultTP > 8) {
+      generatedScript.value = '-- 普通模式下符能总点数范围必须在 3-8 之间'
+      return
+    }
   }
 
   let script = '-- S7 符石符能配置脚本\n'
-  script += `-- 生成时间: ${new Date().toLocaleString()}\n\n`
+  script += `-- 生成时间: ${new Date().toLocaleString()}\n`
+  script += breakLimit ? '-- 模式: 突破限制模式\n\n' : '-- 模式: 普通模式\n\n'
   script += 'require("Utils")\n\n'
 
   // 收集所有符能和符石
@@ -713,13 +757,23 @@ const updateGeneratedScript = () => {
   // 生成符能配置
   if (crystals.length > 0) {
     script += '-- ========== 符能配置 ==========\n'
-    script += `-- 共 ${crystals.length} 个符能\n\n`
+    script += `-- 共 ${crystals.length} 个符能\n`
+    if (breakLimit) {
+      script += `-- 突破模式: TP=${defaultTP}, 最大上限=${targetMaxPoint}\n\n`
+    } else {
+      script += `-- 普通模式: TP=${defaultTP} (3-8)\n\n`
+    }
 
     crystals.forEach(crystal => {
       const x = crystal.index % 4
       const y = Math.floor(crystal.index / 4)
       script += `-- ${crystal.name} - 位置(${x},${y}), 旋转${crystal.rotation}°\n`
-      script += `Utils.AddS7Crystal(${heroId}, ${crystal.id}, ${defaultTP})\n\n`
+
+      if (breakLimit) {
+        script += `Utils.AddS7Crystal(${heroId}, ${crystal.id}, ${defaultTP}, true, ${targetMaxPoint})\n\n`
+      } else {
+        script += `Utils.AddS7Crystal(${heroId}, ${crystal.id}, ${defaultTP})\n\n`
+      }
     })
   }
 
@@ -741,20 +795,36 @@ const updateGeneratedScript = () => {
   script += '--   iModuleSID: 符石ID\n'
   script += '--   iQuality: 品质，固定为1\n'
   script += '--   iStartPoint: 起始点数，有效范围 0-30\n\n'
-  script += '-- Utils.AddS7Crystal(heroId, iCrystalSID, iTotalPoint)\n'
+  script += '-- Utils.AddS7Crystal(heroId, iCrystalSID, iTotalPoint, bBreakLimit, iTargetMaxPoint)\n'
   script += '--   iCrystalSID: 符能ID\n'
-  script += '--   iTotalPoint: 总点数，有效范围 3-8\n'
+  script += '--   iTotalPoint: 总点数\n'
+  script += '--   bBreakLimit: 是否突破限制 (可选，默认 false)\n'
+  script += '--   iTargetMaxPoint: 突破限制时的最大点数 (可选，默认 999)\n'
+  script += '--   普通模式: iTotalPoint 范围 3-8\n'
+  script += '--   突破模式: iTotalPoint 可达 999，需设置 bBreakLimit=true\n'
 
   generatedScript.value = script
 }
 
 // 复制脚本
-const copyScript = () => {
-  navigator.clipboard.writeText(generatedScript.value).then(() => {
+const copyScript = async () => {
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(generatedScript.value)
+    } else {
+      const textarea = document.createElement('textarea')
+      textarea.value = generatedScript.value
+      textarea.style.position = 'fixed'
+      textarea.style.left = '-9999px'
+      document.body.appendChild(textarea)
+      textarea.select()
+      document.execCommand('copy')
+      document.body.removeChild(textarea)
+    }
     ElMessage.success('脚本已复制到剪贴板')
-  }).catch(() => {
+  } catch (err) {
     ElMessage.error('复制失败')
-  })
+  }
 }
 </script>
 
