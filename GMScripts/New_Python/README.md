@@ -34,6 +34,7 @@ Scripts importer 会把 `import utils`（小写）解析到同一个 `Utils.py` 
 **换上新编的 GuGuMod 插件后没有长度限制**。
 
 还在用旧插件的话，单个文件保持在 16000 字符以内（`Utils.py` 当前约 14000）。
+
 面板把字符串按 LPStr（ANSI 代码页，中文系统是 GBK）传给 dll，GBK 里没有的字符
 （emoji、少数符号）会变成 `?`。
 
