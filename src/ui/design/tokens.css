@@ -1,0 +1,136 @@
+/*
+ * 漆器工作台 —— 设计令牌
+ *
+ * 两套主题共用一组变量名，组件只认变量、不认具体颜色。
+ * 默认「温木」：暖褐调，比纯黑亮一大截，长时间盯着不压抑。
+ * 「宣纸」是浅色版，data-theme="light" 切换。
+ *
+ * 三个语义色在两套主题里含义不变：
+ *   朱砂 cinnabar  写入 / 危险 / 主动作
+ *   青瓷 celadon   只读 / 已验证 / 安全
+ *   鎏金 gold      结构 / 元数据 / 游戏内 ID
+ * 颜色是信息，不是装饰。
+ *
+ * 命名约定：-bright 表示「更醒目的文字色」，-dim 表示「更弱的描边/衬底色」。
+ * 浅色主题里 -bright 会比基色更深，-dim 更浅——语义一致，明度反过来。
+ */
+:root {
+  /* 温木底 */
+  --lacquer-900: #231c17;
+  --lacquer-850: #2c241d;
+  --lacquer-800: #342a22;
+  --lacquer-700: #3d3229;
+  --lacquer-600: #493c31;
+  --lacquer-550: #59493c;
+  --lacquer-500: #6b5949;
+
+  /* 文字 */
+  --rice-100: #f8f3ea;
+  --rice-200: #e8dfd2;
+  --rice-300: #c9bcaa;
+  --ink-400: #a2937f;
+  --ink-500: #8d7e69;
+
+  /* 语义 */
+  --cinnabar: #e04c42;
+  --cinnabar-bright: #f4776c;
+  --cinnabar-dim: #96352e;
+  --cinnabar-wash: rgba(224, 76, 66, 0.14);
+
+  --gold: #d8ae67;
+  --gold-bright: #ecc98c;
+  --gold-dim: #8a7040;
+  --gold-wash: rgba(216, 174, 103, 0.12);
+
+  --celadon: #8ec3b3;
+  --celadon-bright: #b0dccf;
+  --celadon-dim: #4e7267;
+  --celadon-wash: rgba(142, 195, 179, 0.12);
+
+  --amber: #e0a94c;
+  --amber-wash: rgba(224, 169, 76, 0.14);
+
+  /* 实心强调面（主按钮、选中态）单独给一对，两套主题都能保证对比度 */
+  --solid-bg: #96352e;
+  --solid-bg-hover: #b8423a;
+  --solid-border: #e04c42;
+  --solid-fg: #fdf7f0;
+
+  /* 页面底纹 */
+  --page-bg: var(--lacquer-850);
+  --page-glow-a: rgba(216, 174, 103, 0.06);
+  --page-glow-b: rgba(224, 76, 66, 0.05);
+
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 6px 18px rgba(0, 0, 0, 0.28);
+  --shadow-pop: 0 16px 44px rgba(0, 0, 0, 0.45);
+  --mask-bg: rgba(20, 15, 12, 0.66);
+
+  /* 字体：国内部署，不能依赖 Google Fonts，全部走系统栈 */
+  --font-display: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC",
+    "SimSun", serif;
+  --font-ui: "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Source Han Sans SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", "Menlo",
+    Consolas, "Courier New", monospace;
+
+  /* 尺寸 */
+  --r-sm: 3px;
+  --r-md: 5px;
+  --r-lg: 8px;
+
+  --rail-w: 188px;
+  --out-w: 424px;
+  --top-h: 52px;
+
+  color-scheme: dark;
+}
+
+/* 宣纸 —— 浅色版 */
+:root[data-theme='light'] {
+  --lacquer-900: #ffffff;
+  --lacquer-850: #f3ede1;
+  --lacquer-800: #fbf8f1;
+  --lacquer-700: #ece4d4;
+  --lacquer-600: #e1d7c3;
+  --lacquer-550: #cec0a6;
+  --lacquer-500: #b3a184;
+
+  --rice-100: #2a221b;
+  --rice-200: #43382d;
+  --rice-300: #5f5244;
+  --ink-400: #837260;
+  --ink-500: #9d8b76;
+
+  --cinnabar: #bf3b32;
+  --cinnabar-bright: #a4302a;
+  --cinnabar-dim: #d8938c;
+  --cinnabar-wash: rgba(191, 59, 50, 0.09);
+
+  --gold: #8f7639;
+  --gold-bright: #6f5518;
+  --gold-dim: #8f7639;
+  --gold-wash: rgba(143, 118, 57, 0.1);
+
+  --celadon: #3d6f61;
+  --celadon-bright: #2c574b;
+  --celadon-dim: #8fb3a7;
+  --celadon-wash: rgba(61, 111, 97, 0.1);
+
+  --amber: #8a5f18;
+  --amber-wash: rgba(138, 95, 24, 0.11);
+
+  --solid-bg: #bf3b32;
+  --solid-bg-hover: #a4302a;
+  --solid-border: #a4302a;
+  --solid-fg: #fff8f4;
+
+  --page-bg: var(--lacquer-850);
+  --page-glow-a: rgba(143, 118, 57, 0.07);
+  --page-glow-b: rgba(191, 59, 50, 0.05);
+
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 2px 8px rgba(90, 70, 45, 0.09);
+  --shadow-pop: 0 16px 44px rgba(90, 70, 45, 0.22);
+  --mask-bg: rgba(60, 48, 34, 0.4);
+
+  color-scheme: light;
+}

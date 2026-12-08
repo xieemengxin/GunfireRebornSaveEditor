@@ -1,0 +1,498 @@
+﻿using GuGuMod.Mods;
+using GuGuMod.Mods.GMPro;
+using StandaloneWorks;
+using SteamHome;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using UniverseLib.UI;
+using UniverseLib.UI.Models;
+using UniverseLib.UI.Widgets.ScrollView;
+using static UnityEngine.UI.StencilMaterial;
+
+namespace GuGuMod.UI.Panels
+{
+    class GMProPanel : UEPanel
+    {
+        public GMProPanel(UIBase owner) : base(owner)
+        {
+        }
+
+        public override UIManager.Panels PanelType => UIManager.Panels.GMPro;
+
+        public override string Name => "GMPro";
+
+        public override int MinWidth => 350;
+        public override int MinHeight => 750;
+        public override Vector2 DefaultAnchorMin => new(0.5f, 0.03f);
+        public override Vector2 DefaultAnchorMax => new(0.9f, 0.2f);
+
+        private TableDataSource dataSource;
+        private ScrollPool<DataEntryCell> scrollPool;
+
+        public bool isMaster = false;
+
+        //GMPro是否已注入
+        public bool GMProInjected = false;
+        public Text injectedStatus;
+        public Text masterLabel;
+
+        private InputFieldRef codeInputField;
+        protected override void ConstructPanelContent()
+        {
+            // 创建一个垂直布局的主容器，用于分隔上下两部分
+            GameObject mainContainer = UIFactory.CreateUIObject("MainContainer", this.ContentRoot);
+            UIFactory.SetLayoutElement(mainContainer, flexibleWidth: 9999, flexibleHeight: 9999);
+            UIFactory.SetLayoutGroup<VerticalLayoutGroup>(mainContainer, false, false, true, true, 0, 0, 0, 0, 0);
+
+            // 上方区域 - 滚动表格部分
+            GameObject topSection = UIFactory.CreateUIObject("TopSection", mainContainer);
+            UIFactory.SetLayoutElement(topSection, flexibleWidth: 9999, flexibleHeight: 3000); // 占30%高度
+            UIFactory.SetLayoutGroup<VerticalLayoutGroup>(topSection, false, false, true, true, 0, 0, 0, 0, 0);
+
+            //创建注入按钮，注入状态
+            GameObject injectRow = UIFactory.CreateUIObject("injectRow", topSection);
+            UIFactory.SetLayoutElement(injectRow, minHeight: 25, flexibleWidth: 9999);
+            UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(injectRow, false, false, true, true, 5, 2, 2, 2, 2);
+
+            ButtonRef injectButton = UIFactory.CreateButton(injectRow, "InjectButton", "注入GMPro", new Color(0.2f, 0.5f, 0.2f));
+            UIFactory.SetLayoutElement(injectButton.Component.gameObject, minHeight: 30, minWidth: 80);
+            Text injectedLabel = UIFactory.CreateLabel(injectRow, "InjectedLabel", "GM:", TextAnchor.MiddleLeft, Color.white);
+            injectedStatus = UIFactory.CreateLabel(injectRow, "InjectedStatus", GMProInjected ? "已注入" : "未注入", TextAnchor.MiddleLeft, GMProInjected ? Color.green : Color.white);
+            injectButton.OnClick += () =>
+            {
+                if (GMProInjected)
+                {
+                    GuGuCore.LogWarning("GMPro已注入");
+                    return;
+                }
+                //else {
+                //    bool isSteam = GMPro.CheckSteamManagerExists();
+
+                //    if (!isSteam)
+                //    {
+                //        GMProInjected = true;
+                //        injectedStatus.text = "只支持Steam";
+                //       injectedStatus.color = Color.green;
+                //        GuGuCore.LogWarning("GMPro  只支持Steam");
+                //    }
+
+                //    if (GMProLoader.LoadGMPro(isSteam))
+                //    {
+                //       GMProInjected = true;
+                //       injectedStatus.text = "已注入";
+                //       injectedStatus.color = Color.green;
+                //        GuGuCore.LogWarning("GMPro注入成功");
+                //    }
+                //}
+
+            };
+            // 是不是主机
+            masterLabel = UIFactory.CreateLabel(injectRow, "masterLabel", isMaster ? "你是队长" : "你不是队长", TextAnchor.MiddleLeft, isMaster ? Color.green : Color.white);
+
+
+
+            // 创建滚动视图用于表格
+            scrollPool = UIFactory.CreateScrollPool<DataEntryCell>(topSection, "DataEntries", out GameObject scrollObj,
+                out GameObject scrollContent, new Color(0.03f, 0.03f, 0.03f));
+            UIFactory.SetLayoutElement(scrollObj, flexibleWidth: 9999, flexibleHeight: 9999);
+
+            // 添加底部控制栏到上方区域
+            GameObject optionsRow = UIFactory.CreateUIObject("OptionsRow", topSection);
+            UIFactory.SetLayoutElement(optionsRow, minHeight: 25, flexibleWidth: 9999);
+            UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(optionsRow, false, false, true, true, 5, 2, 2, 2, 2);
+
+            // 初始化数据源和回调
+            dataSource = new TableDataSource();
+            scrollPool.Initialize(dataSource);
+
+            // 创建分割线
+            GameObject separatorObj = UIFactory.CreateUIObject("Separator", mainContainer);
+            UIFactory.SetLayoutElement(separatorObj, minHeight: 2, flexibleWidth: 9999);
+            Image separator = separatorObj.AddComponent<Image>();
+            separator.color = new Color(0.3f, 0.5f, 0.4f, 1.0f); 
+
+            // 下方区域 - 留给自定义内容
+            GameObject bottomSection = UIFactory.CreateUIObject("BottomSection", mainContainer);
+            UIFactory.SetLayoutElement(bottomSection, flexibleWidth: 9999, flexibleHeight: 7000); // 占70%高度
+            UIFactory.SetLayoutGroup<VerticalLayoutGroup>(bottomSection, false, false, true, true, 5, 5, 5, 5, 5);
+
+
+            // 下方自定义区域
+            try
+            {
+                // 第一行：下拉框和按钮控制栏
+                GameObject controlRow = UIFactory.CreateUIObject("ControlRow", bottomSection);
+                UIFactory.SetLayoutElement(controlRow, minHeight: 30, flexibleWidth: 9999);
+                UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(controlRow, false, false, true, true, 5, 2, 2, 2, 2);
+
+                // 创建脚本文件下拉框
+                GameObject dropdownObj = UIFactory.CreateDropdown(controlRow, "ScriptDropdown", out Dropdown scriptDropdown, "选择脚本", 16, (int index) => {
+                    
+                });
+                UIFactory.SetLayoutElement(dropdownObj, minHeight: 30, minWidth: 200, flexibleWidth: 9999);
+               
+
+                // 创建刷新按钮
+                ButtonRef refreshButton = UIFactory.CreateButton(controlRow, "RefreshButton", "刷新", new Color(0.2f, 0.2f, 0.5f));
+                UIFactory.SetLayoutElement(refreshButton.Component.gameObject, minHeight: 30, minWidth: 80);
+                refreshButton.OnClick += RefreshScriptList;
+
+                // 第二行：代码输入框
+                GameObject codeAreaContainer = UIFactory.CreateUIObject("CodeAreaContainer", bottomSection);
+                UIFactory.SetLayoutElement(codeAreaContainer, minHeight: 200, flexibleHeight: 9999, flexibleWidth: 9999);
+
+                // 创建滚动视图来包含代码输入框
+                GameObject codescrollView = UIFactory.CreateScrollView(codeAreaContainer, "CodeScrollView", out GameObject codescrollContent, 
+                    out _);
+                UIFactory.SetLayoutElement(codescrollView, flexibleWidth: 9999, flexibleHeight: 9999);
+
+                // 为滚动内容设置布局
+                UIFactory.SetLayoutGroup<VerticalLayoutGroup>(codescrollContent, false, false, true, true, 5, 2 ,2, 2, 2);
+                UIFactory.SetLayoutElement(codescrollContent, flexibleWidth: 9999, flexibleHeight: 0, minHeight: 200);
+
+                // 创建代码输入框
+                codeInputField = UIFactory.CreateInputField(codescrollContent, "CodeInputField", "// 在此处输入代码\r\n");
+                UIFactory.SetLayoutElement(codeInputField.UIRoot, minHeight: 200, flexibleHeight: 0, flexibleWidth: 9999);
+
+                // 为文本组件添加额外的填充/边距
+                RectTransform textRect = codeInputField.Component.textComponent.rectTransform;
+                textRect.offsetMin = new Vector2(10, 10); // 左、下边距
+                textRect.offsetMax = new Vector2(-10, -10); // 右、上边距
+
+                // 为占位符文本也添加相同的边距
+                RectTransform placeholderRect = codeInputField.PlaceholderText.rectTransform;
+                placeholderRect.offsetMin = new Vector2(10, 10);
+                placeholderRect.offsetMax = new Vector2(-10, -10);
+
+
+                // 设置输入框为多行
+                codeInputField.Component.lineType = InputField.LineType.MultiLineNewline;
+                codeInputField.Component.textComponent.font = UniversalUI.ConsoleFont;
+                codeInputField.Component.textComponent.fontSize = 14;
+                codeInputField.PlaceholderText.font = UniversalUI.ConsoleFont;
+
+                // 设置文本左上角对齐
+                codeInputField.Component.textComponent.alignment = TextAnchor.UpperLeft;
+                codeInputField.Component.textComponent.horizontalOverflow = HorizontalWrapMode.Wrap;
+                codeInputField.Component.textComponent.verticalOverflow = VerticalWrapMode.Overflow;
+
+                // 设置为黑底橙色字
+                Color orangeTextColor = new Color(1.0f, 0.65f, 0.0f, 1.0f);
+               // Color blackBgColor = new Color(0.1f, 0.1f, 0.1f, 1.0f);
+
+                // 设置文本颜色
+                codeInputField.Component.textComponent.color = orangeTextColor;
+                codeInputField.PlaceholderText.color = new Color(orangeTextColor.r, orangeTextColor.g, orangeTextColor.b, 0.5f);
+                codeInputField.PlaceholderText.alignment = TextAnchor.UpperLeft;
+
+                // 设置背景为黑色
+                //Image codeAreaBg = codeInputField.Component.GetComponent<Image>();
+                //if (codeAreaBg != null)
+                    //codeAreaBg.color = blackBgColor;
+
+                // 确保内容随文本增加而增加高度
+                ContentSizeFitter contentFitter = codescrollContent.AddComponent<ContentSizeFitter>();
+                contentFitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+                // 添加内容大小自适应到输入框
+                ContentSizeFitter inputFitter = codeInputField.UIRoot.AddComponent<ContentSizeFitter>();
+                inputFitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+                // 禁用富文本支持以确保颜色一致
+                codeInputField.Component.textComponent.supportRichText = false;
+
+                // 调整滚动效果
+                ScrollRect scrollRect = codescrollView.GetComponent<ScrollRect>();
+                scrollRect.scrollSensitivity = 15f;  // 增加滚动敏感度
+                scrollRect.horizontal = false;       // 禁用水平滚动
+                scrollRect.vertical = true;          // 启用垂直滚动
+                scrollRect.movementType = ScrollRect.MovementType.Elastic; // 设置弹性滚动
+
+                // 第三行：执行按钮
+                GameObject executeRow = UIFactory.CreateUIObject("ExecuteRow", bottomSection);
+                UIFactory.SetLayoutElement(executeRow, minHeight: 40, flexibleWidth: 9999);
+                UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(executeRow, false, true, true, true, 5, 2, 2, 2, 2);
+
+                ButtonRef executeButton = UIFactory.CreateButton(executeRow, "ExecuteButton", "执行代码", new Color(0.5f, 0.2f, 0.2f));
+                UIFactory.SetLayoutElement(executeButton.Component.gameObject, minHeight: 35, minWidth: 120);
+                executeButton.OnClick += ExecuteScript;
+
+                // 初始化加载脚本列表
+                RefreshScriptList();
+
+                // 脚本下拉框选择事件
+                scriptDropdown.onValueChanged.AddListener((int index) => {
+                    if (index <= 0) // 0是占位符"选择脚本"
+                    {
+                        codeInputField.Text = "";
+                        return;
+                    }
+
+                    string selectedFileName = scriptDropdown.options[index].text;
+                    LoadScriptContent(selectedFileName, codeInputField);
+                });
+
+            }
+            catch (Exception ex)
+            {
+                GuGuCore.LogWarning($"构建脚本编辑器UI时出错: {ex.Message}");
+            }
+
+        }
+
+        // 添加这些方法到GMProPanel类中
+
+        private void RefreshScriptList()
+        {
+            try
+            {
+                // 获取Dropdown组件
+                Dropdown scriptDropdown = this.ContentRoot.transform.Find("MainContainer/BottomSection/ControlRow/ScriptDropdown")?.GetComponent<Dropdown>();
+                if (scriptDropdown == null)
+                {
+                    GuGuCore.LogWarning("找不到脚本下拉框");
+                    return;
+                }
+
+                // 清空现有选项
+                scriptDropdown.ClearOptions();
+
+                // 添加默认选项
+                scriptDropdown.options.Add(new Dropdown.OptionData("选择脚本"));
+
+                // 确保Scripts目录存在
+                string scriptsDir = Path.Combine(Directory.GetCurrentDirectory(), "Scripts");
+                if (!Directory.Exists(scriptsDir))
+                {
+                    Directory.CreateDirectory(scriptsDir);
+                    GuGuCore.LogWarning($"创建Scripts目录: {scriptsDir}");
+                }
+
+                // 获取所有脚本文件
+                string[] scriptFiles = Directory.GetFiles(scriptsDir, "*.txt");
+                scriptFiles = scriptFiles.Concat(Directory.GetFiles(scriptsDir, "*.cs")).ToArray();
+                scriptFiles = scriptFiles.Concat(Directory.GetFiles(scriptsDir, "*.lua")).ToArray();
+
+                // 添加文件名到下拉列表
+                foreach (string file in scriptFiles)
+                {
+                    string fileName = Path.GetFileName(file);
+                    scriptDropdown.options.Add(new Dropdown.OptionData(fileName));
+                }
+
+                // 刷新下拉框显示
+                scriptDropdown.value = 0;
+                scriptDropdown.RefreshShownValue();
+
+                GuGuCore.LogWarning($"已刷新脚本列表，共找到{scriptFiles.Length}个脚本文件");
+            }
+            catch (Exception ex)
+            {
+                GuGuCore.LogWarning($"刷新脚本列表时出错: {ex.Message}");
+            }
+        }
+
+        private void LoadScriptContent(string fileName, InputFieldRef codeInputField)
+        {
+            try
+            {
+                string filePath = Path.Combine(Directory.GetCurrentDirectory(), "Scripts", fileName);
+                if (File.Exists(filePath))
+                {
+                    string content = File.ReadAllText(filePath);
+                    codeInputField.Text = content;
+                    GuGuCore.LogWarning($"已加载脚本: {fileName}");
+                }
+                else
+                {
+                    GuGuCore.LogWarning($"脚本文件不存在: {filePath}");
+                }
+            }
+            catch (Exception ex)
+            {
+                GuGuCore.LogWarning($"加载脚本内容时出错: {ex.Message}");
+            }
+        }
+        /**
+         *  执行脚本，判断本人是不是房主
+         */
+        private void ExecuteScript()
+        {
+            try
+            {
+                if (!isMaster) {
+                    GuGuCore.LogWarning("不是主机，不允许执行代码");
+                    return;
+                }
+               
+
+                if (codeInputField == null)
+                {
+                    GuGuCore.LogWarning("找不到代码输入框");
+                    return;
+                }
+
+                string code = codeInputField.Text;
+                if (string.IsNullOrWhiteSpace(code))
+                {
+                    GuGuCore.LogWarning("代码为空，无法执行");
+                    return;
+                }
+                // 你的执行代码逻辑
+                GMProLoader.RemoteRunScript(code);
+            }
+            catch (Exception ex)
+            {
+                GuGuCore.LogWarning($"执行脚本时出错: {ex.Message}");
+            }
+        }
+
+        // 添加新数据项
+        public void AddNewEntry(string name, string id)
+        {
+            dataSource.AddEntry(new UserEnrty
+            {
+                Name = name,
+                ID = id
+            });
+            // 刷新UI
+            scrollPool.Refresh(true, true);
+        }
+
+        public void AddEntryList(List<UserEnrty> enrties)
+        {
+            dataSource.AddEntrys(enrties);
+            // 刷新UI
+            scrollPool.Refresh(true, true);
+        }
+
+        // 清空所有数据
+        public void ClearAllEntries()
+        {
+            dataSource.ClearEntries();
+            scrollPool.Refresh(true, true);
+        }
+        // 刷新UI显示
+        public void RefreshUI()
+        {
+            scrollPool.Refresh(true, false);
+        }
+
+        // 表格数据源
+        private class TableDataSource : ICellPoolDataSource<DataEntryCell>
+        {
+            // 模拟的数据
+            private readonly List<UserEnrty> entries = new List<UserEnrty>()
+            {
+            };
+            
+            public int ItemCount => entries.Count;
+            
+            public void OnCellBorrowed(DataEntryCell cell) { }
+            
+            public void SetCell(DataEntryCell cell, int index)
+            {
+                if (index >= entries.Count)
+                {
+                    cell.Disable();
+                    return;
+                }
+                
+                var entry = entries[index];
+                cell.SetData(entry, index);
+            }
+            // 添加、更新和移除数据的方法
+            public void AddEntry(UserEnrty entry)
+            {
+                entries.Add(entry);
+            }
+
+            public void AddEntrys(List<UserEnrty> enrties)
+            {
+                entries.AddRange(enrties);
+            }
+
+
+            public void UpdateEntry(int index, UserEnrty newData)
+            {
+                if (index >= 0 && index < entries.Count)
+                {
+                    entries[index] = newData;
+                }
+            }
+
+            public void RemoveEntry(int index)
+            {
+                if (index >= 0 && index < entries.Count)
+                {
+                    entries.RemoveAt(index);
+                }
+            }
+
+            public void ClearEntries()
+            {
+                entries.Clear();
+            }
+        }
+
+  
+
+        // 单元格视图
+        private class DataEntryCell : ICell
+        {
+            public Text IndexLabel;
+            public Text NameLabel;
+            public Text IDLabel;
+            public ButtonRef IncreaseButton;
+            public ButtonRef DecreaseButton;
+            
+            private UserEnrty currentData;
+            
+            public RectTransform Rect { get; set; }
+            public GameObject UIRoot { get; set; }
+            
+            public float DefaultHeight => 30;
+            
+            public bool Enabled => UIRoot.activeInHierarchy;
+            public void Enable() => UIRoot.SetActive(true);
+            public void Disable() => UIRoot.SetActive(false);
+            
+            public void SetData(UserEnrty data, int index)
+            {
+                currentData = data;
+                IndexLabel.text = $"{index + 1}.";
+                NameLabel.text = data.Name;
+                IDLabel.text = data.ID;
+            }
+            
+            public GameObject CreateContent(GameObject parent)
+            {
+                UIRoot = UIFactory.CreateUIObject("DataEntryCell", parent, new Vector2(30, 30));
+                Rect = UIRoot.GetComponent<RectTransform>();
+                UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(UIRoot, false, false, true, true, 5);
+                UIFactory.SetLayoutElement(UIRoot, minHeight: 30, flexibleWidth: 9999);
+                
+                // 索引标签
+                IndexLabel = UIFactory.CreateLabel(UIRoot, "IndexLabel", "1.", TextAnchor.MiddleCenter, Color.grey);
+                UIFactory.SetLayoutElement(IndexLabel.gameObject, minHeight: 30, minWidth: 30);
+                
+                // 名称标签
+                NameLabel = UIFactory.CreateLabel(UIRoot, "NameLabel", "玩家名称", TextAnchor.MiddleLeft);
+                UIFactory.SetLayoutElement(NameLabel.gameObject, minHeight: 30, minWidth: 100, flexibleWidth: 2);
+
+                IDLabel = UIFactory.CreateLabel(UIRoot, "IDLabel", "ID", TextAnchor.MiddleLeft);
+                UIFactory.SetLayoutElement(IDLabel.gameObject, minHeight: 30, minWidth: 100, flexibleWidth: 2);
+
+                // 按钮容器
+                GameObject buttonsObj = UIFactory.CreateUIObject("ButtonsContainer", UIRoot);
+                UIFactory.SetLayoutGroup<HorizontalLayoutGroup>(buttonsObj, false, false, true, true, 2);
+                UIFactory.SetLayoutElement(buttonsObj, minHeight: 30, minWidth: 80);
+                
+                return UIRoot;
+            }
+        }
+    }
+}

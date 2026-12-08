@@ -1,2 +1,7 @@
-/node_modules/
-node_modules/.bin/esbuild.cmd
+node_modules
+dist
+*.local
+.DS_Store
+test/golden/*.bin
+test/golden/*.dat
+__pycache__/

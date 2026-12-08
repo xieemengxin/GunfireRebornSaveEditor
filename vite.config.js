@@ -4,13 +4,13 @@ import { resolve } from 'path'
 
 export default defineConfig({
   plugins: [vue()],
+  base: './',
   resolve: {
-    alias: {
-      '@': resolve(__dirname, 'src')
-    }
+    alias: { '@': resolve(process.cwd(), 'src') },
   },
-  server: {
-    port: 3000,
-    open: true
-  }
+  server: { port: 3000, open: true },
+  build: {
+    target: 'es2020',
+    chunkSizeWarningLimit: 1200,
+  },
 })
